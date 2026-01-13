@@ -1,0 +1,166 @@
+/**
+ * Tools Landing Page Styles
+ */
+
+.heroBanner {
+  padding: 6rem 0;
+  text-align: center;
+  background: linear-gradient(135deg, var(--tools-accent) 0%, #495057 100%);
+  color: #ffffff;
+}
+
+.heroBanner .hero__title {
+  color: #ffffff;
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.heroBanner .hero__subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.heroDescription {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Section Styles */
+.sectionTitle {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.sectionSubtitle {
+  text-align: center;
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 2rem;
+}
+
+/* Tools Section */
+.toolsSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-surface-color);
+}
+
+.toolsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.toolCard {
+  padding: 2rem;
+  background: var(--ifm-background-color);
+  border-radius: var(--ifm-global-radius);
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.toolCard h3 {
+  margin-bottom: 1rem;
+  color: var(--tools-accent);
+}
+
+.toolCard p {
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 1.5rem;
+}
+
+.toolCardActions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Other Tools Section */
+.otherSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-color);
+}
+
+.otherGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.otherCard {
+  padding: 1.5rem;
+  background: var(--ifm-background-surface-color);
+  border-radius: var(--ifm-global-radius);
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.otherCard h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.otherCard p {
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.otherCard a {
+  font-size: 0.9rem;
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-surface-color);
+  text-align: center;
+}
+
+.ctaSection h2 {
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 2rem;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 4rem 2rem;
+  }
+
+  .heroBanner .hero__title {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .heroBanner .hero__title {
+    font-size: 2rem;
+  }
+
+  .toolsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .toolCardActions,
+  .ctaButtons {
+    flex-direction: column;
+  }
+
+  .toolCardActions .button,
+  .ctaButtons .button {
+    width: 100%;
+  }
+}

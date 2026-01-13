@@ -1,0 +1,29 @@
+announcement:
+  label: Announcement
+  description: Official announcements from the MUNify team
+  permalink: /announcement
+
+munify:
+  label: MUNify
+  description: Posts about the MUNify suite
+  permalink: /munify
+
+chase:
+  label: CHASE
+  description: Posts about CHASE
+  permalink: /chase
+
+delegator:
+  label: DELEGATOR
+  description: Posts about DELEGATOR
+  permalink: /delegator
+
+release:
+  label: Release
+  description: Release notes and version updates
+  permalink: /release
+
+tutorial:
+  label: Tutorial
+  description: How-to guides and tutorials
+  permalink: /tutorial

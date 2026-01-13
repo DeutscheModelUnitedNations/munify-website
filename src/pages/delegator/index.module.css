@@ -1,0 +1,190 @@
+/**
+ * DELEGATOR Landing Page Styles
+ */
+
+.heroBanner {
+  padding: 6rem 0;
+  text-align: center;
+  background: linear-gradient(135deg, var(--delegator-accent) 0%, #B89A4E 100%);
+  color: #1a1a1a;
+}
+
+.heroBanner .hero__title {
+  color: #1a1a1a;
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.heroBanner .hero__subtitle {
+  color: rgba(26, 26, 26, 0.9);
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.heroDescription {
+  color: rgba(26, 26, 26, 0.85);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.heroBanner .button--primary {
+  background: #1a1a1a;
+  border-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.heroBanner .button--primary:hover {
+  background: #333333;
+  border-color: #333333;
+}
+
+.heroBanner .button--secondary {
+  color: #1a1a1a;
+  border-color: #1a1a1a;
+}
+
+.heroBanner .button--secondary:hover {
+  background: rgba(26, 26, 26, 0.1);
+}
+
+/* Section Styles */
+.sectionTitle {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.sectionSubtitle {
+  text-align: center;
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 2rem;
+}
+
+/* Features Section */
+.featuresSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-surface-color);
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.feature {
+  padding: 1.5rem;
+  background: var(--ifm-background-color);
+  border-radius: var(--ifm-global-radius);
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.feature h3 {
+  margin-bottom: 0.75rem;
+  color: var(--delegator-accent);
+}
+
+.feature p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Roles Section */
+.rolesSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-color);
+}
+
+.rolesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.roleCard {
+  display: block;
+  padding: 1.5rem;
+  background: var(--ifm-background-surface-color);
+  border-radius: var(--ifm-global-radius);
+  border: 2px solid transparent;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.roleCard:hover {
+  border-color: var(--delegator-accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.roleCard h3 {
+  margin-bottom: 0.5rem;
+  color: var(--ifm-color-content);
+  font-size: 1.1rem;
+}
+
+.roleCard p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-surface-color);
+  text-align: center;
+}
+
+.ctaSection h2 {
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 2rem;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 4rem 2rem;
+  }
+
+  .heroBanner .hero__title {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .heroBanner .hero__title {
+    font-size: 2rem;
+  }
+
+  .buttons,
+  .ctaButtons {
+    flex-direction: column;
+  }
+
+  .buttons .button,
+  .ctaButtons .button {
+    width: 100%;
+  }
+}
