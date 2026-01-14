@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Translate, { translate } from '@docusaurus/Translate';
 
 import styles from './index.module.css';
 
@@ -19,19 +20,32 @@ function HeroSection() {
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <p className={styles.heroDescription}>
-          Open source software suite for organizing and running Model United Nations conferences.
-          Built by <a href="https://dmun.de" target="_blank" rel="noopener noreferrer">DMUN e.V.</a>
+          <Translate id="homepage.hero.description">
+            Open source software suite for organizing and running Model United Nations conferences.
+          </Translate>
+          {' '}
+          <Translate
+            id="homepage.hero.builtBy"
+            values={{
+              dmunLink: (
+                <a href="https://dmun.de" target="_blank" rel="noopener noreferrer">
+                  DMUN e.V.
+                </a>
+              ),
+            }}>
+            {'Built by {dmunLink}'}
+          </Translate>
         </p>
         <div className={styles.buttons}>
           <Link
             className="button button--primary button--lg"
             to="/chase">
-            Explore CHASE
+            <Translate id="homepage.hero.exploreChase">Explore CHASE</Translate>
           </Link>
           <Link
             className="button button--primary button--lg"
             to="/delegator">
-            Explore DELEGATOR
+            <Translate id="homepage.hero.exploreDelegator">Explore DELEGATOR</Translate>
           </Link>
         </div>
       </div>
@@ -41,9 +55,9 @@ function HeroSection() {
 
 // App Card Component
 type AppCardProps = {
-  title: string;
-  description: string;
-  features: string[];
+  title: ReactNode;
+  description: ReactNode;
+  features: ReactNode[];
   href: string;
   docsHref: string;
   accentClass: string;
@@ -64,10 +78,10 @@ function AppCard({ title, description, features, href, docsHref, accentClass }: 
         </ul>
         <div className={styles.appCardActions}>
           <Link className="button button--primary" to={href}>
-            Learn More
+            <Translate id="homepage.apps.learnMore">Learn More</Translate>
           </Link>
           <Link className="button button--secondary" to={docsHref}>
-            Documentation
+            <Translate id="homepage.apps.documentation">Documentation</Translate>
           </Link>
         </div>
       </div>
@@ -80,12 +94,16 @@ function AppsShowcase() {
   const apps: AppCardProps[] = [
     {
       title: 'CHASE',
-      description: 'Conference management software for running MUN committee sessions.',
+      description: (
+        <Translate id="homepage.apps.chase.description">
+          Conference management software for running MUN committee sessions.
+        </Translate>
+      ),
       features: [
-        'Digital speakers lists',
-        'Voting procedures',
-        'Resolution editing',
-        'Session management',
+        <Translate key="1" id="homepage.apps.chase.feature1">Digital speakers lists</Translate>,
+        <Translate key="2" id="homepage.apps.chase.feature2">Voting procedures</Translate>,
+        <Translate key="3" id="homepage.apps.chase.feature3">Resolution editing</Translate>,
+        <Translate key="4" id="homepage.apps.chase.feature4">Session management</Translate>,
       ],
       href: '/chase',
       docsHref: '/chase/user-manual/introduction',
@@ -93,24 +111,32 @@ function AppsShowcase() {
     },
     {
       title: 'DELEGATOR',
-      description: 'Registration and delegation management for MUN conferences.',
+      description: (
+        <Translate id="homepage.apps.delegator.description">
+          Registration and delegation management for MUN conferences.
+        </Translate>
+      ),
       features: [
-        'Online registration',
-        'Delegation management',
-        'Application review',
-        'Payment tracking',
+        <Translate key="1" id="homepage.apps.delegator.feature1">Online registration</Translate>,
+        <Translate key="2" id="homepage.apps.delegator.feature2">Delegation management</Translate>,
+        <Translate key="3" id="homepage.apps.delegator.feature3">Application review</Translate>,
+        <Translate key="4" id="homepage.apps.delegator.feature4">Payment tracking</Translate>,
       ],
       href: '/delegator',
       docsHref: '/delegator/user-manual/introduction',
       accentClass: styles.delegatorAccent,
     },
     {
-      title: 'Tools',
-      description: 'Utility tools for conference organization and management.',
+      title: <Translate id="homepage.apps.tools.title">Tools</Translate>,
+      description: (
+        <Translate id="homepage.apps.tools.description">
+          Utility tools for conference organization and management.
+        </Translate>
+      ),
       features: [
-        'Badge Generator',
-        'Streamline orchestration',
-        'And more coming soon',
+        <Translate key="1" id="homepage.apps.tools.feature1">Badge Generator</Translate>,
+        <Translate key="2" id="homepage.apps.tools.feature2">Streamline orchestration</Translate>,
+        <Translate key="3" id="homepage.apps.tools.feature3">And more coming soon</Translate>,
       ],
       href: '/tools',
       docsHref: '/tools/badge-generator/getting-started',
@@ -122,10 +148,12 @@ function AppsShowcase() {
     <section className={styles.appsSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          The MUNify Suite
+          <Translate id="homepage.apps.title">The MUNify Suite</Translate>
         </Heading>
         <p className={styles.sectionSubtitle}>
-          Everything you need to run a successful Model United Nations conference
+          <Translate id="homepage.apps.subtitle">
+            Everything you need to run a successful Model United Nations conference
+          </Translate>
         </p>
         <div className={styles.appsGrid}>
           {apps.map((app, idx) => (
@@ -143,18 +171,26 @@ function MissionSection() {
     <section className={styles.missionSection}>
       <div className="container">
         <div className={styles.missionContent}>
-          <Heading as="h2">Our Mission</Heading>
+          <Heading as="h2">
+            <Translate id="homepage.mission.title">Our Mission</Translate>
+          </Heading>
           <p>
-            MUNify aims to democratize access to professional conference management tools
-            for Model United Nations events worldwide. By providing free, open-source software,
-            we enable organizers to focus on what matters most: creating transformative
-            educational experiences for young people interested in international politics
-            and diplomacy.
+            <Translate id="homepage.mission.paragraph1">
+              MUNify aims to democratize access to professional conference management tools
+              for Model United Nations events worldwide. By providing free, open-source software,
+              we enable organizers to focus on what matters most: creating transformative
+              educational experiences for young people interested in international politics
+              and diplomacy.
+            </Translate>
           </p>
           <p>
-            Developed by <strong>Deutsche Model United Nations e.V.</strong>, a German non-profit
-            organization with NGO status at the United Nations, MUNify represents our commitment
-            to sharing our expertise with the global MUN community.
+            <Translate
+              id="homepage.mission.paragraph2"
+              values={{
+                dmun: <strong>Deutsche Model United Nations e.V.</strong>,
+              }}>
+              {'Developed by {dmun}, a German non-profit organization with NGO status at the United Nations, MUNify represents our commitment to sharing our expertise with the global MUN community.'}
+            </Translate>
           </p>
         </div>
       </div>
@@ -167,37 +203,57 @@ function OSSSection() {
   return (
     <section className={styles.ossSection}>
       <div className="container">
-        <Heading as="h2">Open Source Spirit</Heading>
+        <Heading as="h2">
+          <Translate id="homepage.oss.title">Open Source Spirit</Translate>
+        </Heading>
         <p className={styles.sectionSubtitle}>
-          MUNify is built in the open, for the community, by the community
+          <Translate id="homepage.oss.subtitle">
+            MUNify is built in the open, for the community, by the community
+          </Translate>
         </p>
         <div className={styles.ossGrid}>
           <div className={styles.ossCard}>
-            <Heading as="h3">Free Forever</Heading>
+            <Heading as="h3">
+              <Translate id="homepage.oss.freeForever.title">Free Forever</Translate>
+            </Heading>
             <p>
-              MUNify is and will always be free to use. No hidden costs,
-              no premium tiers, no vendor lock-in.
+              <Translate id="homepage.oss.freeForever.description">
+                MUNify is and will always be free to use. No hidden costs,
+                no premium tiers, no vendor lock-in.
+              </Translate>
             </p>
           </div>
           <div className={styles.ossCard}>
-            <Heading as="h3">Open Source</Heading>
+            <Heading as="h3">
+              <Translate id="homepage.oss.openSource.title">Open Source</Translate>
+            </Heading>
             <p>
-              All our code is available on GitHub under the AGPL-3.0 license.
-              Inspect, modify, and contribute.
+              <Translate id="homepage.oss.openSource.description">
+                All our code is available on GitHub under the AGPL-3.0 license.
+                Inspect, modify, and contribute.
+              </Translate>
             </p>
           </div>
           <div className={styles.ossCard}>
-            <Heading as="h3">Self-Hosted</Heading>
+            <Heading as="h3">
+              <Translate id="homepage.oss.selfHosted.title">Self-Hosted</Translate>
+            </Heading>
             <p>
-              Run MUNify on your own infrastructure. Your data stays with you,
-              and you have full control over your deployment.
+              <Translate id="homepage.oss.selfHosted.description">
+                Run MUNify on your own infrastructure. Your data stays with you,
+                and you have full control over your deployment.
+              </Translate>
             </p>
           </div>
           <div className={styles.ossCard}>
-            <Heading as="h3">Community Driven</Heading>
+            <Heading as="h3">
+              <Translate id="homepage.oss.communityDriven.title">Community Driven</Translate>
+            </Heading>
             <p>
-              Built by MUN organizers, for MUN organizers. Your feedback
-              shapes the future of MUNify.
+              <Translate id="homepage.oss.communityDriven.description">
+                Built by MUN organizers, for MUN organizers. Your feedback
+                shapes the future of MUNify.
+              </Translate>
             </p>
           </div>
         </div>
@@ -205,7 +261,7 @@ function OSSSection() {
           <Link
             className="button button--primary button--lg"
             href="https://github.com/DeutscheModelUnitedNations">
-            View on GitHub
+            <Translate id="homepage.oss.viewOnGithub">View on GitHub</Translate>
           </Link>
         </div>
       </div>
@@ -218,15 +274,23 @@ function AboutSection() {
   return (
     <section className={styles.aboutSection}>
       <div className="container">
-        <Heading as="h2">About DMUN</Heading>
+        <Heading as="h2">
+          <Translate id="homepage.about.title">About DMUN</Translate>
+        </Heading>
         <p>
-          <strong>Deutsche Model United Nations e.V.</strong> is a German non-profit organization
-          founded in 2003. We organize three major Model UN conferences annually, each attracting
-          approximately 400 participants aged 15-21.
+          <Translate
+            id="homepage.about.paragraph1"
+            values={{
+              dmun: <strong>Deutsche Model United Nations e.V.</strong>,
+            }}>
+            {'{dmun} is a German non-profit organization founded in 2003. We organize three major Model UN conferences annually, each attracting approximately 400 participants aged 15-21.'}
+          </Translate>
         </p>
         <p>
-          Since 2012, we hold NGO status with the United Nations Economic and Social Council,
-          enabling us to advocate for youth political engagement at the international level.
+          <Translate id="homepage.about.paragraph2">
+            Since 2012, we hold NGO status with the United Nations Economic and Social Council,
+            enabling us to advocate for youth political engagement at the international level.
+          </Translate>
         </p>
         <div className={styles.aboutActions}>
           <Link
@@ -234,7 +298,7 @@ function AboutSection() {
             href="https://dmun.de"
             target="_blank"
             rel="noopener noreferrer">
-            Learn More About DMUN
+            <Translate id="homepage.about.learnMore">Learn More About DMUN</Translate>
           </Link>
         </div>
       </div>
@@ -246,8 +310,11 @@ export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title="Home"
-      description="MUNify - Modern tools for Model United Nations conferences. Open source software suite by DMUN e.V.">
+      title={translate({ id: 'homepage.meta.title', message: 'Home' })}
+      description={translate({
+        id: 'homepage.meta.description',
+        message: 'MUNify - Modern tools for Model United Nations conferences. Open source software suite by DMUN e.V.',
+      })}>
       <HeroSection />
       <main>
         <AppsShowcase />

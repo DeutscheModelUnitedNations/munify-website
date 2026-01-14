@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Translate, { translate } from '@docusaurus/Translate';
 
 import styles from './index.module.css';
 
@@ -11,14 +12,16 @@ function HeroSection() {
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className="hero__title">
-          MUNify Tools
+          <Translate id="tools.hero.title">MUNify Tools</Translate>
         </Heading>
         <p className="hero__subtitle">
-          Utility Tools for Conference Organization
+          <Translate id="tools.hero.subtitle">Utility Tools for Conference Organization</Translate>
         </p>
         <p className={styles.heroDescription}>
-          A collection of helpful tools for organizing and running
-          Model United Nations conferences.
+          <Translate id="tools.hero.description">
+            A collection of helpful tools for organizing and running
+            Model United Nations conferences.
+          </Translate>
         </p>
       </div>
     </header>
@@ -26,8 +29,8 @@ function HeroSection() {
 }
 
 type ToolCardProps = {
-  title: string;
-  description: string;
+  title: ReactNode;
+  description: ReactNode;
   docsHref: string;
   githubHref: string;
 };
@@ -39,7 +42,7 @@ function ToolCard({ title, description, docsHref, githubHref }: ToolCardProps) {
       <p>{description}</p>
       <div className={styles.toolCardActions}>
         <Link className="button button--primary button--sm" to={docsHref}>
-          Documentation
+          <Translate id="tools.toolCard.documentation">Documentation</Translate>
         </Link>
         <Link className="button button--secondary button--sm" href={githubHref}>
           GitHub
@@ -52,14 +55,14 @@ function ToolCard({ title, description, docsHref, githubHref }: ToolCardProps) {
 function ToolsSection() {
   const tools: ToolCardProps[] = [
     {
-      title: 'Badge Generator',
-      description: 'Create professional conference badges and country placards. Supports custom templates, bulk generation, and various output formats.',
+      title: <Translate id="tools.badgeGenerator.title">Badge Generator</Translate>,
+      description: <Translate id="tools.badgeGenerator.description">Create professional conference badges and country placards. Supports custom templates, bulk generation, and various output formats.</Translate>,
       docsHref: '/tools/badge-generator/getting-started',
       githubHref: 'https://github.com/DeutscheModelUnitedNations/badgeGenerator',
     },
     {
-      title: 'Streamline',
-      description: 'Orchestration and synchronization service for coordinating multiple MUNify applications. Keeps your services in sync.',
+      title: <Translate id="tools.streamline.title">Streamline</Translate>,
+      description: <Translate id="tools.streamline.description">Orchestration and synchronization service for coordinating multiple MUNify applications. Keeps your services in sync.</Translate>,
       docsHref: '/tools/streamline/getting-started',
       githubHref: 'https://github.com/DeutscheModelUnitedNations/munify-streamline',
     },
@@ -69,7 +72,7 @@ function ToolsSection() {
     <section className={styles.toolsSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          Available Tools
+          <Translate id="tools.available.title">Available Tools</Translate>
         </Heading>
         <div className={styles.toolsGrid}>
           {tools.map((tool, idx) => (
@@ -86,31 +89,43 @@ function OtherToolsSection() {
     <section className={styles.otherSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          Other Tools
+          <Translate id="tools.other.title">Other Tools</Translate>
         </Heading>
         <p className={styles.sectionSubtitle}>
-          Additional utilities available in the DMUN organization
+          <Translate id="tools.other.subtitle">Additional utilities available in the DMUN organization</Translate>
         </p>
         <div className={styles.otherGrid}>
           <div className={styles.otherCard}>
             <Heading as="h4">Masterplan Slack</Heading>
-            <p>Convert masterplans from Google Sheets into Slack calendar messages.</p>
+            <p>
+              <Translate id="tools.other.masterplan.description">
+                Convert masterplans from Google Sheets into Slack calendar messages.
+              </Translate>
+            </p>
             <Link href="https://github.com/DeutscheModelUnitedNations/masterplan-slack">
-              View on GitHub
+              <Translate id="tools.other.viewOnGithub">View on GitHub</Translate>
             </Link>
           </div>
           <div className={styles.otherCard}>
             <Heading as="h4">MUNify Quest</Heading>
-            <p>Conference gamification tool (in development).</p>
+            <p>
+              <Translate id="tools.other.quest.description">
+                Conference gamification tool (in development).
+              </Translate>
+            </p>
             <Link href="https://github.com/DeutscheModelUnitedNations/munify-quest">
-              View on GitHub
+              <Translate id="tools.other.viewOnGithub">View on GitHub</Translate>
             </Link>
           </div>
           <div className={styles.otherCard}>
             <Heading as="h4">MUNify Stock</Heading>
-            <p>Inventory management for conference materials (planned).</p>
+            <p>
+              <Translate id="tools.other.stock.description">
+                Inventory management for conference materials (planned).
+              </Translate>
+            </p>
             <Link href="https://github.com/DeutscheModelUnitedNations/munify-stock">
-              View on GitHub
+              <Translate id="tools.other.viewOnGithub">View on GitHub</Translate>
             </Link>
           </div>
         </div>
@@ -123,20 +138,24 @@ function CTASection() {
   return (
     <section className={styles.ctaSection}>
       <div className="container">
-        <Heading as="h2">Want to Contribute?</Heading>
+        <Heading as="h2">
+          <Translate id="tools.cta.title">Want to Contribute?</Translate>
+        </Heading>
         <p>
-          All MUNify tools are open source. Contribute features, report bugs, or build your own tools.
+          <Translate id="tools.cta.description">
+            All MUNify tools are open source. Contribute features, report bugs, or build your own tools.
+          </Translate>
         </p>
         <div className={styles.ctaButtons}>
           <Link
             className="button button--primary button--lg"
             href="https://github.com/DeutscheModelUnitedNations">
-            View All Repositories
+            <Translate id="tools.cta.viewRepos">View All Repositories</Translate>
           </Link>
           <Link
             className="button button--secondary button--lg"
             to="/tools/developer/contributing">
-            Contributing Guide
+            <Translate id="tools.cta.contributing">Contributing Guide</Translate>
           </Link>
         </div>
       </div>
@@ -147,8 +166,11 @@ function CTASection() {
 export default function ToolsLanding(): ReactNode {
   return (
     <Layout
-      title="MUNify Tools"
-      description="Utility tools for organizing and running Model United Nations conferences.">
+      title={translate({ id: 'tools.meta.title', message: 'MUNify Tools' })}
+      description={translate({
+        id: 'tools.meta.description',
+        message: 'Utility tools for organizing and running Model United Nations conferences.',
+      })}>
       <HeroSection />
       <main>
         <ToolsSection />

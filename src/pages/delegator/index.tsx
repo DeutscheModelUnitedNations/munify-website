@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Translate, { translate } from '@docusaurus/Translate';
 
 import styles from './index.module.css';
 
@@ -15,28 +16,30 @@ function HeroSection() {
           DELEGATOR
         </Heading>
         <p className="hero__subtitle">
-          Registration and Delegation Management
+          <Translate id="delegator.hero.subtitle">Registration and Delegation Management</Translate>
         </p>
         <p className={styles.heroDescription}>
-          Unified registration platform for MUN conferences. Participants can register
-          individually or as groups, track their progress through a personal dashboard,
-          and stay informed throughout the entire process.
+          <Translate id="delegator.hero.description">
+            Unified registration platform for MUN conferences. Participants can register
+            individually or as groups, track their progress through a personal dashboard,
+            and stay informed throughout the entire process.
+          </Translate>
         </p>
         <div className={styles.buttons}>
           <Link
             className="button button--primary button--lg"
             to="/delegator/user-manual/introduction">
-            Read the Docs
+            <Translate id="delegator.hero.readDocs">Read the Docs</Translate>
           </Link>
           <Link
             className="button button--primary button--lg"
             href="https://github.com/DeutscheModelUnitedNations/munify-delegator">
-            View on GitHub
+            <Translate id="delegator.hero.viewGithub">View on GitHub</Translate>
           </Link>
           <Link
             className="button button--primary button--lg"
             href="https://delegator.munify.cloud">
-            See it Live
+            <Translate id="delegator.hero.seeItLive">See it Live</Translate>
           </Link>
         </div>
       </div>
@@ -45,8 +48,8 @@ function HeroSection() {
 }
 
 type FeatureProps = {
-  title: string;
-  description: string;
+  title: ReactNode;
+  description: ReactNode;
 };
 
 function Feature({ title, description }: FeatureProps) {
@@ -61,32 +64,32 @@ function Feature({ title, description }: FeatureProps) {
 function FeaturesSection() {
   const features: FeatureProps[] = [
     {
-      title: 'Online Registration',
-      description: 'Accept applications from individuals and delegations through a user-friendly online form. Customizable fields and document uploads.',
+      title: <Translate id="delegator.features.registration.title">Online Registration</Translate>,
+      description: <Translate id="delegator.features.registration.description">Accept applications from individuals and delegations through a user-friendly online form. Customizable fields and document uploads.</Translate>,
     },
     {
-      title: 'Delegation Management',
-      description: 'Supervisors can create delegations, invite members, and track their group\'s registration progress.',
+      title: <Translate id="delegator.features.delegation.title">Delegation Management</Translate>,
+      description: <Translate id="delegator.features.delegation.description">Supervisors can create delegations, invite members, and track their group's registration progress.</Translate>,
     },
     {
-      title: 'Application Review',
-      description: 'Streamlined review workflow for your team. Score applications, add notes, and make decisions efficiently.',
+      title: <Translate id="delegator.features.review.title">Application Review</Translate>,
+      description: <Translate id="delegator.features.review.description">Streamlined review workflow for your team. Score applications, add notes, and make decisions efficiently.</Translate>,
     },
     {
-      title: 'Payment Tracking',
-      description: 'Track registration fees and payment status. Integration-ready for payment processors.',
+      title: <Translate id="delegator.features.payment.title">Payment Tracking</Translate>,
+      description: <Translate id="delegator.features.payment.description">Track registration fees and payment status. Integration-ready for payment processors.</Translate>,
     },
     {
-      title: 'Automated Communications',
-      description: 'Customizable email templates for confirmations, reminders, and status updates. Keep participants informed.',
+      title: <Translate id="delegator.features.communications.title">Automated Communications</Translate>,
+      description: <Translate id="delegator.features.communications.description">Customizable email templates for confirmations, reminders, and status updates. Keep participants informed.</Translate>,
     },
     {
-      title: 'Reporting & Analytics',
-      description: 'Generate reports on registration progress, demographics, and more. Export data for further analysis.',
+      title: <Translate id="delegator.features.reporting.title">Reporting & Analytics</Translate>,
+      description: <Translate id="delegator.features.reporting.description">Generate reports on registration progress, demographics, and more. Export data for further analysis.</Translate>,
     },
     {
-      title: 'Works with CHASE',
-      description: 'Seamlessly integrates with MUNify CHASE for session management. One ecosystem for your entire conference.',
+      title: <Translate id="delegator.features.chase.title">Works with CHASE</Translate>,
+      description: <Translate id="delegator.features.chase.description">Seamlessly integrates with MUNify CHASE for session management. One ecosystem for your entire conference.</Translate>,
     },
   ];
 
@@ -94,7 +97,7 @@ function FeaturesSection() {
     <section className={styles.featuresSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          Features
+          <Translate id="delegator.features.title">Features</Translate>
         </Heading>
         <div className={styles.featuresGrid}>
           {features.map((feature, idx) => (
@@ -111,10 +114,10 @@ function TechSection() {
     <section className={styles.techSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          Built with Modern Tech
+          <Translate id="delegator.tech.title">Built with Modern Tech</Translate>
         </Heading>
         <p className={styles.sectionSubtitle}>
-          A robust stack for reliable registration management
+          <Translate id="delegator.tech.subtitle">A robust stack for reliable registration management</Translate>
         </p>
         <div className={styles.techGrid}>
           <div className={styles.techItem}>Svelte & SvelteKit</div>
@@ -134,31 +137,61 @@ function RolesSection() {
     <section className={styles.rolesSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          Documentation by Role
+          <Translate id="delegator.roles.title">Documentation by Role</Translate>
         </Heading>
         <p className={styles.sectionSubtitle}>
-          Find the documentation that fits your needs
+          <Translate id="delegator.roles.subtitle">Find the documentation that fits your needs</Translate>
         </p>
         <div className={styles.rolesGrid}>
           <Link to="/delegator/user-manual/participant/getting-started" className={styles.roleCard}>
-            <Heading as="h3">Participant Guide</Heading>
-            <p>Register for a conference and track your application status.</p>
+            <Heading as="h3">
+              <Translate id="delegator.roles.participant.title">Participant Guide</Translate>
+            </Heading>
+            <p>
+              <Translate id="delegator.roles.participant.description">
+                Register for a conference and track your application status.
+              </Translate>
+            </p>
           </Link>
           <Link to="/delegator/user-manual/supervisor/getting-started" className={styles.roleCard}>
-            <Heading as="h3">Supervisor Guide</Heading>
-            <p>Manage your school or group delegation's registration.</p>
+            <Heading as="h3">
+              <Translate id="delegator.roles.supervisor.title">Supervisor Guide</Translate>
+            </Heading>
+            <p>
+              <Translate id="delegator.roles.supervisor.description">
+                Manage your school or group delegation's registration.
+              </Translate>
+            </p>
           </Link>
           <Link to="/delegator/user-manual/reviewer/getting-started" className={styles.roleCard}>
-            <Heading as="h3">Reviewer Guide</Heading>
-            <p>Evaluate applications and manage the review queue.</p>
+            <Heading as="h3">
+              <Translate id="delegator.roles.reviewer.title">Reviewer Guide</Translate>
+            </Heading>
+            <p>
+              <Translate id="delegator.roles.reviewer.description">
+                Evaluate applications and manage the review queue.
+              </Translate>
+            </p>
           </Link>
           <Link to="/delegator/user-manual/participant-care/getting-started" className={styles.roleCard}>
-            <Heading as="h3">PC / PM Guide</Heading>
-            <p>Handle participant communications and project logistics.</p>
+            <Heading as="h3">
+              <Translate id="delegator.roles.pc.title">PC / PM Guide</Translate>
+            </Heading>
+            <p>
+              <Translate id="delegator.roles.pc.description">
+                Handle participant communications and project logistics.
+              </Translate>
+            </p>
           </Link>
           <Link to="/delegator/user-manual/admin/getting-started" className={styles.roleCard}>
-            <Heading as="h3">Admin Guide</Heading>
-            <p>Configure the system and manage the conference.</p>
+            <Heading as="h3">
+              <Translate id="delegator.roles.admin.title">Admin Guide</Translate>
+            </Heading>
+            <p>
+              <Translate id="delegator.roles.admin.description">
+                Configure the system and manage the conference.
+              </Translate>
+            </p>
           </Link>
         </div>
       </div>
@@ -171,19 +204,29 @@ function InProductionSection() {
     <section className={styles.inProductionSection}>
       <div className="container">
         <Heading as="h2" className={styles.sectionTitle}>
-          Powering Real Conferences
+          <Translate id="delegator.production.title">Powering Real Conferences</Translate>
         </Heading>
         <p className={styles.sectionSubtitle}>
-          DELEGATOR is actively used to manage registration for DMUN's flagship conferences
+          <Translate id="delegator.production.subtitle">
+            DELEGATOR is actively used to manage registration for DMUN's flagship conferences
+          </Translate>
         </p>
         <div className={styles.conferencesGrid}>
           <div className={styles.conferenceCard}>
             <Heading as="h3">MUN-SH</Heading>
-            <p>Model United Nations Schleswig-Holstein in Kiel</p>
+            <p>
+              <Translate id="delegator.production.munsh">
+                Model United Nations Schleswig-Holstein in Kiel
+              </Translate>
+            </p>
           </div>
           <div className={styles.conferenceCard}>
             <Heading as="h3">MUNBW</Heading>
-            <p>Model United Nations Baden-Württemberg in Stuttgart</p>
+            <p>
+              <Translate id="delegator.production.munbw">
+                Model United Nations Baden-Württemberg in Stuttgart
+              </Translate>
+            </p>
           </div>
         </div>
       </div>
@@ -195,26 +238,30 @@ function CTASection() {
   return (
     <section className={styles.ctaSection}>
       <div className="container">
-        <Heading as="h2">Ready to Get Started?</Heading>
+        <Heading as="h2">
+          <Translate id="delegator.cta.title">Ready to Get Started?</Translate>
+        </Heading>
         <p>
-          DELEGATOR is free, open source, and battle-tested at real conferences.
-          Start managing your registrations today.
+          <Translate id="delegator.cta.description">
+            DELEGATOR is free, open source, and battle-tested at real conferences.
+            Start managing your registrations today.
+          </Translate>
         </p>
         <div className={styles.ctaButtons}>
           <Link
             className="button button--primary button--lg"
             to="/delegator/user-manual/introduction">
-            Read Documentation
+            <Translate id="delegator.cta.readDocs">Read Documentation</Translate>
           </Link>
           <Link
             className="button button--primary button--lg"
             to="/delegator/selfhost/getting-started">
-            Self-Host Guide
+            <Translate id="delegator.cta.selfHost">Self-Host Guide</Translate>
           </Link>
           <Link
             className="button button--secondary button--lg"
             to="/delegator/developer/setup">
-            Developer Setup
+            <Translate id="delegator.cta.devSetup">Developer Setup</Translate>
           </Link>
         </div>
       </div>
@@ -225,8 +272,11 @@ function CTASection() {
 export default function DelegatorLanding(): ReactNode {
   return (
     <Layout
-      title="DELEGATOR - Registration Management"
-      description="DELEGATOR - Registration and Delegation Management for Model United Nations conferences.">
+      title={translate({ id: 'delegator.meta.title', message: 'DELEGATOR - Registration Management' })}
+      description={translate({
+        id: 'delegator.meta.description',
+        message: 'DELEGATOR - Registration and Delegation Management for Model United Nations conferences.',
+      })}>
       <HeroSection />
       <main>
         <FeaturesSection />

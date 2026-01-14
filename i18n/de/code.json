@@ -1,0 +1,1190 @@
+{
+  "about.meta.title": {
+    "message": "Über uns"
+  },
+  "about.meta.description": {
+    "message": "Über MUNify und Deutsche Model United Nations e.V."
+  },
+  "about.title": {
+    "message": "Über MUNify"
+  },
+  "about.mission.title": {
+    "message": "Unsere Mission"
+  },
+  "about.mission.paragraph1": {
+    "message": "MUNify ist eine Open-Source-Software-Suite, die entwickelt wurde, um die Organisation von Model United Nations Konferenzen einfacher und zugänglicher zu machen. Durch die Bereitstellung kostenloser, professioneller Tools ermöglichen wir Organisatoren weltweit, sich auf das Wesentliche zu konzentrieren: transformative Bildungserlebnisse zu schaffen."
+  },
+  "about.mission.paragraph2": {
+    "message": "Unsere Software übernimmt die technischen Aspekte des Konferenzmanagements – von der Registrierung und Delegationszuweisung bis hin zum Komitee-Sitzungsmanagement und Abstimmungen – damit sich Organisatoren auf Inhalte und Teilnehmererlebnisse konzentrieren können."
+  },
+  "about.dmun.title": {
+    "message": "Über DMUN e.V."
+  },
+  "about.dmun.intro": {
+    "message": "{dmun} (DMUN) ist ein gemeinnütziger deutscher Verein, der 2003 gegründet wurde. Unsere Mission ist \"Politisches Handeln durch politische Bildung\"."
+  },
+  "about.dmun.conferences": {
+    "message": "Wir organisieren jährlich zwei große Model UN Konferenzen in Deutschland:"
+  },
+  "about.dmun.munsh": {
+    "message": "{munsh} (MUN-SH) in Kiel"
+  },
+  "about.dmun.munbw": {
+    "message": "{munbw} (MUNBW) in Stuttgart"
+  },
+  "about.dmun.participants": {
+    "message": "Jede Konferenz zieht etwa 400 Teilnehmer im Alter von 15-21 Jahren an, die UN-Gremien simulieren und dabei Mitgliedsstaaten und NGOs vertreten."
+  },
+  "about.dmun.special": {
+    "message": "Wir bieten auch einzigartige Lernerfahrungen durch besondere Simulationen wie den {icj}, eines der wenigen Moot Courts für Schüler, oder exklusive Krisenkomitees."
+  },
+  "about.ngo.title": {
+    "message": "UN-NGO-Status"
+  },
+  "about.ngo.description": {
+    "message": "Seit 2012 hat DMUN den NGO-Status mit besonderem Beraterstatus beim Wirtschafts- und Sozialrat der Vereinten Nationen (ECOSOC). Diese Anerkennung ermöglicht es uns, auf UN-Ebene für politisches Engagement und staatsbürgerliche Bildung von Jugendlichen einzutreten."
+  },
+  "about.oss.title": {
+    "message": "Open-Source-Bekenntnis"
+  },
+  "about.oss.intro": {
+    "message": "MUNify wird unter der AGPL-3.0-Lizenz veröffentlicht, um sicherzustellen, dass es für die gesamte MUN-Community frei und offen bleibt. Wir glauben, dass:"
+  },
+  "about.oss.belief1": {
+    "message": "Qualitativ hochwertige Konferenz-Tools für alle Organisatoren zugänglich sein sollten"
+  },
+  "about.oss.belief2": {
+    "message": "Teilnehmer nicht extra für Konferenz-Tools bezahlen sollten"
+  },
+  "about.oss.belief3": {
+    "message": "Open Source Zusammenarbeit und Verbesserung ermöglicht"
+  },
+  "about.oss.belief4": {
+    "message": "Transparenz Vertrauen in die Tools schafft, die wir nutzen"
+  },
+  "about.oss.belief5": {
+    "message": "Community-Beiträge Software für alle besser machen"
+  },
+  "about.involved.title": {
+    "message": "Mitmachen"
+  },
+  "about.involved.intro": {
+    "message": "Es gibt viele Möglichkeiten, zu MUNify beizutragen:"
+  },
+  "about.involved.use": {
+    "message": "{action} - Nutze MUNify für deine Konferenz"
+  },
+  "about.involved.use.action": {
+    "message": "Nutzen"
+  },
+  "about.involved.report": {
+    "message": "{action} - Hilf uns, Fehler zu finden und zu beheben"
+  },
+  "about.involved.report.action": {
+    "message": "Probleme melden"
+  },
+  "about.involved.contribute": {
+    "message": "{action} - Reiche Pull Requests ein"
+  },
+  "about.involved.contribute.action": {
+    "message": "Code beitragen"
+  },
+  "about.involved.docs": {
+    "message": "{action} - Hilf anderen beim Lernen"
+  },
+  "about.involved.docs.action": {
+    "message": "Dokumentation verbessern"
+  },
+  "about.involved.spread": {
+    "message": "{action} - Erzähle anderen Organisatoren davon"
+  },
+  "about.involved.spread.action": {
+    "message": "Weitersagen"
+  },
+  "about.involved.github": {
+    "message": "GitHub Organisation"
+  },
+  "about.involved.dmun": {
+    "message": "DMUN Webseite"
+  },
+  "about.contact.title": {
+    "message": "Kontakt"
+  },
+  "about.contact.description": {
+    "message": "Bei Fragen zu MUNify oder DMUN besuche bitte {dmunLink} für Kontaktinformationen."
+  },
+  "imprint.meta.title": {
+    "message": "Impressum"
+  },
+  "imprint.meta.description": {
+    "message": "Impressum - Rechtliche Hinweise für MUNify von Deutsche Model United Nations e.V."
+  },
+  "imprint.title": {
+    "message": "Impressum"
+  },
+  "imprint.legal.title": {
+    "message": "Angaben gemäß § 5 TMG"
+  },
+  "imprint.legal.country": {
+    "message": "Deutschland"
+  },
+  "imprint.represented.title": {
+    "message": "Vertreten durch"
+  },
+  "imprint.represented.board": {
+    "message": "{label} Tade Strehk (Vorsitzender), Jasper Dannenbaum, Emilia Hummel, Maximilian Ilzhöfer, Joshua Mayer, Frederik Schissler, Emily Siegel, Wiebke Wacker"
+  },
+  "imprint.represented.boardLabel": {
+    "message": "Vorstand:"
+  },
+  "imprint.contact.title": {
+    "message": "Kontakt"
+  },
+  "imprint.contact.phone": {
+    "message": "Telefon:"
+  },
+  "imprint.contact.email": {
+    "message": "E-Mail:"
+  },
+  "imprint.contact.website": {
+    "message": "Webseite:"
+  },
+  "imprint.registry.title": {
+    "message": "Registereintrag"
+  },
+  "imprint.registry.court": {
+    "message": "Registergericht:"
+  },
+  "imprint.registry.number": {
+    "message": "Registernummer:"
+  },
+  "imprint.registry.vatId": {
+    "message": "Umsatzsteuer-ID:"
+  },
+  "imprint.responsible.title": {
+    "message": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV"
+  },
+  "imprint.responsible.person": {
+    "message": "Tade Strehk (Vorstandsvorsitzender)"
+  },
+  "imprint.responsible.address": {
+    "message": "Anschrift wie oben"
+  },
+  "imprint.dpo.title": {
+    "message": "Datenschutzbeauftragter"
+  },
+  "imprint.dpo.email": {
+    "message": "E-Mail:"
+  },
+  "imprint.odr.title": {
+    "message": "EU-Streitschlichtung"
+  },
+  "imprint.odr.description": {
+    "message": "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: {link}"
+  },
+  "imprint.odr.email": {
+    "message": "Unsere E-Mail-Adresse finden Sie oben im Impressum."
+  },
+  "imprint.dispute.title": {
+    "message": "Verbraucherstreitbeilegung / Universalschlichtungsstelle"
+  },
+  "imprint.dispute.description": {
+    "message": "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+  },
+  "homepage.hero.description": {
+    "message": "Open-Source-Software-Suite für die Organisation und Durchführung von Model United Nations Konferenzen."
+  },
+  "homepage.hero.builtBy": {
+    "message": "Entwickelt von {dmunLink}"
+  },
+  "homepage.hero.exploreChase": {
+    "message": "CHASE entdecken"
+  },
+  "homepage.hero.exploreDelegator": {
+    "message": "DELEGATOR entdecken"
+  },
+  "homepage.apps.learnMore": {
+    "message": "Mehr erfahren"
+  },
+  "homepage.apps.documentation": {
+    "message": "Dokumentation"
+  },
+  "homepage.apps.chase.description": {
+    "message": "Konferenzmanagement-Software für MUN-Komiteesitzungen."
+  },
+  "homepage.apps.chase.feature1": {
+    "message": "Digitale Rednerlisten"
+  },
+  "homepage.apps.chase.feature2": {
+    "message": "Abstimmungsverfahren"
+  },
+  "homepage.apps.chase.feature3": {
+    "message": "Resolutionsbearbeitung"
+  },
+  "homepage.apps.chase.feature4": {
+    "message": "Sitzungsmanagement"
+  },
+  "homepage.apps.delegator.description": {
+    "message": "Registrierungs- und Delegationsmanagement für MUN-Konferenzen."
+  },
+  "homepage.apps.delegator.feature1": {
+    "message": "Online-Registrierung"
+  },
+  "homepage.apps.delegator.feature2": {
+    "message": "Delegationsmanagement"
+  },
+  "homepage.apps.delegator.feature3": {
+    "message": "Bewerbungsprüfung"
+  },
+  "homepage.apps.delegator.feature4": {
+    "message": "Zahlungsverfolgung"
+  },
+  "homepage.apps.tools.title": {
+    "message": "Tools"
+  },
+  "homepage.apps.tools.description": {
+    "message": "Hilfswerkzeuge für Konferenzorganisation und -management."
+  },
+  "homepage.apps.tools.feature1": {
+    "message": "Badge-Generator"
+  },
+  "homepage.apps.tools.feature2": {
+    "message": "Streamline-Orchestrierung"
+  },
+  "homepage.apps.tools.feature3": {
+    "message": "Und mehr in Kürze"
+  },
+  "homepage.apps.title": {
+    "message": "Die MUNify Suite"
+  },
+  "homepage.apps.subtitle": {
+    "message": "Alles, was du brauchst, um eine erfolgreiche Model United Nations Konferenz durchzuführen"
+  },
+  "homepage.mission.title": {
+    "message": "Unsere Mission"
+  },
+  "homepage.mission.paragraph1": {
+    "message": "MUNify zielt darauf ab, den Zugang zu professionellen Konferenzmanagement-Tools für Model United Nations Veranstaltungen weltweit zu demokratisieren. Durch die Bereitstellung kostenloser Open-Source-Software ermöglichen wir Organisatoren, sich auf das Wesentliche zu konzentrieren: transformative Bildungserlebnisse für junge Menschen zu schaffen, die sich für internationale Politik und Diplomatie interessieren."
+  },
+  "homepage.mission.paragraph2": {
+    "message": "Entwickelt von {dmun}, einem gemeinnützigen deutschen Verein mit NGO-Status bei den Vereinten Nationen, repräsentiert MUNify unser Engagement, unsere Expertise mit der weltweiten MUN-Community zu teilen."
+  },
+  "homepage.oss.title": {
+    "message": "Open-Source-Geist"
+  },
+  "homepage.oss.subtitle": {
+    "message": "MUNify wird offen entwickelt, für die Community, von der Community"
+  },
+  "homepage.oss.freeForever.title": {
+    "message": "Für immer kostenlos"
+  },
+  "homepage.oss.freeForever.description": {
+    "message": "MUNify ist und wird immer kostenlos nutzbar sein. Keine versteckten Kosten, keine Premium-Stufen, keine Anbieterbindung."
+  },
+  "homepage.oss.openSource.title": {
+    "message": "Open Source"
+  },
+  "homepage.oss.openSource.description": {
+    "message": "Unser gesamter Code ist auf GitHub unter der AGPL-3.0-Lizenz verfügbar. Inspizieren, modifizieren und beitragen."
+  },
+  "homepage.oss.selfHosted.title": {
+    "message": "Self-Hosted"
+  },
+  "homepage.oss.selfHosted.description": {
+    "message": "Betreibe MUNify auf deiner eigenen Infrastruktur. Deine Daten bleiben bei dir, und du hast volle Kontrolle über dein Deployment."
+  },
+  "homepage.oss.communityDriven.title": {
+    "message": "Community-getrieben"
+  },
+  "homepage.oss.communityDriven.description": {
+    "message": "Entwickelt von MUN-Organisatoren, für MUN-Organisatoren. Dein Feedback gestaltet die Zukunft von MUNify."
+  },
+  "homepage.oss.viewOnGithub": {
+    "message": "Auf GitHub ansehen"
+  },
+  "homepage.about.title": {
+    "message": "Über DMUN"
+  },
+  "homepage.about.paragraph1": {
+    "message": "{dmun} ist ein gemeinnütziger deutscher Verein, der 2003 gegründet wurde. Wir organisieren jährlich drei große Model UN Konferenzen, die jeweils etwa 400 Teilnehmer im Alter von 15-21 Jahren anziehen."
+  },
+  "homepage.about.paragraph2": {
+    "message": "Seit 2012 haben wir den NGO-Status beim Wirtschafts- und Sozialrat der Vereinten Nationen, was es uns ermöglicht, auf internationaler Ebene für politisches Engagement von Jugendlichen einzutreten."
+  },
+  "homepage.about.learnMore": {
+    "message": "Mehr über DMUN erfahren"
+  },
+  "homepage.meta.title": {
+    "message": "Startseite"
+  },
+  "homepage.meta.description": {
+    "message": "MUNify - Moderne Tools für Model United Nations Konferenzen. Open-Source-Software-Suite von DMUN e.V."
+  },
+  "privacy.meta.title": {
+    "message": "Datenschutzerklärung"
+  },
+  "privacy.meta.description": {
+    "message": "Datenschutzerklärung - Datenschutzhinweise für MUNify von Deutsche Model United Nations e.V."
+  },
+  "privacy.title": {
+    "message": "Datenschutzerklärung"
+  },
+  "privacy.overview.title": {
+    "message": "1. Datenschutz auf einen Blick"
+  },
+  "privacy.overview.general.title": {
+    "message": "Allgemeine Hinweise"
+  },
+  "privacy.overview.general.description": {
+    "message": "Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können."
+  },
+  "privacy.overview.collection.title": {
+    "message": "Datenerfassung auf dieser Website"
+  },
+  "privacy.overview.collection.responsible": {
+    "message": "{question} Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem {imprintLink} dieser Website entnehmen."
+  },
+  "privacy.overview.collection.responsibleQuestion": {
+    "message": "Wer ist verantwortlich für die Datenerfassung auf dieser Website?"
+  },
+  "privacy.overview.collection.imprint": {
+    "message": "Impressum"
+  },
+  "privacy.overview.collection.how": {
+    "message": "{question} Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann es sich z.B. um Daten handeln, die Sie in ein Kontaktformular eingeben. Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website durch unsere IT-Systeme erfasst. Das sind vor allem technische Daten (z.B. Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs)."
+  },
+  "privacy.overview.collection.howQuestion": {
+    "message": "Wie erfassen wir Ihre Daten?"
+  },
+  "privacy.overview.collection.why": {
+    "message": "{question} Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten. Andere Daten können zur Analyse Ihres Nutzerverhaltens verwendet werden."
+  },
+  "privacy.overview.collection.whyQuestion": {
+    "message": "Wofür nutzen wir Ihre Daten?"
+  },
+  "privacy.overview.collection.rights": {
+    "message": "{question} Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine Einwilligung zur Datenverarbeitung erteilt haben, können Sie diese Einwilligung jederzeit für die Zukunft widerrufen. Außerdem haben Sie das Recht, unter bestimmten Umständen die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen."
+  },
+  "privacy.overview.collection.rightsQuestion": {
+    "message": "Welche Rechte haben Sie bezüglich Ihrer Daten?"
+  },
+  "privacy.hosting.title": {
+    "message": "2. Hosting"
+  },
+  "privacy.hosting.intro": {
+    "message": "Wir hosten die Inhalte unserer Website bei folgendem Anbieter:"
+  },
+  "privacy.hosting.external.title": {
+    "message": "Externes Hosting"
+  },
+  "privacy.hosting.external.description1": {
+    "message": "Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert. Hierbei kann es sich v.a. um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten, Kontaktdaten, Namen, Websitezugriffe und sonstige Daten, die über eine Website generiert werden, handeln."
+  },
+  "privacy.hosting.external.description2": {
+    "message": "Das externe Hosting erfolgt zum Zwecke der Vertragserfüllung gegenüber unseren potenziellen und bestehenden Kunden (Art. 6 Abs. 1 lit. b DSGVO) und im Interesse einer sicheren, schnellen und effizienten Bereitstellung unseres Online-Angebots durch einen professionellen Anbieter (Art. 6 Abs. 1 lit. f DSGVO)."
+  },
+  "privacy.general.title": {
+    "message": "3. Allgemeine Hinweise und Pflichtinformationen"
+  },
+  "privacy.general.privacy.title": {
+    "message": "Datenschutz"
+  },
+  "privacy.general.privacy.description1": {
+    "message": "Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung."
+  },
+  "privacy.general.privacy.description2": {
+    "message": "Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben. Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können. Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht."
+  },
+  "privacy.general.controller.title": {
+    "message": "Hinweis zur verantwortlichen Stelle"
+  },
+  "privacy.general.controller.intro": {
+    "message": "Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:"
+  },
+  "privacy.general.controller.country": {
+    "message": "Deutschland"
+  },
+  "privacy.general.controller.phone": {
+    "message": "Telefon:"
+  },
+  "privacy.general.controller.email": {
+    "message": "E-Mail:"
+  },
+  "privacy.general.controller.definition": {
+    "message": "Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z.B. Namen, E-Mail-Adressen o.ä.) entscheidet."
+  },
+  "privacy.general.storage.title": {
+    "message": "Speicherdauer"
+  },
+  "privacy.general.storage.description": {
+    "message": "Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder eine Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern wir keine anderen rechtlich zulässigen Gründe für die Speicherung Ihrer personenbezogenen Daten haben."
+  },
+  "privacy.general.dpo.title": {
+    "message": "Datenschutzbeauftragter"
+  },
+  "privacy.general.dpo.intro": {
+    "message": "Wir haben einen Datenschutzbeauftragten benannt:"
+  },
+  "privacy.general.dpo.email": {
+    "message": "E-Mail:"
+  },
+  "privacy.general.revocation.title": {
+    "message": "Widerruf Ihrer Einwilligung zur Datenverarbeitung"
+  },
+  "privacy.general.revocation.description": {
+    "message": "Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt."
+  },
+  "privacy.general.portability.title": {
+    "message": "Recht auf Datenübertragbarkeit"
+  },
+  "privacy.general.portability.description": {
+    "message": "Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen, maschinenlesbaren Format aushändigen zu lassen."
+  },
+  "privacy.general.access.title": {
+    "message": "Auskunft, Löschung und Berichtigung"
+  },
+  "privacy.general.access.description": {
+    "message": "Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung oder Löschung dieser Daten."
+  },
+  "privacy.general.restriction.title": {
+    "message": "Recht auf Einschränkung der Verarbeitung"
+  },
+  "privacy.general.restriction.description": {
+    "message": "Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Hierzu können Sie sich jederzeit an uns wenden."
+  },
+  "privacy.collection.title": {
+    "message": "4. Datenerfassung auf dieser Website"
+  },
+  "privacy.collection.logs.title": {
+    "message": "Server-Log-Dateien"
+  },
+  "privacy.collection.logs.description": {
+    "message": "Der Provider der Seiten erhebt und speichert automatisch Informationen in so genannten Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt. Dies sind:"
+  },
+  "privacy.collection.logs.browserType": {
+    "message": "Browsertyp und Browserversion"
+  },
+  "privacy.collection.logs.os": {
+    "message": "verwendetes Betriebssystem"
+  },
+  "privacy.collection.logs.referrer": {
+    "message": "Referrer URL"
+  },
+  "privacy.collection.logs.hostname": {
+    "message": "Hostname des zugreifenden Rechners"
+  },
+  "privacy.collection.logs.time": {
+    "message": "Uhrzeit der Serveranfrage"
+  },
+  "privacy.collection.logs.ip": {
+    "message": "IP-Adresse"
+  },
+  "privacy.collection.logs.noMerge": {
+    "message": "Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen."
+  },
+  "privacy.collection.logs.legalBasis": {
+    "message": "Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der Optimierung seiner Website – hierzu müssen die Server-Log-Dateien erfasst werden."
+  },
+  "privacy.munify.title": {
+    "message": "5. MUNify Anwendungen"
+  },
+  "privacy.munify.intro": {
+    "message": "Bei der Nutzung unserer MUNify-Anwendungen (CHASE und DELEGATOR) werden zusätzliche personenbezogene Daten verarbeitet, die für den Betrieb der Model United Nations Konferenzen erforderlich sind."
+  },
+  "privacy.munify.delegator.title": {
+    "message": "DELEGATOR - Registrierungssystem"
+  },
+  "privacy.munify.delegator.intro": {
+    "message": "Bei der Registrierung für eine Konferenz werden folgende Daten erhoben:"
+  },
+  "privacy.munify.delegator.data1": {
+    "message": "Name und Kontaktdaten"
+  },
+  "privacy.munify.delegator.data2": {
+    "message": "Schulzugehörigkeit / Organisation"
+  },
+  "privacy.munify.delegator.data3": {
+    "message": "Präferenzen für Komitees und Ländervertretungen"
+  },
+  "privacy.munify.delegator.data4": {
+    "message": "Zahlungsinformationen"
+  },
+  "privacy.munify.delegator.retention": {
+    "message": "Diese Daten werden ausschließlich für die Durchführung der Konferenz verwendet und ein Jahr nach der letzten Anmeldung oder Konferenzteilnahme automatisch gelöscht."
+  },
+  "privacy.munify.chase.title": {
+    "message": "CHASE - Konferenzmanagement"
+  },
+  "privacy.munify.chase.intro": {
+    "message": "Während der Konferenz werden in CHASE folgende Daten verarbeitet:"
+  },
+  "privacy.munify.chase.data1": {
+    "message": "Zuordnung zu Komitees und Ländervertretungen"
+  },
+  "privacy.munify.chase.data2": {
+    "message": "Redebeiträge und Abstimmungsverhalten"
+  },
+  "privacy.munify.chase.data3": {
+    "message": "Eingereichte Dokumente und Resolutionen"
+  },
+  "privacy.munify.chase.retention": {
+    "message": "Diese Daten dienen der Durchführung der Simulation und werden nach Konferenzende entsprechend unserer Aufbewahrungsrichtlinien behandelt."
+  },
+  "privacy.contact.title": {
+    "message": "6. Kontakt"
+  },
+  "privacy.contact.description": {
+    "message": "Bei Fragen zum Datenschutz wenden Sie sich bitte an unseren Datenschutzbeauftragten:"
+  },
+  "privacy.contact.email": {
+    "message": "E-Mail:"
+  },
+  "delegator.hero.subtitle": {
+    "message": "Registrierung und Delegationsmanagement"
+  },
+  "delegator.hero.description": {
+    "message": "Einheitliche Registrierungsplattform für MUN-Konferenzen. Teilnehmer können sich einzeln oder als Gruppe anmelden, ihren Fortschritt über ein persönliches Dashboard verfolgen und während des gesamten Prozesses informiert bleiben."
+  },
+  "delegator.hero.readDocs": {
+    "message": "Dokumentation lesen"
+  },
+  "delegator.hero.viewGithub": {
+    "message": "Auf GitHub ansehen"
+  },
+  "delegator.hero.seeItLive": {
+    "message": "Live ansehen"
+  },
+  "delegator.features.registration.title": {
+    "message": "Online-Registrierung"
+  },
+  "delegator.features.registration.description": {
+    "message": "Bewerbungen von Einzelpersonen und Delegationen über ein benutzerfreundliches Online-Formular annehmen. Anpassbare Felder und Dokumenten-Uploads."
+  },
+  "delegator.features.delegation.title": {
+    "message": "Delegationsmanagement"
+  },
+  "delegator.features.delegation.description": {
+    "message": "Betreuer können Delegationen erstellen, Mitglieder einladen und den Registrierungsfortschritt ihrer Gruppe verfolgen."
+  },
+  "delegator.features.review.title": {
+    "message": "Bewerbungsprüfung"
+  },
+  "delegator.features.review.description": {
+    "message": "Optimierter Prüfungsworkflow für dein Team. Bewerbungen bewerten, Notizen hinzufügen und effizient Entscheidungen treffen."
+  },
+  "delegator.features.payment.title": {
+    "message": "Zahlungsverfolgung"
+  },
+  "delegator.features.payment.description": {
+    "message": "Registrierungsgebühren und Zahlungsstatus verfolgen. Bereit für Integration mit Zahlungsanbietern."
+  },
+  "delegator.features.communications.title": {
+    "message": "Automatisierte Kommunikation"
+  },
+  "delegator.features.communications.description": {
+    "message": "Anpassbare E-Mail-Vorlagen für Bestätigungen, Erinnerungen und Statusupdates. Teilnehmer bleiben informiert."
+  },
+  "delegator.features.reporting.title": {
+    "message": "Berichte & Analysen"
+  },
+  "delegator.features.reporting.description": {
+    "message": "Berichte über Registrierungsfortschritt, Demografie und mehr generieren. Daten für weitere Analysen exportieren."
+  },
+  "delegator.features.chase.title": {
+    "message": "Funktioniert mit CHASE"
+  },
+  "delegator.features.chase.description": {
+    "message": "Nahtlose Integration mit MUNify CHASE für Sitzungsmanagement. Ein Ökosystem für deine gesamte Konferenz."
+  },
+  "delegator.features.title": {
+    "message": "Funktionen"
+  },
+  "delegator.tech.title": {
+    "message": "Mit moderner Technologie gebaut"
+  },
+  "delegator.tech.subtitle": {
+    "message": "Ein robuster Stack für zuverlässiges Registrierungsmanagement"
+  },
+  "delegator.roles.title": {
+    "message": "Dokumentation nach Rolle"
+  },
+  "delegator.roles.subtitle": {
+    "message": "Finde die Dokumentation, die zu deinen Bedürfnissen passt"
+  },
+  "delegator.roles.participant.title": {
+    "message": "Teilnehmer-Guide"
+  },
+  "delegator.roles.participant.description": {
+    "message": "Für eine Konferenz registrieren und den Bewerbungsstatus verfolgen."
+  },
+  "delegator.roles.supervisor.title": {
+    "message": "Betreuer-Guide"
+  },
+  "delegator.roles.supervisor.description": {
+    "message": "Die Registrierung deiner Schul- oder Gruppendelegation verwalten."
+  },
+  "delegator.roles.reviewer.title": {
+    "message": "Reviewer-Guide"
+  },
+  "delegator.roles.reviewer.description": {
+    "message": "Bewerbungen evaluieren und die Prüfungswarteschlange verwalten."
+  },
+  "delegator.roles.pc.title": {
+    "message": "PC / PL Guide"
+  },
+  "delegator.roles.pc.description": {
+    "message": "Teilnehmerkommunikation und Projektlogistik handhaben."
+  },
+  "delegator.roles.admin.title": {
+    "message": "Admin-Guide"
+  },
+  "delegator.roles.admin.description": {
+    "message": "Das System konfigurieren und die Konferenz verwalten."
+  },
+  "delegator.production.title": {
+    "message": "Im Einsatz bei echten Konferenzen"
+  },
+  "delegator.production.subtitle": {
+    "message": "DELEGATOR wird aktiv für die Registrierung bei DMUNs Flaggschiff-Konferenzen eingesetzt"
+  },
+  "delegator.production.munsh": {
+    "message": "Model United Nations Schleswig-Holstein in Kiel"
+  },
+  "delegator.production.munbw": {
+    "message": "Model United Nations Baden-Württemberg in Stuttgart"
+  },
+  "delegator.cta.title": {
+    "message": "Bereit loszulegen?"
+  },
+  "delegator.cta.description": {
+    "message": "DELEGATOR ist kostenlos, Open Source und bei echten Konferenzen getestet. Starte noch heute mit deinem Registrierungsmanagement."
+  },
+  "delegator.cta.readDocs": {
+    "message": "Dokumentation lesen"
+  },
+  "delegator.cta.selfHost": {
+    "message": "Self-Host Guide"
+  },
+  "delegator.cta.devSetup": {
+    "message": "Entwickler-Setup"
+  },
+  "delegator.meta.title": {
+    "message": "DELEGATOR - Registrierungsmanagement"
+  },
+  "delegator.meta.description": {
+    "message": "DELEGATOR - Registrierung und Delegationsmanagement für Model United Nations Konferenzen."
+  },
+  "tools.hero.title": {
+    "message": "MUNify Tools"
+  },
+  "tools.hero.subtitle": {
+    "message": "Hilfswerkzeuge für Konferenzorganisation"
+  },
+  "tools.hero.description": {
+    "message": "Eine Sammlung nützlicher Tools für die Organisation und Durchführung von Model United Nations Konferenzen."
+  },
+  "tools.toolCard.documentation": {
+    "message": "Dokumentation"
+  },
+  "tools.badgeGenerator.title": {
+    "message": "Badge-Generator"
+  },
+  "tools.badgeGenerator.description": {
+    "message": "Professionelle Konferenz-Badges und Länderschilder erstellen. Unterstützt benutzerdefinierte Vorlagen, Massenerstellung und verschiedene Ausgabeformate."
+  },
+  "tools.streamline.title": {
+    "message": "Streamline"
+  },
+  "tools.streamline.description": {
+    "message": "Orchestrierungs- und Synchronisierungsdienst zur Koordination mehrerer MUNify-Anwendungen. Hält deine Services synchron."
+  },
+  "tools.available.title": {
+    "message": "Verfügbare Tools"
+  },
+  "tools.other.title": {
+    "message": "Weitere Tools"
+  },
+  "tools.other.subtitle": {
+    "message": "Zusätzliche Hilfsmittel in der DMUN-Organisation verfügbar"
+  },
+  "tools.other.masterplan.description": {
+    "message": "Masterpläne aus Google Sheets in Slack-Kalendernachrichten konvertieren."
+  },
+  "tools.other.viewOnGithub": {
+    "message": "Auf GitHub ansehen"
+  },
+  "tools.other.quest.description": {
+    "message": "Konferenz-Gamification-Tool (in Entwicklung)."
+  },
+  "tools.other.stock.description": {
+    "message": "Inventarverwaltung für Konferenzmaterialien (geplant)."
+  },
+  "tools.cta.title": {
+    "message": "Möchtest du beitragen?"
+  },
+  "tools.cta.description": {
+    "message": "Alle MUNify-Tools sind Open Source. Funktionen beitragen, Fehler melden oder eigene Tools bauen."
+  },
+  "tools.cta.viewRepos": {
+    "message": "Alle Repositories ansehen"
+  },
+  "tools.cta.contributing": {
+    "message": "Beitrags-Guide"
+  },
+  "tools.meta.title": {
+    "message": "MUNify Tools"
+  },
+  "tools.meta.description": {
+    "message": "Hilfswerkzeuge für die Organisation und Durchführung von Model United Nations Konferenzen."
+  },
+  "chase.hero.subtitle": {
+    "message": "CHAiring SoftwarE"
+  },
+  "chase.hero.description": {
+    "message": "Konferenzmanagement-Software für MUN-Komiteesitzungen. Debatten mit digitalen Rednerlisten, Abstimmungssystemen und Resolutionsbearbeitung verwalten - alles in Echtzeit über alle Teilnehmer synchronisiert."
+  },
+  "chase.hero.readDocs": {
+    "message": "Dokumentation lesen"
+  },
+  "chase.hero.viewGithub": {
+    "message": "Auf GitHub ansehen"
+  },
+  "chase.hero.seeItLive": {
+    "message": "Live ansehen"
+  },
+  "chase.features.speakersList.title": {
+    "message": "Rednerlisten-Management"
+  },
+  "chase.features.speakersList.description": {
+    "message": "Die Allgemeine Rednerliste und Redner bei moderierten Debatten einfach verwalten. Redner in Echtzeit hinzufügen, entfernen und neu ordnen."
+  },
+  "chase.features.voting.title": {
+    "message": "Digitale Abstimmung"
+  },
+  "chase.features.voting.description": {
+    "message": "Verfahrens- und Sachabstimmungen elektronisch durchführen. Unterstützung für Placard-Abstimmungen und namentliche Abstimmungen mit automatischer Auszählung."
+  },
+  "chase.features.session.title": {
+    "message": "Sitzungsmanagement"
+  },
+  "chase.features.session.description": {
+    "message": "Sitzungsstatus verfolgen, Caucus verwalten und Komiteeaktivitäten koordinieren. Eingebaute Timer und Statusübergänge."
+  },
+  "chase.features.multiRole.title": {
+    "message": "Multi-Rollen-Unterstützung"
+  },
+  "chase.features.multiRole.description": {
+    "message": "Maßgeschneiderte Oberflächen für Vorsitzende, Delegierte und Administratoren. Jede Rolle sieht genau das, was sie braucht."
+  },
+  "chase.features.realtime.title": {
+    "message": "Echtzeit-Updates"
+  },
+  "chase.features.realtime.description": {
+    "message": "Alle Änderungen werden sofort auf allen verbundenen Geräten synchronisiert. Alle bleiben auf dem gleichen Stand."
+  },
+  "chase.features.selfHosted.title": {
+    "message": "Self-Hosted"
+  },
+  "chase.features.selfHosted.description": {
+    "message": "Auf eigener Infrastruktur bereitstellen. Deine Daten bleiben bei dir. Volle Kontrolle über deine Konferenz."
+  },
+  "chase.features.delegator.title": {
+    "message": "Funktioniert mit DELEGATOR"
+  },
+  "chase.features.delegator.description": {
+    "message": "Nahtlose Integration mit MUNify DELEGATOR für Teilnehmermanagement. Ein Ökosystem für deine gesamte Konferenz."
+  },
+  "chase.features.title": {
+    "message": "Funktionen"
+  },
+  "chase.roles.title": {
+    "message": "Dokumentation nach Rolle"
+  },
+  "chase.roles.subtitle": {
+    "message": "Finde die Dokumentation, die zu deinen Bedürfnissen passt"
+  },
+  "chase.roles.chair.title": {
+    "message": "Vorsitz-Guide"
+  },
+  "chase.roles.chair.description": {
+    "message": "Lerne, wie du Komiteesitzungen, Rednerlisten und Abstimmungsverfahren verwaltest."
+  },
+  "chase.roles.delegate.title": {
+    "message": "Delegierten-Guide"
+  },
+  "chase.roles.delegate.description": {
+    "message": "Lerne, wie du an Debatten teilnimmst, Anträge einreichst und CHASE effektiv nutzt."
+  },
+  "chase.roles.admin.title": {
+    "message": "Admin-Guide"
+  },
+  "chase.roles.admin.description": {
+    "message": "Lerne, wie du Konferenzen einrichtest, Benutzer verwaltest und CHASE konfigurierst."
+  },
+  "chase.tech.title": {
+    "message": "Mit moderner Technologie gebaut"
+  },
+  "chase.tech.subtitle": {
+    "message": "Ein robuster Stack für zuverlässiges Konferenzmanagement"
+  },
+  "chase.production.title": {
+    "message": "Im Einsatz bei echten Konferenzen"
+  },
+  "chase.production.subtitle": {
+    "message": "CHASE wird aktiv für Komiteesitzungen bei DMUNs Flaggschiff-Konferenzen eingesetzt"
+  },
+  "chase.production.munsh": {
+    "message": "Model United Nations Schleswig-Holstein in Kiel"
+  },
+  "chase.production.munbw": {
+    "message": "Model United Nations Baden-Württemberg in Stuttgart"
+  },
+  "chase.cta.title": {
+    "message": "Bereit loszulegen?"
+  },
+  "chase.cta.description": {
+    "message": "CHASE ist kostenlos, Open Source und wird aktiv entwickelt. Bereits bei DMUN-Konferenzen getestet, ist es bereit, dein nächstes MUN-Event zu unterstützen."
+  },
+  "chase.cta.readDocs": {
+    "message": "Dokumentation lesen"
+  },
+  "chase.cta.selfHost": {
+    "message": "Self-Host Guide"
+  },
+  "chase.cta.devSetup": {
+    "message": "Entwickler-Setup"
+  },
+  "chase.meta.title": {
+    "message": "CHASE - Konferenzmanagement"
+  },
+  "chase.meta.description": {
+    "message": "CHASE - Conference Hosting and Session Environment. Digitale Tools für die Verwaltung von Model United Nations Komiteesitzungen."
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Die Seite ist abgestürzt.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archiv",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archiv",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Zurück nach oben scrollen",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navigation der Blog-Listenseite",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Neuere Einträge",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Ältere Einträge",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Blog Post Seiten Navigation",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Neuer Post",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Älterer Post",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "Systemeinstellung",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "heller Modus",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "dunkler Modus",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Umschalten zwischen dunkler und heller Ansicht (momentan {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Alle Tags anzeigen",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Breadcrumbs",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 Eintrag|{count} Einträge",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Dokumentation Seiten",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Zurück",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Weiter",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Ein doc getaggt|{count} docs getaggt",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} mit \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Das ist die unveröffentlichte Dokumentation für {siteTitle} {versionLabel}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Das ist die Dokumentation für {siteTitle} {versionLabel} und wird nicht weiter gewartet.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Für die aktuellste Dokumentation bitte auf {latestVersionLink} ({versionLabel}) gehen.",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "letzte Version",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Diese Seite bearbeiten",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Direkter Link zur {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " am {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " von {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Letztes Update{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versionen",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Seite nicht gefunden",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Schließen",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "Vorsicht",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "Gefahr",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "Info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "Hinweis",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "Tipp",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "Warnung",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navigation der letzten Beiträge im Blog",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Sidebar-Kategorie '{label}' ausklappen",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Sidebar-Kategorie '{label}' einklappen",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(öffnet in neuem Tab)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Hauptnavigation",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Sprachen",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.NotFound.p1": {
+    "message": "Wir konnten nicht finden, wonach Sie gesucht haben.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Bitte kontaktieren Sie den Besitzer der Seite, die Sie mit der ursprünglichen URL verlinkt hat, und teilen Sie ihm mit, dass der Link nicht mehr funktioniert.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Auf dieser Seite",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Eine Minute Lesezeit|{readingTime} Minuten Lesezeit",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Mehr lesen",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Mehr lesen über {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Zeilenumbruch umschalten",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Kopieren",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Kopiert",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "In die Zwischenablage kopieren",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Startseite",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Seitenleiste einklappen",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Seitenleiste einklappen",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Dokumentations-Sidebar",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Dropdown ausklappen",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Dropdown einklappen",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Seitenleiste ausklappen",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Seitenleiste ausklappen",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Navigationsleiste schließen",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Navigationsleiste umschalten",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Zurück zum Hauptmenü",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Ein Post|{count} Posts",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} getaggt mit \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autoren",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Alle Autoren anzeigen",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Dieser Autor hat noch keine Beiträge geschrieben.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Nicht gelistete Seite",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Diese Seite ist nicht gelistet. Suchmaschinen werden sie nicht indexieren, und nur Benutzer mit einem direkten Link können darauf zugreifen.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Entwurfsseite",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Diese Seite ist ein Entwurf. Sie wird nur im Entwicklungsmodus sichtbar sein und vom Produktions-Build ausgeschlossen.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Nochmal versuchen",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Zum Hauptinhalt springen",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  }
+}

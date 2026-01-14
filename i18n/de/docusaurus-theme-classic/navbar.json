@@ -1,0 +1,58 @@
+{
+  "title": {
+    "message": "MUNify",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "MUNify Logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Apps": {
+    "message": "Apps",
+    "description": "Navbar item with label Apps"
+  },
+  "item.label.Docs": {
+    "message": "Docs",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Blog": {
+    "message": "Blog",
+    "description": "Navbar item with label Blog"
+  },
+  "item.label.About": {
+    "message": "About",
+    "description": "Navbar item with label About"
+  },
+  "item.label.CHASE": {
+    "message": "CHASE",
+    "description": "Navbar item with label CHASE"
+  },
+  "item.label.DELEGATOR": {
+    "message": "DELEGATOR",
+    "description": "Navbar item with label DELEGATOR"
+  },
+  "item.label.Badge Generator": {
+    "message": "Badge Generator",
+    "description": "Navbar item with label Badge Generator"
+  },
+  "item.label.Streamline": {
+    "message": "Streamline",
+    "description": "Navbar item with label Streamline"
+  },
+  "item.label.All Tools": {
+    "message": "All Tools",
+    "description": "Navbar item with label All Tools"
+  },
+  "item.label.CHASE Documentation": {
+    "message": "CHASE Documentation",
+    "description": "Navbar item with label CHASE Documentation"
+  },
+  "item.label.DELEGATOR Documentation": {
+    "message": "DELEGATOR Documentation",
+    "description": "Navbar item with label DELEGATOR Documentation"
+  },
+  "item.label.Tools Documentation": {
+    "message": "Tools Documentation",
+    "description": "Navbar item with label Tools Documentation"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.delegatorSidebar.category.User Manual": {
+    "message": "User Manual",
+    "description": "The label for category 'User Manual' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Participant Guide": {
+    "message": "Participant Guide",
+    "description": "The label for category 'Participant Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Participant Guide.link.generated-index.title": {
+    "message": "Participant Guide",
+    "description": "The generated-index page title for category 'Participant Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Participant Guide.link.generated-index.description": {
+    "message": "Documentation for conference participants registering and managing their applications.",
+    "description": "The generated-index page description for category 'Participant Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Supervisor Guide": {
+    "message": "Supervisor Guide",
+    "description": "The label for category 'Supervisor Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Supervisor Guide.link.generated-index.title": {
+    "message": "Supervisor Guide",
+    "description": "The generated-index page title for category 'Supervisor Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Supervisor Guide.link.generated-index.description": {
+    "message": "Documentation for delegation supervisors managing group registrations.",
+    "description": "The generated-index page description for category 'Supervisor Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Reviewer Guide": {
+    "message": "Reviewer Guide",
+    "description": "The label for category 'Reviewer Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Reviewer Guide.link.generated-index.title": {
+    "message": "Reviewer Guide",
+    "description": "The generated-index page title for category 'Reviewer Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Reviewer Guide.link.generated-index.description": {
+    "message": "Documentation for application reviewers.",
+    "description": "The generated-index page description for category 'Reviewer Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Participant Care / Project Management": {
+    "message": "Participant Care / Project Management",
+    "description": "The label for category 'Participant Care / Project Management' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Admin Guide": {
+    "message": "Admin Guide",
+    "description": "The label for category 'Admin Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Admin Guide.link.generated-index.title": {
+    "message": "Administrator Guide",
+    "description": "The generated-index page title for category 'Admin Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Admin Guide.link.generated-index.description": {
+    "message": "Documentation for DELEGATOR administrators.",
+    "description": "The generated-index page description for category 'Admin Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Self-Hosting": {
+    "message": "Self-Hosting",
+    "description": "The label for category 'Self-Hosting' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Self-Hosting.link.generated-index.title": {
+    "message": "Self-Hosting Guide",
+    "description": "The generated-index page title for category 'Self-Hosting' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Self-Hosting.link.generated-index.description": {
+    "message": "Deploy and run DELEGATOR on your own infrastructure.",
+    "description": "The generated-index page description for category 'Self-Hosting' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Developer Documentation": {
+    "message": "Developer Documentation",
+    "description": "The label for category 'Developer Documentation' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Developer Documentation.link.generated-index.title": {
+    "message": "Developer Documentation",
+    "description": "The generated-index page title for category 'Developer Documentation' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Developer Documentation.link.generated-index.description": {
+    "message": "Technical documentation for DELEGATOR developers.",
+    "description": "The generated-index page description for category 'Developer Documentation' in sidebar 'delegatorSidebar'"
+  }
+}

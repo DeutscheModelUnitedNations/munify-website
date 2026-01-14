@@ -1,0 +1,66 @@
+{
+  "link.title.Applications": {
+    "message": "Applications",
+    "description": "The title of the footer links column with title=Applications in the footer"
+  },
+  "link.title.Documentation": {
+    "message": "Documentation",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Community": {
+    "message": "Community",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.Legal": {
+    "message": "Legal",
+    "description": "The title of the footer links column with title=Legal in the footer"
+  },
+  "link.item.label.CHASE": {
+    "message": "CHASE",
+    "description": "The label of footer link with label=CHASE linking to /chase"
+  },
+  "link.item.label.DELEGATOR": {
+    "message": "DELEGATOR",
+    "description": "The label of footer link with label=DELEGATOR linking to /delegator"
+  },
+  "link.item.label.Tools": {
+    "message": "Tools",
+    "description": "The label of footer link with label=Tools linking to /tools"
+  },
+  "link.item.label.CHASE Docs": {
+    "message": "CHASE Docs",
+    "description": "The label of footer link with label=CHASE Docs linking to /chase/user-manual/introduction"
+  },
+  "link.item.label.DELEGATOR Docs": {
+    "message": "DELEGATOR Docs",
+    "description": "The label of footer link with label=DELEGATOR Docs linking to /delegator/user-manual/introduction"
+  },
+  "link.item.label.Developer Guides": {
+    "message": "Developer Guides",
+    "description": "The label of footer link with label=Developer Guides linking to /chase/developer/setup"
+  },
+  "link.item.label.Blog": {
+    "message": "Blog",
+    "description": "The label of footer link with label=Blog linking to /blog"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub",
+    "description": "The label of footer link with label=GitHub linking to https://github.com/DeutscheModelUnitedNations"
+  },
+  "link.item.label.DMUN e.V.": {
+    "message": "DMUN e.V.",
+    "description": "The label of footer link with label=DMUN e.V. linking to https://dmun.de"
+  },
+  "link.item.label.Imprint": {
+    "message": "Imprint",
+    "description": "The label of footer link with label=Imprint linking to /imprint"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Privacy Policy",
+    "description": "The label of footer link with label=Privacy Policy linking to /privacy"
+  },
+  "copyright": {
+    "message": "Copyright 2026 DMUN e.V. Built with Docusaurus.",
+    "description": "The footer copyright"
+  }
+}

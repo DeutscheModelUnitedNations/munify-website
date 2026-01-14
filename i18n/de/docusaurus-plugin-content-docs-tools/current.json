@@ -1,0 +1,42 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.toolsSidebar.category.Badge Generator": {
+    "message": "Badge Generator",
+    "description": "The label for category 'Badge Generator' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Badge Generator.link.generated-index.title": {
+    "message": "Badge Generator",
+    "description": "The generated-index page title for category 'Badge Generator' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Badge Generator.link.generated-index.description": {
+    "message": "Create professional conference badges and placards with ease.",
+    "description": "The generated-index page description for category 'Badge Generator' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Streamline": {
+    "message": "Streamline",
+    "description": "The label for category 'Streamline' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Streamline.link.generated-index.title": {
+    "message": "Streamline",
+    "description": "The generated-index page title for category 'Streamline' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Streamline.link.generated-index.description": {
+    "message": "Orchestration and synchronization of MUNify services.",
+    "description": "The generated-index page description for category 'Streamline' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Developer Documentation": {
+    "message": "Developer Documentation",
+    "description": "The label for category 'Developer Documentation' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Developer Documentation.link.generated-index.title": {
+    "message": "Tools Developer Documentation",
+    "description": "The generated-index page title for category 'Developer Documentation' in sidebar 'toolsSidebar'"
+  },
+  "sidebar.toolsSidebar.category.Developer Documentation.link.generated-index.description": {
+    "message": "Technical documentation for utility tools developers.",
+    "description": "The generated-index page description for category 'Developer Documentation' in sidebar 'toolsSidebar'"
+  }
+}
