@@ -158,6 +158,31 @@ function TechSection() {
   );
 }
 
+function InProductionSection() {
+  return (
+    <section className={styles.inProductionSection}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          Powering Real Conferences
+        </Heading>
+        <p className={styles.sectionSubtitle}>
+          CHASE is actively used to run committee sessions at DMUN's flagship conferences
+        </p>
+        <div className={styles.conferencesGrid}>
+          <div className={styles.conferenceCard}>
+            <Heading as="h3">MUN-SH</Heading>
+            <p>Model United Nations Schleswig-Holstein in Kiel</p>
+          </div>
+          <div className={styles.conferenceCard}>
+            <Heading as="h3">MUNBW</Heading>
+            <p>Model United Nations Baden-Württemberg in Stuttgart</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CTASection() {
   return (
     <section className={styles.ctaSection}>
@@ -198,6 +223,7 @@ export default function ChaseLanding(): ReactNode {
       <main>
         <FeaturesSection />
         <TechSection />
+        <InProductionSection />
         <RolesSection />
         <CTASection />
       </main>

@@ -106,6 +106,29 @@ function FeaturesSection() {
   );
 }
 
+function TechSection() {
+  return (
+    <section className={styles.techSection}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          Built with Modern Tech
+        </Heading>
+        <p className={styles.sectionSubtitle}>
+          A robust stack for reliable registration management
+        </p>
+        <div className={styles.techGrid}>
+          <div className={styles.techItem}>Svelte & SvelteKit</div>
+          <div className={styles.techItem}>TypeScript</div>
+          <div className={styles.techItem}>PostgreSQL</div>
+          <div className={styles.techItem}>GraphQL</div>
+          <div className={styles.techItem}>Docker</div>
+          <div className={styles.techItem}>OIDC Auth</div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function RolesSection() {
   return (
     <section className={styles.rolesSection}>
@@ -207,6 +230,7 @@ export default function DelegatorLanding(): ReactNode {
       <HeroSection />
       <main>
         <FeaturesSection />
+        <TechSection />
         <InProductionSection />
         <RolesSection />
         <CTASection />
