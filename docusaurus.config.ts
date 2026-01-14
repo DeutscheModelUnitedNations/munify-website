@@ -18,10 +18,7 @@ const config: Config = {
   projectName: 'munify-docs',
 
   onBrokenLinks: 'throw',
-
-  markdown: {
-    onBrokenMarkdownLinks: 'warn',
-  },
+  onBrokenMarkdownLinks: 'warn',
 
   i18n: {
     defaultLocale: 'en',
