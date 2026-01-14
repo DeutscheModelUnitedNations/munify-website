@@ -65,6 +65,20 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'Self-Hosting',
+      collapsed: true,
+      link: {
+        type: 'generated-index',
+        title: 'Self-Hosting Guide',
+        description: 'Deploy and run CHASE on your own infrastructure.',
+        slug: '/selfhost',
+      },
+      items: [
+        'selfhost/getting-started',
+      ],
+    },
+    {
+      type: 'category',
       label: 'Developer Documentation',
       collapsed: true,
       link: {

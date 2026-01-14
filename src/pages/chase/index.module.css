@@ -9,6 +9,13 @@
   color: #ffffff;
 }
 
+.heroLogo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 1rem;
+}
+
 .heroBanner .hero__title {
   color: #ffffff;
   font-size: 4rem;
@@ -87,10 +94,34 @@
   color: var(--ifm-color-emphasis-700);
 }
 
+/* Tech Section */
+.techSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-color);
+  text-align: center;
+}
+
+.techGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.techItem {
+  padding: 0.75rem 1.5rem;
+  background: var(--ifm-background-surface-color);
+  border-radius: var(--ifm-global-radius);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  font-weight: 500;
+  color: var(--chase-accent);
+}
+
 /* Roles Section */
 .rolesSection {
   padding: 4rem 0;
-  background: var(--ifm-background-color);
+  background: var(--ifm-background-surface-color);
 }
 
 .rolesGrid {

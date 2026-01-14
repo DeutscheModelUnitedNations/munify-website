@@ -12,6 +12,12 @@
   color: #ffffff;
 }
 
+.heroLogo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
 .heroBanner .hero__title {
   color: #ffffff;
   font-size: 4rem;

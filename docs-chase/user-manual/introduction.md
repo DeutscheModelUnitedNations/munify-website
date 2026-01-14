@@ -4,6 +4,8 @@ title: Introduction to CHASE
 description: Overview of MUNify CHASE - Conference Management Software for Model United Nations
 ---
 
+<img src="/img/chase.png" alt="CHASE" style={{width: '120px', display: 'block', margin: '0 auto 1rem', borderRadius: '1rem'}} />
+
 # Introduction to CHASE
 
 **CHASE** (Conference Hosting and Session Environment) is MUNify's conference management software designed to simplify and streamline Model United Nations committee sessions.

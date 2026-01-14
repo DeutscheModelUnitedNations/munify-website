@@ -10,6 +10,7 @@ function HeroSection() {
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
+        <img src="/img/delegator.png" alt="DELEGATOR" className={styles.heroLogo} />
         <Heading as="h1" className="hero__title">
           DELEGATOR
         </Heading>
@@ -17,8 +18,9 @@ function HeroSection() {
           Registration and Delegation Management
         </p>
         <p className={styles.heroDescription}>
-          Streamline your conference registration process. Handle applications,
-          manage delegations, and track participants all in one place.
+          Unified registration platform for MUN conferences. Participants can register
+          individually or as groups, track their progress through a personal dashboard,
+          and stay informed throughout the entire process.
         </p>
         <div className={styles.buttons}>
           <Link
@@ -27,9 +29,14 @@ function HeroSection() {
             Read the Docs
           </Link>
           <Link
-            className="button button--secondary button--lg"
+            className="button button--primary button--lg"
             href="https://github.com/DeutscheModelUnitedNations/munify-delegator">
             View on GitHub
+          </Link>
+          <Link
+            className="button button--primary button--lg"
+            href="https://delegator.munify.cloud">
+            See it Live
           </Link>
         </div>
       </div>
@@ -76,6 +83,10 @@ function FeaturesSection() {
     {
       title: 'Reporting & Analytics',
       description: 'Generate reports on registration progress, demographics, and more. Export data for further analysis.',
+    },
+    {
+      title: 'Works with CHASE',
+      description: 'Seamlessly integrates with MUNify CHASE for session management. One ecosystem for your entire conference.',
     },
   ];
 
@@ -132,19 +143,50 @@ function RolesSection() {
   );
 }
 
+function InProductionSection() {
+  return (
+    <section className={styles.inProductionSection}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          Powering Real Conferences
+        </Heading>
+        <p className={styles.sectionSubtitle}>
+          DELEGATOR is actively used to manage registration for DMUN's flagship conferences
+        </p>
+        <div className={styles.conferencesGrid}>
+          <div className={styles.conferenceCard}>
+            <Heading as="h3">MUN-SH</Heading>
+            <p>Model United Nations Schleswig-Holstein in Kiel</p>
+          </div>
+          <div className={styles.conferenceCard}>
+            <Heading as="h3">MUNBW</Heading>
+            <p>Model United Nations Baden-Württemberg in Stuttgart</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CTASection() {
   return (
     <section className={styles.ctaSection}>
       <div className="container">
         <Heading as="h2">Ready to Get Started?</Heading>
         <p>
-          DELEGATOR is free, open source, and ready to handle your conference registration.
+          DELEGATOR is free, open source, and battle-tested at real conferences.
+          Start managing your registrations today.
         </p>
         <div className={styles.ctaButtons}>
           <Link
             className="button button--primary button--lg"
             to="/delegator/user-manual/introduction">
             Read Documentation
+          </Link>
+          <Link
+            className="button button--primary button--lg"
+            to="/delegator/selfhost/getting-started">
+            Self-Host Guide
           </Link>
           <Link
             className="button button--secondary button--lg"
@@ -165,6 +207,7 @@ export default function DelegatorLanding(): ReactNode {
       <HeroSection />
       <main>
         <FeaturesSection />
+        <InProductionSection />
         <RolesSection />
         <CTASection />
       </main>

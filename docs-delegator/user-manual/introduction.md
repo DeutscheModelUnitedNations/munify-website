@@ -4,6 +4,8 @@ title: Introduction to DELEGATOR
 description: Overview of MUNify DELEGATOR - Registration System for Model United Nations
 ---
 
+<img src="/img/delegator.png" alt="DELEGATOR" style={{width: '120px', display: 'block', margin: '0 auto 1rem', borderRadius: '1rem'}} />
+
 # Introduction to DELEGATOR
 
 **DELEGATOR** is MUNify's registration and delegation management system designed to streamline the participant registration process for Model United Nations conferences.

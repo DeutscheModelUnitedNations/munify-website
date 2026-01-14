@@ -10,15 +10,17 @@ function HeroSection() {
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
+        <img src="/img/chase.png" alt="CHASE" className={styles.heroLogo} />
         <Heading as="h1" className="hero__title">
           CHASE
         </Heading>
         <p className="hero__subtitle">
-          Conference Hosting and Session Environment
+          CHAiring SoftwarE
         </p>
         <p className={styles.heroDescription}>
-          Digital tools for managing Model United Nations committee sessions.
-          Speakers lists, voting, and session management in one place.
+          Conference management software for running MUN committee sessions.
+          Manage debates with digital speakers lists, voting systems, and resolution editing -
+          all synchronized in real-time across all participants.
         </p>
         <div className={styles.buttons}>
           <Link
@@ -27,9 +29,14 @@ function HeroSection() {
             Read the Docs
           </Link>
           <Link
-            className="button button--secondary button--lg"
+            className="button button--primary button--lg"
             href="https://github.com/DeutscheModelUnitedNations/munify-chase">
             View on GitHub
+          </Link>
+          <Link
+            className="button button--primary button--lg"
+            href="https://chase.munify.cloud">
+            See it Live
           </Link>
         </div>
       </div>
@@ -76,6 +83,10 @@ function FeaturesSection() {
     {
       title: 'Self-Hosted',
       description: 'Deploy on your own infrastructure. Your data stays with you. Full control over your conference.',
+    },
+    {
+      title: 'Works with DELEGATOR',
+      description: 'Seamlessly integrates with MUNify DELEGATOR for participant management. One ecosystem for your entire conference.',
     },
   ];
 
@@ -124,19 +135,48 @@ function RolesSection() {
   );
 }
 
+function TechSection() {
+  return (
+    <section className={styles.techSection}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          Built with Modern Tech
+        </Heading>
+        <p className={styles.sectionSubtitle}>
+          A robust stack for reliable conference management
+        </p>
+        <div className={styles.techGrid}>
+          <div className={styles.techItem}>Svelte & SvelteKit</div>
+          <div className={styles.techItem}>TypeScript</div>
+          <div className={styles.techItem}>PostgreSQL</div>
+          <div className={styles.techItem}>GraphQL</div>
+          <div className={styles.techItem}>Docker</div>
+          <div className={styles.techItem}>OIDC Auth</div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CTASection() {
   return (
     <section className={styles.ctaSection}>
       <div className="container">
         <Heading as="h2">Ready to Get Started?</Heading>
         <p>
-          CHASE is free, open source, and ready to power your next MUN conference.
+          CHASE is free, open source, and actively developed. Already tested at DMUN conferences,
+          it's ready to power your next MUN event.
         </p>
         <div className={styles.ctaButtons}>
           <Link
             className="button button--primary button--lg"
             to="/chase/user-manual/introduction">
             Read Documentation
+          </Link>
+          <Link
+            className="button button--primary button--lg"
+            to="/chase/selfhost/getting-started">
+            Self-Host Guide
           </Link>
           <Link
             className="button button--secondary button--lg"
@@ -157,6 +197,7 @@ export default function ChaseLanding(): ReactNode {
       <HeroSection />
       <main>
         <FeaturesSection />
+        <TechSection />
         <RolesSection />
         <CTASection />
       </main>

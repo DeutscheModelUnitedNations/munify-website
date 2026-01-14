@@ -37,17 +37,21 @@ export default function About(): ReactNode {
               Handeln durch politische Bildung" (Political action through civic education).
             </p>
             <p>
-              We organize three major Model UN conferences annually in Germany:
+              We organize two major Model UN conferences annually in Germany:
             </p>
             <ul>
-              <li><strong>Model UN Schleswig-Holstein</strong> (Kiel)</li>
-              <li><strong>Model UN Baden-Württemberg</strong> (Stuttgart)</li>
-              <li><strong>Model UN Brandenburg</strong> (Potsdam)</li>
+              <li><strong>Model United Nations Schleswig-Holstein</strong> (MUN-SH) in Kiel</li>
+              <li><strong>Model United Nations Baden-Württemberg</strong> (MUNBW) in Stuttgart</li>
             </ul>
             <p>
               Each conference attracts approximately 400 participants aged 15-21,
               who engage in simulations of UN bodies while representing member states
               and NGOs.
+            </p>
+            <p>
+              We also provide unique learning opportunities through special simulations
+              like the <em>International Court of Justice</em>, one of the few Moot Courts
+              for high school students or exclusive crisis committees.
             </p>
           </section>
 
@@ -69,6 +73,7 @@ export default function About(): ReactNode {
             </p>
             <ul>
               <li>Quality conference tools should be accessible to all organizers</li>
+              <li>Participants should not be charged extra for conference tooling</li>
               <li>Open source enables collaboration and improvement</li>
               <li>Transparency builds trust in the tools we use</li>
               <li>Community contributions make software better for everyone</li>

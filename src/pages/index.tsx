@@ -13,6 +13,7 @@ function HeroSection() {
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
+        <img src="/img/logo-dark.png" alt="MUNify" className={styles.heroLogo} />
         <Heading as="h1" className="hero__title">
           {siteConfig.title}
         </Heading>
@@ -28,7 +29,7 @@ function HeroSection() {
             Explore CHASE
           </Link>
           <Link
-            className="button button--secondary button--lg"
+            className="button button--primary button--lg"
             to="/delegator">
             Explore DELEGATOR
           </Link>
@@ -183,6 +184,13 @@ function OSSSection() {
             <p>
               All our code is available on GitHub under the AGPL-3.0 license.
               Inspect, modify, and contribute.
+            </p>
+          </div>
+          <div className={styles.ossCard}>
+            <Heading as="h3">Self-Hosted</Heading>
+            <p>
+              Run MUNify on your own infrastructure. Your data stays with you,
+              and you have full control over your deployment.
             </p>
           </div>
           <div className={styles.ossCard}>

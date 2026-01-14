@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'MUNify',
   tagline: 'Modern tools for Model United Nations conferences',
-  favicon: 'img/favicon.ico',
+  favicon: 'favicon/favicon.ico',
 
   future: {
     v4: true,
@@ -22,7 +22,7 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'de'],
+    locales: ['en'],
     localeConfigs: {
       en: {
         label: 'English',

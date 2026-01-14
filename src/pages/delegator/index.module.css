@@ -9,6 +9,13 @@
   color: #1a1a1a;
 }
 
+.heroLogo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 1rem;
+}
+
 .heroBanner .hero__title {
   color: #1a1a1a;
   font-size: 4rem;
@@ -98,10 +105,42 @@
   color: var(--ifm-color-emphasis-700);
 }
 
+/* In Production Section */
+.inProductionSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-color);
+  text-align: center;
+}
+
+.conferencesGrid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.conferenceCard {
+  padding: 2rem 3rem;
+  background: var(--ifm-background-surface-color);
+  border-radius: var(--ifm-global-radius);
+  border: 2px solid var(--delegator-accent);
+}
+
+.conferenceCard h3 {
+  margin-bottom: 0.5rem;
+  color: var(--delegator-accent);
+}
+
+.conferenceCard p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+}
+
 /* Roles Section */
 .rolesSection {
   padding: 4rem 0;
-  background: var(--ifm-background-color);
+  background: var(--ifm-background-surface-color);
 }
 
 .rolesGrid {
