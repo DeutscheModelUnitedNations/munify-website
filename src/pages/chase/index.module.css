@@ -195,6 +195,32 @@
   color: var(--ifm-color-emphasis-700);
 }
 
+/* Hosting Section */
+.hostingSection {
+  padding: 4rem 0;
+  background: var(--ifm-background-color);
+}
+
+.hostingCard {
+  background: linear-gradient(135deg, var(--chase-accent) 0%, #2B5A9E 100%);
+  border-radius: var(--ifm-global-radius);
+  padding: 3rem;
+  color: #ffffff;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hostingText h2 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.hostingText p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
 /* CTA Section */
 .ctaSection {
   padding: 4rem 0;

@@ -77,22 +77,6 @@ const sidebars: SidebarsConfig = {
         'selfhost/getting-started',
       ],
     },
-    {
-      type: 'category',
-      label: 'Developer Documentation',
-      collapsed: true,
-      link: {
-        type: 'generated-index',
-        title: 'Developer Documentation',
-        description: 'Technical documentation for CHASE developers.',
-        slug: '/developer',
-      },
-      items: [
-        'developer/setup',
-        'developer/contributing',
-        'developer/native-client',
-      ],
-    },
     'faq',
   ],
 };

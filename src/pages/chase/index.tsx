@@ -156,6 +156,34 @@ function RolesSection() {
   );
 }
 
+function HostingSection() {
+  return (
+    <section className={styles.hostingSection}>
+      <div className="container">
+        <div className={styles.hostingCard}>
+          <div className={styles.hostingText}>
+            <Heading as="h2">
+              <Translate id="chase.hosting.title">Can't self-host? We've got you covered.</Translate>
+            </Heading>
+            <p>
+              <Translate id="chase.hosting.description">
+                If setting up your own server isn't an option, we may be able to host and operate
+                CHASE for your conference. This is especially practical for smaller conferences.
+                Depending on the scope, a service fee may apply.
+              </Translate>
+            </p>
+            <Link
+              className="button button--primary button--lg"
+              href="mailto:vorstand@dmun.de">
+              <Translate id="chase.hosting.cta">Get in touch → vorstand@dmun.de</Translate>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function TechSection() {
   return (
     <section className={styles.techSection}>
@@ -240,8 +268,8 @@ function CTASection() {
           </Link>
           <Link
             className="button button--secondary button--lg"
-            to="/chase/developer/setup">
-            <Translate id="chase.cta.devSetup">Developer Setup</Translate>
+            href="https://github.com/DeutscheModelUnitedNations/munify-chase">
+            <Translate id="chase.cta.github">View on GitHub</Translate>
           </Link>
         </div>
       </div>
@@ -263,6 +291,7 @@ export default function ChaseLanding(): ReactNode {
         <TechSection />
         <InProductionSection />
         <RolesSection />
+        <HostingSection />
         <CTASection />
       </main>
     </Layout>
