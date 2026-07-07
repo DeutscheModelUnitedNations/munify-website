@@ -133,5 +133,5 @@ The CHASE team recommends contacting them before deploying for actual conference
 
 ## Next Steps
 
-- [Developer Setup](/chase/developer/setup) - For contributing to CHASE
+- [Contributing Guide](https://github.com/DeutscheModelUnitedNations/munify-chase/blob/main/CONTRIBUTING.md) - For contributing to CHASE
 - [User Manual](/chase/user-manual/introduction) - Learn how to use CHASE

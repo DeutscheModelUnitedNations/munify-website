@@ -231,7 +231,7 @@ const config: Config = {
           items: [
             { label: 'CHASE Docs', to: '/chase/user-manual/introduction' },
             { label: 'DELEGATOR Docs', to: '/delegator/user-manual/introduction' },
-            { label: 'Developer Guides', to: '/chase/developer/setup' },
+            { label: 'Contributing', href: 'https://github.com/DeutscheModelUnitedNations/munify-chase/blob/main/CONTRIBUTING.md' },
           ],
         },
         {
