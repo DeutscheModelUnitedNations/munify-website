@@ -90,8 +90,10 @@ const sidebars: SidebarsConfig = {
       items: [
         'developer/setup',
         'developer/contributing',
+        'developer/native-client',
       ],
     },
+    'faq',
   ],
 };
 
