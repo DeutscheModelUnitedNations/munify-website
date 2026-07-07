@@ -287,11 +287,11 @@ export default function ChaseLanding(): ReactNode {
       })}>
       <HeroSection />
       <main>
+        <HostingSection />
         <FeaturesSection />
         <TechSection />
         <InProductionSection />
         <RolesSection />
-        <HostingSection />
         <CTASection />
       </main>
     </Layout>
