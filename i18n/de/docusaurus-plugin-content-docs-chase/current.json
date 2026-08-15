@@ -1,46 +1,46 @@
 {
   "version.label": {
-    "message": "Next",
+    "message": "Aktuell",
     "description": "The label for version current"
   },
   "sidebar.chaseSidebar.category.User Manual": {
-    "message": "User Manual",
+    "message": "Benutzerhandbuch",
     "description": "The label for category 'User Manual' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Chair Guide": {
-    "message": "Chair Guide",
+    "message": "Leitfaden für Vorsitzende",
     "description": "The label for category 'Chair Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Chair Guide.link.generated-index.title": {
-    "message": "Chair Guide",
+    "message": "Leitfaden für Vorsitzende",
     "description": "The generated-index page title for category 'Chair Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Chair Guide.link.generated-index.description": {
-    "message": "Documentation for conference chairs managing committee sessions.",
+    "message": "Dokumentation für Gremienvorsitzende, die Sitzungen leiten.",
     "description": "The generated-index page description for category 'Chair Guide' in sidebar 'chaseSidebar'"
   },
-  "sidebar.chaseSidebar.category.Delegate Guide": {
-    "message": "Delegate Guide",
-    "description": "The label for category 'Delegate Guide' in sidebar 'chaseSidebar'"
+  "sidebar.chaseSidebar.category.Participant Guide": {
+    "message": "Leitfaden für Teilnehmende",
+    "description": "The label for category 'Participant Guide' in sidebar 'chaseSidebar'"
   },
-  "sidebar.chaseSidebar.category.Delegate Guide.link.generated-index.title": {
-    "message": "Delegate Guide",
-    "description": "The generated-index page title for category 'Delegate Guide' in sidebar 'chaseSidebar'"
+  "sidebar.chaseSidebar.category.Participant Guide.link.generated-index.title": {
+    "message": "Leitfaden für Teilnehmende",
+    "description": "The generated-index page title for category 'Participant Guide' in sidebar 'chaseSidebar'"
   },
-  "sidebar.chaseSidebar.category.Delegate Guide.link.generated-index.description": {
-    "message": "Documentation for delegates participating in committee sessions.",
-    "description": "The generated-index page description for category 'Delegate Guide' in sidebar 'chaseSidebar'"
+  "sidebar.chaseSidebar.category.Participant Guide.link.generated-index.description": {
+    "message": "Dokumentation für Delegierte, Beobachter:innen und nicht-staatliche Akteure, die an Gremiensitzungen teilnehmen.",
+    "description": "The generated-index page description for category 'Participant Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Admin Guide": {
-    "message": "Admin Guide",
+    "message": "Leitfaden für Admins",
     "description": "The label for category 'Admin Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Admin Guide.link.generated-index.title": {
-    "message": "Administrator Guide",
+    "message": "Leitfaden für Administrator:innen",
     "description": "The generated-index page title for category 'Admin Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Admin Guide.link.generated-index.description": {
-    "message": "Documentation for conference administrators.",
+    "message": "Dokumentation für Konferenzadministrator:innen.",
     "description": "The generated-index page description for category 'Admin Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Self-Hosting": {
@@ -48,23 +48,11 @@
     "description": "The label for category 'Self-Hosting' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Self-Hosting.link.generated-index.title": {
-    "message": "Self-Hosting Guide",
+    "message": "Leitfaden zum Self-Hosting",
     "description": "The generated-index page title for category 'Self-Hosting' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Self-Hosting.link.generated-index.description": {
-    "message": "Deploy and run CHASE on your own infrastructure.",
+    "message": "CHASE auf eigener Infrastruktur bereitstellen und betreiben.",
     "description": "The generated-index page description for category 'Self-Hosting' in sidebar 'chaseSidebar'"
-  },
-  "sidebar.chaseSidebar.category.Developer Documentation": {
-    "message": "Developer Documentation",
-    "description": "The label for category 'Developer Documentation' in sidebar 'chaseSidebar'"
-  },
-  "sidebar.chaseSidebar.category.Developer Documentation.link.generated-index.title": {
-    "message": "Developer Documentation",
-    "description": "The generated-index page title for category 'Developer Documentation' in sidebar 'chaseSidebar'"
-  },
-  "sidebar.chaseSidebar.category.Developer Documentation.link.generated-index.description": {
-    "message": "Technical documentation for CHASE developers.",
-    "description": "The generated-index page description for category 'Developer Documentation' in sidebar 'chaseSidebar'"
   }
 }

@@ -22,7 +22,7 @@ Every roll call you run is logged — a **"Past roll calls"** list on the Presen
 
 ## Quick presence toggles
 
-Below roll call, **Delegations** and **UN Actors** are listed with a Present/Absent toggle on each row — useful for correcting a single entry without starting a whole new roll call. **"Set All Present"** / **"Set All Absent"** bulk buttons are also available.
+**Delegations** and **UN Actors** are listed with a Present/Absent toggle on each row — useful for correcting a single entry without starting a whole new roll call. **"Set All Present"** / **"Set All Absent"** bulk buttons are also available.
 
 ## Why presence matters
 

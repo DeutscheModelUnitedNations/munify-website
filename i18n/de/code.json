@@ -809,12 +809,6 @@
   "chase.roles.chair.description": {
     "message": "Lerne, wie du Komiteesitzungen, Rednerlisten und Abstimmungsverfahren verwaltest."
   },
-  "chase.roles.delegate.title": {
-    "message": "Delegierten-Guide"
-  },
-  "chase.roles.delegate.description": {
-    "message": "Lerne, wie du an Debatten teilnimmst, Anträge einreichst und CHASE effektiv nutzt."
-  },
   "chase.roles.admin.title": {
     "message": "Admin-Guide"
   },
@@ -850,9 +844,6 @@
   },
   "chase.cta.selfHost": {
     "message": "Self-Host Guide"
-  },
-  "chase.cta.devSetup": {
-    "message": "Entwickler-Setup"
   },
   "chase.meta.title": {
     "message": "CHASE - Konferenzmanagement"
@@ -1186,5 +1177,23 @@
   "theme.tags.tagsPageTitle": {
     "message": "Tags",
     "description": "The title of the tag list page"
+  },
+  "chase.roles.participant.title": {
+    "message": "Teilnehmenden-Guide"
+  },
+  "chase.roles.participant.description": {
+    "message": "Lerne, wie du als Delegation, Beobachter:in oder nicht-staatlicher Akteur effektiv an Debatten teilnimmst, abstimmst und CHASE nutzt."
+  },
+  "chase.hosting.title": {
+    "message": "Can't self-host? We've got you covered."
+  },
+  "chase.hosting.description": {
+    "message": "If setting up your own server isn't an option, we may be able to host and operate CHASE for your conference. This is especially practical for smaller conferences. Depending on the scope, a service fee may apply."
+  },
+  "chase.hosting.cta": {
+    "message": "Get in touch → vorstand@dmun.de"
+  },
+  "chase.cta.github": {
+    "message": "View on GitHub"
   }
 }

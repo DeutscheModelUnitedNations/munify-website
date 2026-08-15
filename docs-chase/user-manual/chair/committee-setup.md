@@ -10,9 +10,7 @@ The **Setup** page (Alt+1) is your committee's control panel — check it before
 
 ![The chair Setup page, showing Change Status, State of Debate, Agenda Item, and Presentation View sections](/img/screenshots/chair/setup-page.jpg)
 
-## Status Widget & Majorities
-
-A sidebar always shows the current agenda item, state of debate, status, and live majority thresholds — the same information visible everywhere else in the chair interface.
+The current agenda item, state of debate, status, and live majority thresholds are visible here, and throughout the rest of the chair interface.
 
 ## Set Status / State of Debate
 

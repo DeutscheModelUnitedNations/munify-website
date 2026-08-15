@@ -34,7 +34,7 @@ Your role is set per conference (and can differ per committee) by the conference
 
 ## Your committee dashboard
 
-Once inside a committee, you'll see a stack of cards:
+Your dashboard shows:
 
 - **Identity card** — your country/organization's flag and name, so it's always clear who you're representing.
 - **Committee status** — the current agenda item and committee status (e.g. debate, caucus, suspended), with a countdown if the chair set a duration.
@@ -45,7 +45,7 @@ Once inside a committee, you'll see a stack of cards:
 
 Everything on this dashboard updates live — you don't need to refresh the page as debate progresses.
 
-You can check who you're logged in as, and sign out, from the avatar menu in the top corner:
+You can check who you're logged in as, and sign out, from the avatar menu:
 
 ![The avatar menu open, showing the signed-in user's name, email, "My Account", and "Sign out"](/img/screenshots/participant/avatar-menu.jpg)
 

@@ -26,7 +26,7 @@ Inside a paper, a step bar shows: Working Paper → Submitted → Draft Resoluti
 
 ## Clause-by-clause voting
 
-Once in the Voting Phase, select a clause and click **Start Clause Vote** (or **Restart Vote** if you need to redo one). Clause votes always run as a show-of-hands, simple-majority vote; the outcome (**Adopted**/**Rejected**) is recorded per clause. You can see who's currently viewing/editing each clause via small avatar bubbles next to it.
+Once in the Voting Phase, select a clause and click **Start Clause Vote** (or **Restart Vote** if you need to redo one). Clause votes always run as a show-of-hands, simple-majority vote; the outcome (**Adopted**/**Rejected**) is recorded per clause.
 
 ![The clause vote setup dialog, pre-filled with a vote title for the selected clause](/img/screenshots/chair/clause-vote-setup.jpg)
 

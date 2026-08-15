@@ -19,17 +19,17 @@
     "message": "Documentation for conference chairs managing committee sessions.",
     "description": "The generated-index page description for category 'Chair Guide' in sidebar 'chaseSidebar'"
   },
-  "sidebar.chaseSidebar.category.Delegate Guide": {
-    "message": "Delegate Guide",
-    "description": "The label for category 'Delegate Guide' in sidebar 'chaseSidebar'"
+  "sidebar.chaseSidebar.category.Participant Guide": {
+    "message": "Participant Guide",
+    "description": "The label for category 'Participant Guide' in sidebar 'chaseSidebar'"
   },
-  "sidebar.chaseSidebar.category.Delegate Guide.link.generated-index.title": {
-    "message": "Delegate Guide",
-    "description": "The generated-index page title for category 'Delegate Guide' in sidebar 'chaseSidebar'"
+  "sidebar.chaseSidebar.category.Participant Guide.link.generated-index.title": {
+    "message": "Participant Guide",
+    "description": "The generated-index page title for category 'Participant Guide' in sidebar 'chaseSidebar'"
   },
-  "sidebar.chaseSidebar.category.Delegate Guide.link.generated-index.description": {
-    "message": "Documentation for delegates participating in committee sessions.",
-    "description": "The generated-index page description for category 'Delegate Guide' in sidebar 'chaseSidebar'"
+  "sidebar.chaseSidebar.category.Participant Guide.link.generated-index.description": {
+    "message": "Documentation for delegates, spectators, and non-state actors participating in committee sessions.",
+    "description": "The generated-index page description for category 'Participant Guide' in sidebar 'chaseSidebar'"
   },
   "sidebar.chaseSidebar.category.Admin Guide": {
     "message": "Admin Guide",
@@ -54,17 +54,5 @@
   "sidebar.chaseSidebar.category.Self-Hosting.link.generated-index.description": {
     "message": "Deploy and run CHASE on your own infrastructure.",
     "description": "The generated-index page description for category 'Self-Hosting' in sidebar 'chaseSidebar'"
-  },
-  "sidebar.chaseSidebar.category.Developer Documentation": {
-    "message": "Developer Documentation",
-    "description": "The label for category 'Developer Documentation' in sidebar 'chaseSidebar'"
-  },
-  "sidebar.chaseSidebar.category.Developer Documentation.link.generated-index.title": {
-    "message": "Developer Documentation",
-    "description": "The generated-index page title for category 'Developer Documentation' in sidebar 'chaseSidebar'"
-  },
-  "sidebar.chaseSidebar.category.Developer Documentation.link.generated-index.description": {
-    "message": "Technical documentation for CHASE developers.",
-    "description": "The generated-index page description for category 'Developer Documentation' in sidebar 'chaseSidebar'"
   }
 }

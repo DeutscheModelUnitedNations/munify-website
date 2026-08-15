@@ -6,7 +6,7 @@ description: Adding, timing, and managing speakers and Points of Information
 
 # Running the Speakers List
 
-The **Speakers List** page (Alt+3) shows the **General Speakers' List** and a **Point of Information** queue side by side, each with identical controls.
+The **Speakers List** page (Alt+3) shows the **General Speakers' List** and a **Point of Information** queue, each with identical controls.
 
 ![The chair speakers list page, showing timer controls, Next Speech, and search for both the general list and Point of Information queue](/img/screenshots/chair/speakers-list.jpg)
 

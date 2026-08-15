@@ -8,25 +8,23 @@ description: Navigating the chair interface — dock, shortcuts, and modals
 
 ## Accessing your committee
 
-Open your conference from the launcher. If you chair more than one committee, you'll land on a quick overview listing each one — its agenda item, active speaker (if any), and status — click a committee to open its chair interface. If you chair only one, you're taken straight there.
+Open your conference from the launcher. If you chair more than one committee, you'll land on a quick overview listing each one — its agenda item, active speaker (if any), and status — click a committee to open its chair interface.
 
 ![The chair's committee overview, listing each committee with its current agenda item and status](/img/screenshots/chair/mission-control-overview.jpg)
 
-## The chair layout
+## Navigation
 
-A top navbar shows your committee's abbreviation, a live "you're up next" speakers widget, the current time, and a menu (avatar, role badge, committee switcher if you have access to more than one, sign out).
+Every chair page is reachable via keyboard shortcut:
 
-Below that, a bottom dock is your main navigation, present on every chair page:
+| Page | Shortcut |
+|---|---|
+| **Setup** | Alt+1 |
+| **Presence** | Alt+2 |
+| **Speakers List** | Alt+3 |
+| **Voting** | Alt+4 |
+| **Resolutions** | Alt+5 |
 
-| Icon | Page | Shortcut |
-|---|---|---|
-| Gears | **Setup** | Alt+1 |
-| People | **Presence** | Alt+2 |
-| Podium | **Speakers List** | Alt+3 |
-| Ballot box | **Voting** | Alt+4 |
-| Document | **Resolutions** | Alt+5 |
-
-If your committee has a draft resolution currently active, an extra **"Active Draft Resolution"** dock item appears too. Hover any dock item to see its keyboard shortcut.
+If your committee has a draft resolution currently active, an extra **"Active Draft Resolution"** entry appears too. Hover any navigation item to see its keyboard shortcut. If you have access to more than one committee, you can switch between them from the avatar menu.
 
 ## Global shortcuts
 

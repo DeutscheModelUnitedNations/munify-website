@@ -35,10 +35,6 @@
     "message": "DELEGATOR Docs",
     "description": "The label of footer link with label=DELEGATOR Docs linking to /delegator/user-manual/introduction"
   },
-  "link.item.label.Developer Guides": {
-    "message": "Developer Guides",
-    "description": "The label of footer link with label=Developer Guides linking to /chase/developer/setup"
-  },
   "link.item.label.Blog": {
     "message": "Blog",
     "description": "The label of footer link with label=Blog linking to /blog"
@@ -62,5 +58,9 @@
   "copyright": {
     "message": "Copyright 2026 DMUN e.V. Built with Docusaurus.",
     "description": "The footer copyright"
+  },
+  "link.item.label.Contributing": {
+    "message": "Contributing",
+    "description": "The label of footer link with label=Contributing linking to https://github.com/DeutscheModelUnitedNations/munify-chase/blob/main/CONTRIBUTING.md"
   }
 }
