@@ -155,8 +155,10 @@
 
 /* Roles Section */
 .rolesSection {
-  padding: 4rem 0;
-  background: var(--ifm-background-color);
+  padding: 3rem 0 4rem;
+  background: var(--ifm-background-surface-color);
+  border-top: 4px solid var(--chase-accent);
+  border-bottom: 4px solid var(--chase-accent);
 }
 
 .rolesGrid {
@@ -172,16 +174,18 @@
   flex: 1 1 280px;
   max-width: 350px;
   padding: 2rem;
-  background: var(--ifm-background-surface-color);
+  background: var(--ifm-background-color);
   border-radius: var(--ifm-global-radius);
-  border: 2px solid transparent;
+  border: 2px solid var(--ifm-color-emphasis-200);
   text-decoration: none;
   transition: all 0.2s ease;
+  box-shadow: var(--ifm-global-shadow-lw);
 }
 
 .roleCard:hover {
   border-color: var(--chase-accent);
   transform: translateY(-2px);
+  box-shadow: var(--ifm-global-shadow-md);
   text-decoration: none;
 }
 

@@ -756,37 +756,31 @@
     "message": "Rednerlisten-Management"
   },
   "chase.features.speakersList.description": {
-    "message": "Die Allgemeine Rednerliste und Redner bei moderierten Debatten einfach verwalten. Redner in Echtzeit hinzufügen, entfernen und neu ordnen."
+    "message": "Führe die Redeliste und die Warteschlange für Fragen und Kurzbemerkungen mit Live-Timern. Redner in Echtzeit hinzufügen, entfernen und neu ordnen."
   },
   "chase.features.voting.title": {
     "message": "Digitale Abstimmung"
   },
   "chase.features.voting.description": {
-    "message": "Verfahrens- und Sachabstimmungen elektronisch durchführen. Unterstützung für Placard-Abstimmungen und namentliche Abstimmungen mit automatischer Auszählung."
-  },
-  "chase.features.session.title": {
-    "message": "Sitzungsmanagement"
-  },
-  "chase.features.session.description": {
-    "message": "Sitzungsstatus verfolgen, Caucus verwalten und Komiteeaktivitäten koordinieren. Eingebaute Timer und Statusübergänge."
+    "message": "Abstimmung per Handzeichen, mündliche Abstimmung und geräte-basierte Abstimmung, mit automatischer Auszählung gegen einfache, absolute und Zweidrittelmehrheiten."
   },
   "chase.features.multiRole.title": {
     "message": "Multi-Rollen-Unterstützung"
   },
   "chase.features.multiRole.description": {
-    "message": "Maßgeschneiderte Oberflächen für Vorsitzende, Delegierte und Administratoren. Jede Rolle sieht genau das, was sie braucht."
+    "message": "Maßgeschneiderte Oberflächen für Teilnehmende, Vorsitzende und Admins. Jede Rolle sieht genau das, was sie braucht."
   },
   "chase.features.realtime.title": {
-    "message": "Echtzeit-Updates"
+    "message": "Echtzeit & Offline-First"
   },
   "chase.features.realtime.description": {
-    "message": "Alle Änderungen werden sofort auf allen verbundenen Geräten synchronisiert. Alle bleiben auf dem gleichen Stand."
+    "message": "Änderungen synchronisieren sich sofort auf allen verbundenen Geräten, und die App funktioniert auch bei einer unterbrochenen Verbindung weiter."
   },
   "chase.features.selfHosted.title": {
-    "message": "Self-Hosted"
+    "message": "Self-Hosted oder native Desktop-App"
   },
   "chase.features.selfHosted.description": {
-    "message": "Auf eigener Infrastruktur bereitstellen. Deine Daten bleiben bei dir. Volle Kontrolle über deine Konferenz."
+    "message": "Auf eigener Infrastruktur bereitstellen, oder die native Desktop-App für Windows, macOS und Linux installieren."
   },
   "chase.features.delegator.title": {
     "message": "Funktioniert mit DELEGATOR"
@@ -849,7 +843,7 @@
     "message": "CHASE - Konferenzmanagement"
   },
   "chase.meta.description": {
-    "message": "CHASE - Conference Hosting and Session Environment. Digitale Tools für die Verwaltung von Model United Nations Komiteesitzungen."
+    "message": "CHASE - CHAiring SoftwarE. Digitale Tools für die Verwaltung von Model United Nations Komiteesitzungen."
   },
   "theme.ErrorPageContent.title": {
     "message": "Die Seite ist abgestürzt.",
@@ -1195,5 +1189,17 @@
   },
   "chase.cta.github": {
     "message": "View on GitHub"
+  },
+  "chase.features.resolutions.title": {
+    "message": "Gemeinsame Resolutionen"
+  },
+  "chase.features.resolutions.description": {
+    "message": "Entwerft, unterstützt und ändert Resolutionen gemeinsam in einem Echtzeit-Editor, mit Absatz-für-Absatz-Abstimmung und vollständiger Versionsgeschichte."
+  },
+  "chase.features.attendance.title": {
+    "message": "Anwesenheit & NA-Erfassung"
+  },
+  "chase.features.attendance.description": {
+    "message": "Digitale Anwesenheitsfeststellung und Quorum-Verfolgung, plus QR-Badge-Check-in für nicht-staatliche Akteure, die zwischen Gremien wechseln."
   }
 }

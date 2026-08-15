@@ -65,27 +65,31 @@ function FeaturesSection() {
   const features: FeatureProps[] = [
     {
       title: <Translate id="chase.features.speakersList.title">Speakers List Management</Translate>,
-      description: <Translate id="chase.features.speakersList.description">Manage the General Speakers List and moderated caucus speakers with ease. Add, remove, and reorder speakers in real-time.</Translate>,
+      description: <Translate id="chase.features.speakersList.description">Run the General Speakers List and Points of Information queues with live timers. Add, remove, and reorder speakers in real time.</Translate>,
     },
     {
       title: <Translate id="chase.features.voting.title">Digital Voting</Translate>,
-      description: <Translate id="chase.features.voting.description">Conduct procedural and substantive votes electronically. Support for placard votes and roll call votes with automatic tallying.</Translate>,
+      description: <Translate id="chase.features.voting.description">Show-of-hands, roll-call, and device-based voting, with automatic tallying against simple, absolute, and two-thirds majorities.</Translate>,
     },
     {
-      title: <Translate id="chase.features.session.title">Session Management</Translate>,
-      description: <Translate id="chase.features.session.description">Track session states, manage caucuses, and coordinate committee activities. Built-in timers and state transitions.</Translate>,
+      title: <Translate id="chase.features.resolutions.title">Collaborative Resolutions</Translate>,
+      description: <Translate id="chase.features.resolutions.description">Draft, sponsor, and amend resolutions together in a real-time editor, with clause-by-clause voting and full version history.</Translate>,
+    },
+    {
+      title: <Translate id="chase.features.attendance.title">Attendance & NSA Tracking</Translate>,
+      description: <Translate id="chase.features.attendance.description">Digital roll call and quorum tracking, plus QR-badge check-in for non-state actors moving between committees.</Translate>,
     },
     {
       title: <Translate id="chase.features.multiRole.title">Multi-Role Support</Translate>,
-      description: <Translate id="chase.features.multiRole.description">Tailored interfaces for Chairs, Delegates, and Administrators. Each role sees exactly what they need.</Translate>,
+      description: <Translate id="chase.features.multiRole.description">Tailored interfaces for Participants, Chairs, and Admins. Each role sees exactly what they need.</Translate>,
     },
     {
-      title: <Translate id="chase.features.realtime.title">Real-Time Updates</Translate>,
-      description: <Translate id="chase.features.realtime.description">All changes are synchronized instantly across all connected devices. Everyone stays on the same page.</Translate>,
+      title: <Translate id="chase.features.realtime.title">Real-Time & Offline-First</Translate>,
+      description: <Translate id="chase.features.realtime.description">Changes sync instantly across every connected device, and the app keeps working through a dropped connection.</Translate>,
     },
     {
-      title: <Translate id="chase.features.selfHosted.title">Self-Hosted</Translate>,
-      description: <Translate id="chase.features.selfHosted.description">Deploy on your own infrastructure. Your data stays with you. Full control over your conference.</Translate>,
+      title: <Translate id="chase.features.selfHosted.title">Self-Hosted or Native Desktop</Translate>,
+      description: <Translate id="chase.features.selfHosted.description">Deploy on your own infrastructure, or install the native desktop app for Windows, macOS, and Linux.</Translate>,
     },
     {
       title: <Translate id="chase.features.delegator.title">Works with DELEGATOR</Translate>,
@@ -283,15 +287,15 @@ export default function ChaseLanding(): ReactNode {
       title={translate({ id: 'chase.meta.title', message: 'CHASE - Conference Management' })}
       description={translate({
         id: 'chase.meta.description',
-        message: 'CHASE - Conference Hosting and Session Environment. Digital tools for managing Model United Nations committee sessions.',
+        message: 'CHASE - CHAiring SoftwarE. Digital tools for managing Model United Nations committee sessions.',
       })}>
       <HeroSection />
+      <RolesSection />
       <main>
         <HostingSection />
         <FeaturesSection />
         <TechSection />
         <InProductionSection />
-        <RolesSection />
         <CTASection />
       </main>
     </Layout>

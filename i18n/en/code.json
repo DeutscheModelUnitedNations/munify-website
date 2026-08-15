@@ -558,37 +558,31 @@
     "message": "Speakers List Management"
   },
   "chase.features.speakersList.description": {
-    "message": "Manage the General Speakers List and moderated caucus speakers with ease. Add, remove, and reorder speakers in real-time."
+    "message": "Run the General Speakers List and Points of Information queues with live timers. Add, remove, and reorder speakers in real time."
   },
   "chase.features.voting.title": {
     "message": "Digital Voting"
   },
   "chase.features.voting.description": {
-    "message": "Conduct procedural and substantive votes electronically. Support for placard votes and roll call votes with automatic tallying."
-  },
-  "chase.features.session.title": {
-    "message": "Session Management"
-  },
-  "chase.features.session.description": {
-    "message": "Track session states, manage caucuses, and coordinate committee activities. Built-in timers and state transitions."
+    "message": "Show-of-hands, roll-call, and device-based voting, with automatic tallying against simple, absolute, and two-thirds majorities."
   },
   "chase.features.multiRole.title": {
     "message": "Multi-Role Support"
   },
   "chase.features.multiRole.description": {
-    "message": "Tailored interfaces for Chairs, Delegates, and Administrators. Each role sees exactly what they need."
+    "message": "Tailored interfaces for Participants, Chairs, and Admins. Each role sees exactly what they need."
   },
   "chase.features.realtime.title": {
-    "message": "Real-Time Updates"
+    "message": "Real-Time & Offline-First"
   },
   "chase.features.realtime.description": {
-    "message": "All changes are synchronized instantly across all connected devices. Everyone stays on the same page."
+    "message": "Changes sync instantly across every connected device, and the app keeps working through a dropped connection."
   },
   "chase.features.selfHosted.title": {
-    "message": "Self-Hosted"
+    "message": "Self-Hosted or Native Desktop"
   },
   "chase.features.selfHosted.description": {
-    "message": "Deploy on your own infrastructure. Your data stays with you. Full control over your conference."
+    "message": "Deploy on your own infrastructure, or install the native desktop app for Windows, macOS, and Linux."
   },
   "chase.features.delegator.title": {
     "message": "Works with DELEGATOR"
@@ -1195,5 +1189,17 @@
   },
   "chase.cta.github": {
     "message": "View on GitHub"
+  },
+  "chase.features.resolutions.title": {
+    "message": "Collaborative Resolutions"
+  },
+  "chase.features.resolutions.description": {
+    "message": "Draft, sponsor, and amend resolutions together in a real-time editor, with clause-by-clause voting and full version history."
+  },
+  "chase.features.attendance.title": {
+    "message": "Attendance & NSA Tracking"
+  },
+  "chase.features.attendance.description": {
+    "message": "Digital roll call and quorum tracking, plus QR-badge check-in for non-state actors moving between committees."
   }
 }
