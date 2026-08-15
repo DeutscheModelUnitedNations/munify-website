@@ -8,52 +8,41 @@ description: Overview of MUNify CHASE - Conference Management Software for Model
 
 # Introduction to CHASE
 
-:::info[About This Documentation]
-As you browse through the documentation, you may encounter pages with an **"AI-Generated Content"** warning. This means the page content was auto-generated to bootstrap the documentation structure and has not yet been fully reviewed by the team.
-
-Once we verify and refine a page, we remove the warning. If you'd like to help improve the documentation, contributions are welcome on [GitHub](https://github.com/DeutscheModelUnitedNations/munify-docs).
-:::
-
-**CHASE** (Conference Hosting and Session Environment) is MUNify's conference management software designed to simplify and streamline Model United Nations committee sessions.
+**CHASE** (CHAiring SoftwarE) is MUNify's conference management software, built by Deutsche Model United Nations (DMUN) e.V. to run Model United Nations committee sessions digitally — from the first roll call to an adopted resolution.
 
 ## What is CHASE?
 
 CHASE provides digital tools for managing the core activities of MUN committee sessions:
 
-- **Speakers Lists** - Manage speaker queues efficiently with a digital speakers list
-- **Digital Voting** - Conduct procedural and substantive votes electronically
-- **Resolution Editing** - Collaborate on working papers and draft resolutions
-- **Session Management** - Track attendance, manage time, and coordinate committee activities
+- **Speakers Lists** — manage speaker queues and Points of Information digitally, with live timers
+- **Digital Voting** — show-of-hands, roll-call, and device-based votes
+- **Working Papers & Resolutions** — a real-time collaborative editor with sponsorship, amendments, and clause-by-clause voting
+- **Attendance & Roll Call** — quorum tracking, presence check-in, and NSA badge scanning
+- **Presentation Mode** — a shared projector view kept in sync with everything happening in the room
+- **Statistics** — attendance, speaking time, and fairness metrics for the whole conference
 
 ## Who Uses CHASE?
 
-CHASE is designed for three primary user roles:
+CHASE is designed for three primary audiences:
 
 | Role | Description |
 |------|-------------|
-| **Chair** | Committee chairs who manage debates, speakers lists, and voting procedures |
-| **Delegate** | Participants who speak, submit motions, and vote on resolutions |
-| **Admin** | Conference organizers who set up committees and manage the overall conference |
+| **Participant** | Delegates, spectators, and non-state actors (NSAs) who speak, vote, and (where enabled) draft resolutions |
+| **Chair** | Committee chairs who run debate, speakers lists, voting, and resolutions for their committee |
+| **Admin** | Conference organizers who set up committees, delegations, and users in Mission Control |
 
 :::tip Role Intersections
-Many users may have multiple roles. For example, a Secretariat member might have Admin access while also chairing a committee. See [Roles Overview](./roles-overview) for details on how permissions work.
+Many users hold multiple roles. A Secretariat member might have Admin access while also chairing a committee. See [Roles Overview](./roles-overview) for how permissions combine.
 :::
 
 ## Getting Started
 
 Choose your role to get started:
 
-- [Chair Guide](./chair/getting-started) - Learn how to manage committee sessions
-- [Delegate Guide](./delegate/getting-started) - Learn how to participate in debates
-- [Admin Guide](./admin/getting-started) - Learn how to configure conferences
+- [Participant Guide](./participant/getting-started) — learn how to participate in debates and vote
+- [Chair Guide](./chair/getting-started) — learn how to manage committee sessions
+- [Admin Guide](./admin/getting-started) — learn how to configure conferences
 
 ## Technical Requirements
 
-CHASE is a web-based application that works in modern browsers:
-
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
-
-No installation is required - simply access CHASE through your browser at the URL provided by your conference organizers.
+CHASE is a web application that works in modern browsers (Chrome, Firefox, Safari, Edge) — no installation required, simply open the URL your conference organizers provide. A native desktop app is also available for Windows, macOS, and Linux for a more integrated experience.

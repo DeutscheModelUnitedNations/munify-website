@@ -130,13 +130,13 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/chase/user-manual/delegate/getting-started" className={styles.roleCard}>
+          <Link to="/chase/user-manual/participant/getting-started" className={styles.roleCard}>
             <Heading as="h3">
-              <Translate id="chase.roles.delegate.title">Delegate Guide</Translate>
+              <Translate id="chase.roles.participant.title">Participant Guide</Translate>
             </Heading>
             <p>
-              <Translate id="chase.roles.delegate.description">
-                Learn how to participate in debates, submit motions, and use CHASE effectively.
+              <Translate id="chase.roles.participant.description">
+                Learn how to participate in debates, vote, and use CHASE effectively as a delegate, spectator, or NSA.
               </Translate>
             </p>
           </Link>
