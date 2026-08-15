@@ -8,7 +8,9 @@ description: Navigating the chair interface — dock, shortcuts, and modals
 
 ## Accessing your committee
 
-Open your conference from the launcher, then click your committee from the Committee Overview grid. You'll land on the chair interface for that committee.
+Open your conference from the launcher. If you chair more than one committee, you'll land on a quick overview listing each one — its agenda item, active speaker (if any), and status — click a committee to open its chair interface. If you chair only one, you're taken straight there.
+
+![The chair's committee overview, listing each committee with its current agenda item and status](/img/screenshots/chair/mission-control-overview.jpg)
 
 ## The chair layout
 

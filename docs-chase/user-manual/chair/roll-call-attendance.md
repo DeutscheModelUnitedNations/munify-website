@@ -8,6 +8,8 @@ description: Establishing quorum, tracking presence, and scanning NSA badges
 
 The **Presence** page (Alt+2) is where you track who's in the room.
 
+![The chair Presence page, showing roll call, delegation toggles, and NSA attendance scanning](/img/screenshots/chair/presence-page.jpg)
+
 ## Roll call
 
 Click **"Roll Call"** (or **"Resume Roll Call"** if one's already in progress elsewhere) to open a full-screen, one-at-a-time walkthrough of every delegation:

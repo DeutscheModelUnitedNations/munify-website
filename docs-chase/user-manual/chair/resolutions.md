@@ -12,9 +12,13 @@ On the **Resolutions** page (Alt+5), you control three phase toggles for the who
 
 **Create Paper** starts a new working paper (needs an active agenda item first). Once a delegate submits their working paper, it appears here as **Submitted**, and you can click **"Promote to Draft Resolution"** to move it forward and assign it a document number. Use the star/circle icon on any draft resolution to set it as the committee's **active draft resolution** — the one shown on the shared presentation screen.
 
+![The chair's resolutions list, with phase toggles, status filters, and a Promote to Draft Resolution action](/img/screenshots/chair/resolutions-list.jpg)
+
 ## Moving through the lifecycle
 
 Inside a paper, a step bar shows: Working Paper → Submitted → Draft Resolution → Amendment Phase → Voting Phase → Final. Click the next step to advance, or an earlier step to revert (you'll be asked to confirm reverting).
+
+![A draft resolution in the Voting Phase, with Start Clause Vote and Start Vote actions](/img/screenshots/chair/resolution-voting-phase.jpg)
 
 - **Entering the Amendment Phase** first asks whether to open amendment submission/sponsoring automatically ("Enable All") or leave your current toggle settings as they are ("Keep Current Settings").
 - **Entering the Voting Phase** resets to the first operative clause, ready for clause-by-clause votes.
@@ -23,6 +27,8 @@ Inside a paper, a step bar shows: Working Paper → Submitted → Draft Resoluti
 ## Clause-by-clause voting
 
 Once in the Voting Phase, select a clause and click **Start Clause Vote** (or **Restart Vote** if you need to redo one). Clause votes always run as a show-of-hands, simple-majority vote; the outcome (**Adopted**/**Rejected**) is recorded per clause. You can see who's currently viewing/editing each clause via small avatar bubbles next to it.
+
+![The clause vote setup dialog, pre-filled with a vote title for the selected clause](/img/screenshots/chair/clause-vote-setup.jpg)
 
 When every clause is decided, **Start Vote** launches the final vote on the resolution as a whole (a roll-call, absolute-majority vote by default).
 

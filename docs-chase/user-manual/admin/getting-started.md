@@ -29,6 +29,8 @@ From the conference launcher, an admin conference row shows a gear icon — clic
 
 New conferences are created through the same **Import** flow used for pulling data from MUNify DELEGATOR — see [Importing from DELEGATOR](./importing-delegator). You can either import an actual DELEGATOR export, or start from a blank template and fill everything in by hand; both go through the same step-by-step wizard.
 
+![The "How would you like to begin?" screen, with Upload file and Start fresh options, and a note that only Global Admins can create the conference directly](/img/screenshots/admin/import-start.jpg)
+
 ## Next steps
 
 - [Conference Setup](./conference-setup)

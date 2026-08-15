@@ -17,6 +17,8 @@ The **General** tab in Mission Control's Configuration covers everything that ap
 
 Click **Save** to apply changes — there's no separate publish/draft state, changes take effect immediately.
 
+![The General configuration tab, showing conference title, dates, location, Moderated Caucus toggle, and logo upload](/img/screenshots/admin/general-tab.jpg)
+
 :::note
 This is the only conference-wide feature toggle in CHASE today. There's no separate switch for the resolutions feature or AI assistance — resolutions are simply available wherever a committee has papers, and AI assistance is a preference each individual user sets for themselves (see the chair docs' [AI Assistance](../chair/ai-assistance) page).
 :::

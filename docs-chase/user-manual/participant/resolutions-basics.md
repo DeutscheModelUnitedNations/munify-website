@@ -31,6 +31,8 @@ Your committee's papers list is split into three sections:
 
 Click into any paper to read it; whether you can edit it depends on its current stage and your relationship to it (creator, co-editor, or just a reader).
 
+![A committee's papers list, split into My Papers, Submitted Papers, and Draft Resolutions, with sponsor counts and status badges](/img/screenshots/participant/papers-list.jpg)
+
 ## Next steps
 
 - [Writing & Editing Resolutions](./writing-resolutions) — creating a working paper and using the editor

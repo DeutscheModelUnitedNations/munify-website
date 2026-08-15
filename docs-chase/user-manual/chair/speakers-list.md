@@ -8,6 +8,8 @@ description: Adding, timing, and managing speakers and Points of Information
 
 The **Speakers List** page (Alt+3) shows the **General Speakers' List** and a **Point of Information** queue side by side, each with identical controls.
 
+![The chair speakers list page, showing timer controls, Next Speech, and search for both the general list and Point of Information queue](/img/screenshots/chair/speakers-list.jpg)
+
 ## Adding speakers
 
 Click **Add Speakers** (Alt+A for the main list, Alt+Shift+A for Points of Information) to search delegations, NSAs, or UN actors by name — anyone not currently marked present is greyed out. Pick one to add them to the bottom of the queue.

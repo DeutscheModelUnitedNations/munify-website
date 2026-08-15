@@ -12,6 +12,8 @@ Every committee has a shared whiteboard you can use to put something in front of
 
 From the **Setup** page, click **Edit** on the Whiteboard card to open the editor — a rich text/drawing surface with a formatting toolbar (headings, lists, etc.) and a floating menu for quick formatting when you select text.
 
+![The whiteboard editor modal, with a formatting toolbar and an empty writing area](/img/screenshots/chair/whiteboard-editor.jpg)
+
 Two special tools:
 
 - **Upload Image** — insert an image file directly into the board.

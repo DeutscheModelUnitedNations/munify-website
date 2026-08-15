@@ -18,6 +18,8 @@ CHASE is a web app — no installation required, though a native desktop app is 
 
 If a conference you expect to see is missing, someone hasn't added you to it yet — reach out to your conference's leadership or admins.
 
+![The conference launcher, showing a conference card with committees and an "Open conference" button](/img/screenshots/participant/launcher.jpg)
+
 ## Finding your committee
 
 Opening a conference from the launcher takes you to the **Committee Overview** — a grid of every committee in that conference, showing each one's name, abbreviation, and current status (e.g. "Formal Debate", "Moderated Caucus", "Suspended"). Click a committee to open it.
@@ -42,6 +44,10 @@ Once inside a committee, you'll see a stack of cards:
 - **Whiteboard** — if the chair has shared something to the room's whiteboard, it appears here.
 
 Everything on this dashboard updates live — you don't need to refresh the page as debate progresses.
+
+You can check who you're logged in as, and sign out, from the avatar menu in the top corner:
+
+![The avatar menu open, showing the signed-in user's name, email, "My Account", and "Sign out"](/img/screenshots/participant/avatar-menu.jpg)
 
 ## Staying connected
 

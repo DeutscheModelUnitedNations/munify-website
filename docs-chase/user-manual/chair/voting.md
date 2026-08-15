@@ -16,9 +16,13 @@ The **Voting** page (Alt+4) is where you set up and run any vote. If a vote is a
 4. **Vote Title** — pick a preset or type your own; shown to everyone, defaults to "Vote" if left blank.
 5. Click **Start Vote**.
 
+![The voting setup form, showing vote type, majority settings, and vote title](/img/screenshots/chair/voting-setup.jpg)
+
 ## Show of hands
 
-Steps through **Pro → Con → (Abstain, if enabled) → Evaluation**. At each stage, click (or press Space/↑) to tally votes as you count raised placards; a progress bar compares your count to the number of delegates present, warning you if you've counted more votes than there are people, or confirming a match. **Forward** advances a stage, becoming **Publish** on the last tally and then **Close** once you're done.
+Steps through **In Favor → Against → (Abstain, if enabled) → Evaluation**. At each stage, click (or press Space/↑) to tally votes as you count raised placards; a progress bar compares your count to the number of delegates present, warning you if you've counted more votes than there are people, or confirming a match. **Forward** advances a stage, becoming **Publish** on the last tally and then **Close** once you're done.
+
+![A show-of-hands vote in progress, tallying votes In Favor and Against](/img/screenshots/chair/voting-show-of-hands.jpg)
 
 ## Roll call vote
 

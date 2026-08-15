@@ -17,3 +17,5 @@ The Statistics page shows your own personal stats (see the participant [Your Sta
 - **Amendment success rate leaderboard**.
 
 These figures are conference-wide, not filtered to a single committee — useful for a Secretariat-level view as well as within your own committee.
+
+![The statistics page, showing speaking fairness and leaderboards](/img/screenshots/participant/statistics.jpg)

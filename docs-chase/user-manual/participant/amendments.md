@@ -19,6 +19,8 @@ Select the clause you want to change (or, if you're adding a brand-new clause, j
 
 Fill in the details for your chosen type and click **Propose Amendment**. You're automatically recorded as the proposer.
 
+![The amendment queue for a paper, showing submitted amendments with sponsor counts and status badges](/img/screenshots/participant/amendment-queue.jpg)
+
 ## Sponsoring an amendment
 
 Other delegates can back an amendment you've proposed by clicking **Sponsor** on it — this is only available while the chair has sponsoring open, and not on amendments that have been rejected or withdrawn.

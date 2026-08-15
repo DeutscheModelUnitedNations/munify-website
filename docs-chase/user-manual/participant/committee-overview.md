@@ -24,6 +24,8 @@ Chairs move a committee through five statuses over the course of a session. As a
 
 Each status can carry a headline (e.g. the caucus topic) and a countdown if the chair set a duration — both shown on your dashboard.
 
+![A participant's committee dashboard showing the current status, majorities, and speakers lists](/img/screenshots/participant/committee-dashboard.jpg)
+
 ## Agenda items
 
 A committee can have multiple items on its agenda; only one is active at a time. The active agenda item's title is shown on your dashboard and drives which speakers list, resolutions, and votes are currently relevant.

@@ -16,6 +16,8 @@ Opening a working paper puts you in a live, shared text editor — everyone with
 
 The editor structures your document the way a resolution is normally structured — a preamble section and numbered operative clauses — with a toggleable **preview panel** so you can check how the formatted document will actually look while you write.
 
+![The collaborative resolution editor, showing the preview panel, operative clauses with inline amendments, and a comments panel](/img/screenshots/participant/paper-amendments.jpg)
+
 ## Submitting
 
 Once you're happy with the working paper, click **Submit** (only visible to the creator/co-editors, and only while it's still a Working Paper). You'll be asked to confirm — submitting locks the document from further editing and makes it visible to the whole committee as a **Submitted** paper, ready to be sponsored.

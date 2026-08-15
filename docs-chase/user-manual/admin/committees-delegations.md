@@ -10,9 +10,13 @@ description: Creating committees and adding delegations
 
 The **Committees** tab lists every committee with its abbreviation, name, and member count. To add one, fill in **Committee Abbreviation** (e.g. "GA") and **Committee Name**, then click **Add Committee**. Existing committees can be edited inline (pencil icon) or deleted (trash icon, asks for confirmation).
 
+![The Committees tab, listing General Assembly and Security Council with their member counts](/img/screenshots/admin/committees-tab.jpg)
+
 ## Delegations
 
 The **Delegations** tab lists every delegation (country) with its flag, name, alpha-3 code, and which committees it currently sits in.
+
+![The Delegations tab, listing countries with flags, alpha-3 codes, and committee assignments](/img/screenshots/admin/delegations-tab.jpg)
 
 ### Adding delegations
 

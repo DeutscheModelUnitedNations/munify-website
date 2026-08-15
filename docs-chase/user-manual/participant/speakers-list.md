@@ -18,6 +18,8 @@ For each open list, your dashboard shows:
 
 This is the same information shown on the room's shared projector screen, so you're always in sync with what everyone else in the room sees.
 
+![A participant's dashboard showing the General Speakers' List and Point of Information queue](/img/screenshots/participant/committee-dashboard.jpg)
+
 ## Adding yourself to the list
 
 Whether you can add yourself depends on a setting the chair controls for the committee (**"Self-add to Speakers List"**). When it's enabled:

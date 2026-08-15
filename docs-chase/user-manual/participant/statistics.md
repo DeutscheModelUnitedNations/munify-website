@@ -17,4 +17,8 @@ CHASE's statistics page includes a personal section summarizing your own confere
 
 ## Reading it
 
-Each figure only appears once there's something to show — if you haven't spoken yet, the speaking section stays empty rather than showing zeroes everywhere. Everything here reflects only your own activity; conference-wide numbers (leaderboards, fairness metrics) are visible to chairs and admins, not on this personal view.
+Each figure only appears once there's something to show — if you haven't spoken yet, the speaking section stays empty rather than showing zeroes everywhere.
+
+![The statistics page, showing personal stats alongside conference-wide speaking fairness and leaderboards](/img/screenshots/participant/statistics.jpg)
+
+Below your personal numbers, the same page also shows conference-wide figures everyone can see — speaking-time fairness (the Gini coefficient), amendment success rates, and top paper sponsors across the whole conference, not just your own committee.

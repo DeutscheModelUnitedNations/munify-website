@@ -6,16 +6,20 @@ description: Accepting, rejecting, and reconciling amendments during the amendme
 
 # Reviewing Amendments
 
-Once the Amendment Phase is open on a draft resolution, delegates' proposed amendments show up in a queue, each with a plain-language summary of what it does (e.g. "Alter clause – Operative Clause 3", "Add clause – Insert after clause 2").
+Once the Amendment Phase is open on a draft resolution, delegates' proposed amendments show up in a queue, each with its text and current sponsor count.
+
+![The chair's amendment queue, with a Start Vote action per amendment](/img/screenshots/chair/amendment-review.jpg)
 
 ## Deciding an amendment
 
-For each amendment, you can:
+For each amendment, expand its menu to choose:
 
 - **Accept** — applies the change to the document immediately.
 - **Adopt by Consensus** — accepts it without a formal recorded vote, for when the room clearly agrees without objection.
 - **Reject**.
 - **Withdraw** — on behalf of the proposer, or they can withdraw it themselves; this can't be undone.
+
+![The accept/reject menu for an amendment, showing Adopt by Consensus, Accept, and Reject](/img/screenshots/chair/amendment-decide-menu.jpg)
 
 ## Putting an amendment to a vote
 
