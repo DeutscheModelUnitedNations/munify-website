@@ -27,13 +27,13 @@ Nach dem Scannen öffnet sich das Panel **Identitätsprüfung**:
 3. Der Cursor steht bereits im Feld **Zugangsausweis-Nr.** — scanne oder tippe die ID des Zugangsausweises, den du ausgibst. Hat die Person bereits einen Ausweis, ist dessen ID vorausgefüllt.
 4. Drücke **Speichern & Weiter** (<kbd>Alt</kbd>+<kbd>A</kbd>). DELEGATOR speichert die Zugangsausweis-Nr., legt einen Eintrag im Anwesenheitsprotokoll für den Anlass an (falls einer gesetzt ist), schließt das Panel und ist bereit für den nächsten Scan. <kbd>Esc</kbd> schließt das Panel ohne zu speichern.
 
-Der Karten-Button oben im Panel öffnet die [Nutzer\*innenkarte](./participants#the-user-card) der Person, in deren Status-Tab die Zugangsausweis-Nr. und das Anwesenheitsprotokoll angezeigt werden.
+Der Karten-Button oben im Panel öffnet die [Teilnehmendenkartei](./participants#the-user-card) der Person, in deren Status-Tab die Zugangsausweis-Nr. und das Anwesenheitsprotokoll angezeigt werden.
 
 ## Anwesenheitsprotokoll vs. Anwesenheit für Zertifikate {#attendance-log-vs-attendance-for-certificates}
 
 DELEGATOR führt zwei getrennte Arten von Anwesenheitsinformationen:
 
-- Das **Anwesenheitsprotokoll** — einzelne Check-ins mit Anlass und Uhrzeit, erfasst hier, mit dem *Anwesenheitsscanner* im Team-Dashboard oder von Hand in der Nutzer\*innenkarte. Es zeigt dir, wer wann wo war.
+- Das **Anwesenheitsprotokoll** — einzelne Check-ins mit Anlass und Uhrzeit, erfasst hier, mit dem *Anwesenheitsscanner* im Team-Dashboard oder von Hand in der Teilnehmendenkartei. Es zeigt dir, wer wann wo war.
 - Der Schalter **Anwesenheit** im [Status-Tab](./participants#status-tab) der Person — ein einfaches Ja/Nein, das entscheidet, ob die Person nach der Konferenz ein **Zertifikat** herunterladen kann.
 
 Ein protokollierter Check-in setzt den Schalter **Anwesenheit** **nicht**. Stelle sicher, dass der Schalter bei allen gesetzt ist, die ein Zertifikat erhalten sollen, bevor du die Konferenz auf *Nach der Konferenz* umstellst.

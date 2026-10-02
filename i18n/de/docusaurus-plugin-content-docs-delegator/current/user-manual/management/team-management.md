@@ -26,7 +26,7 @@ Die Liste **Teammitglieder** zeigt alle im Team mit Name, E-Mail, Rolle und der 
 
 ![Die Liste der Teammitglieder mit Rollen und Profilstatus](/img/screenshots/delegator/management/team-members.jpg)
 
-Für jedes Mitglied kannst du die [Benutzerkarte](./participants#the-user-card) öffnen oder es (nach einer Bestätigung) aus dem Team **entfernen**. Um die Rolle einer Person zu ändern, entferne sie und lade sie mit der neuen Rolle erneut ein.
+Für jedes Mitglied kannst du die [Teilnehmendenkartei](./participants#the-user-card) öffnen oder es (nach einer Bestätigung) aus dem Team **entfernen**. Um die Rolle einer Person zu ändern, entferne sie und lade sie mit der neuen Rolle erneut ein.
 
 ## Personen einladen {#inviting-people}
 

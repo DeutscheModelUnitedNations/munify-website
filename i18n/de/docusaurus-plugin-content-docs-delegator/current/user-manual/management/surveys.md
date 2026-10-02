@@ -49,10 +49,10 @@ Der Tab **Ergebnisse** zeigt
 
 ![Der Tab Ergebnisse mit Teilnahme-Anzeige, Verteilung, Optionsvergleich und Antworten über Zeit](/img/screenshots/delegator/management/survey-results.jpg)
 
-Darunter listet **Antworten** pro Option die Teilnehmenden auf, die sie gewählt haben (zum Ausklappen klicken; klicke auf eine Person, um ihre [Nutzer\*innenkarte](./participants#the-user-card) zu öffnen), und **Noch nicht zugewiesene Teilnehmende** listet alle auf, die noch nicht geantwortet haben.
+Darunter listet **Antworten** pro Option die Teilnehmenden auf, die sie gewählt haben (zum Ausklappen klicken; klicke auf eine Person, um ihre [Teilnehmendenkartei](./participants#the-user-card) zu öffnen), und **Noch nicht zugewiesene Teilnehmende** listet alle auf, die noch nicht geantwortet haben.
 
 **Daten exportieren** lädt CSV-Dateien herunter: alle Ergebnisse, die Teilnehmenden ohne Antwort und eine Liste pro Option (mit Name, E-Mail, Geburtsdatum, Pronomen, Rolle und Gremium) — z. B. zur Weitergabe an die Workshopleitungen.
 
 ![Die Antworten pro Option, die Liste der Teilnehmenden ohne Antwort und die Export-Buttons](/img/screenshots/delegator/management/survey-results-bottom.jpg)
 
-Die Antworten einer Person werden auch im Tab *Umfragen* ihrer [Nutzer\*innenkarte](./participants#tabs) angezeigt.
+Die Antworten einer Person werden auch im Tab *Umfragen* ihrer [Teilnehmendenkartei](./participants#tabs) angezeigt.

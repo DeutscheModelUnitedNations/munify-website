@@ -38,7 +38,7 @@ Mit den Tastenkürzeln ist der Normalfall in Sekunden erledigt:
 | <kbd>Alt</kbd>+<kbd>N</kbd>                               | Vergibt die nächste Dokumentennummer.                                                     |
 | <kbd>Esc</kbd>                                            | Schließt das Panel.                                                                       |
 
-Der Button mit dem Kartensymbol oben im Panel öffnet die vollständige [Nutzer\*innenkarte](./participants#the-user-card) der Person.
+Der Button mit dem Kartensymbol oben im Panel öffnet die vollständige [Teilnehmendenkartei](./participants#the-user-card) der Person.
 
 :::caution Bekanntes Problem
 Bei einer Person, die noch keinen Statuseintrag hat, schlägt **Alle bestätigen** derzeit mit der Meldung *Nutzer\*in nicht gefunden* fehl. Vergib zuerst die Dokumentennummer (<kbd>Alt</kbd>+<kbd>N</kbd>) oder setze einen einzelnen Status — dadurch wird der Eintrag angelegt — und verwende dann **Alle bestätigen**.

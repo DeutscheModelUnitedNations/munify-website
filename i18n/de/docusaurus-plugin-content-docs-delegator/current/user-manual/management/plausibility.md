@@ -10,7 +10,7 @@ Der **Plausibilitätsbericht** prüft alle Teilnehmenden der Konferenz auf typis
 
 ![Der Plausibilitätsbericht mit der Übersichtstabelle und der Liste der zu alten Teilnehmenden](/img/screenshots/delegator/management/plausibility.jpg)
 
-Die Übersichtstabelle zeigt jede Prüfung mit einem grünen Haken (keine Auffälligkeiten) oder einem roten Kreuz und der Anzahl der Auffälligkeiten. Darunter listet jede Prüfung mit Auffälligkeiten die betroffenen Personen auf; der Karten-Button öffnet ihre [Benutzerkarte](./participants#the-user-card).
+Die Übersichtstabelle zeigt jede Prüfung mit einem grünen Haken (keine Auffälligkeiten) oder einem roten Kreuz und der Anzahl der Auffälligkeiten. Darunter listet jede Prüfung mit Auffälligkeiten die betroffenen Personen auf; der Karten-Button öffnet ihre [Teilnehmendenkartei](./participants#the-user-card).
 
 | Prüfung                                  | Wer aufgelistet wird                                                                                                             |
 | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |

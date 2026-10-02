@@ -19,7 +19,7 @@ So kann eine Überweisung mehrere Teilnehmende abdecken, und jede Überweisung t
 ![Die Seite Beitragszahlung mit der zuletzt bestätigten Transaktion und der Referenzsuche](/img/screenshots/delegator/management/payments-page.jpg)
 
 1. Nimm die Referenz aus dem Kontoauszug und gib sie in die **Referenzsuche** ein (oder füge sie ein und drücke <kbd>Enter</kbd>).
-2. Ein Panel zeigt die Transaktion: ID, Erstellungsdatum, **Betrag** und alle **Referenzierten Teilnehmenden** mit ihrem aktuellen Zahlungsstatus. Das Kartensymbol neben einer Person öffnet ihre [Nutzer\*innenkarte](./participants#the-user-card).
+2. Ein Panel zeigt die Transaktion: ID, Erstellungsdatum, **Betrag** und alle **Referenzierten Teilnehmenden** mit ihrem aktuellen Zahlungsstatus. Das Kartensymbol neben einer Person öffnet ihre [Teilnehmendenkartei](./participants#the-user-card).
 3. Vergleiche den Betrag mit der Überweisung, dann:
    - **Als Erhalten markieren** (<kbd>Alt</kbd>+<kbd>A</kbd>) — die Transaktion wird als erhalten markiert und die Beitragszahlung **aller referenzierten Teilnehmenden** auf *erledigt* gesetzt.
    - **Als Problem markieren** — setzt die Zahlung aller referenzierten Teilnehmenden auf *Problem*, z. B. wenn ein falscher Betrag überwiesen wurde. Kläre das mit der zahlenden Person und aktualisiere den Status später.

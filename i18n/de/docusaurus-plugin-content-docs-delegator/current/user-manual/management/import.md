@@ -19,7 +19,7 @@ CHASE erfasst für alle Delegierten, ob sie bei der jeweiligen Anwesenheitsfests
 3. Prüfe beide Tabellen — E-Mail, Rolle, Gremium und Anwesenheitsanteil. Klicke auf eine Zeile, um Details zu sehen.
 4. Klicke unter einer Tabelle auf **Speichern**, um die [Anwesenheit](./participants#status-tab) aller darin Aufgeführten auf *anwesend* bzw. *abwesend* zu setzen.
 
-Nur die Personen, die in der Datei aufgeführt sind, werden geändert; die Anwesenheit aller anderen bleibt unverändert. Delegierte werden über ihre **E-Mail-Adresse** zugeordnet, Delegierte in CHASE ohne verknüpftes Konto werden daher übersprungen. Der Import lässt sich nicht rückgängig machen — du kannst einzelne Teilnehmende aber jederzeit in ihrer Benutzerkarte korrigieren.
+Nur die Personen, die in der Datei aufgeführt sind, werden geändert; die Anwesenheit aller anderen bleibt unverändert. Delegierte werden über ihre **E-Mail-Adresse** zugeordnet, Delegierte in CHASE ohne verknüpftes Konto werden daher übersprungen. Der Import lässt sich nicht rückgängig machen — du kannst einzelne Teilnehmende aber jederzeit in ihrer Teilnehmendenkartei korrigieren.
 
 :::tip
 Um von einem sauberen Ausgangszustand zu starten — z. B. alle abwesend —, nutze vor dem Import die [Helfer](./helper).
