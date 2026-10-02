@@ -800,18 +800,6 @@
   "delegator.roles.reviewer.description": {
     "message": "Evaluate applications and manage the review queue."
   },
-  "delegator.roles.pc.title": {
-    "message": "PC / PM Guide"
-  },
-  "delegator.roles.pc.description": {
-    "message": "Handle participant communications and project logistics."
-  },
-  "delegator.roles.admin.title": {
-    "message": "Admin Guide"
-  },
-  "delegator.roles.admin.description": {
-    "message": "Configure the system and manage the conference."
-  },
   "delegator.production.title": {
     "message": "Powering Real Conferences"
   },
@@ -1201,5 +1189,11 @@
   },
   "chase.features.attendance.description": {
     "message": "Digital roll call and quorum tracking, plus QR-badge check-in for non-state actors moving between committees."
+  },
+  "delegator.roles.management.title": {
+    "message": "Management Guide"
+  },
+  "delegator.roles.management.description": {
+    "message": "Configure and run a conference as Project Management or Participant Care."
   }
 }

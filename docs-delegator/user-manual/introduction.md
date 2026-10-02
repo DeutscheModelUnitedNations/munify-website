@@ -48,8 +48,7 @@ Choose your role to get started:
 - [Participant Guide](./participant/getting-started) - Register for a conference
 - [Supervisor Guide](./supervisor/getting-started) - Manage your delegation
 - [Reviewer Guide](./reviewer/getting-started) - Evaluate applications
-- [Participant Care / PM Guide](./participant-care/getting-started) - Manage participants
-- [Admin Guide](./admin/getting-started) - Configure the system
+- [Management Guide](./management/getting-started) - Run a conference as Project Management, Participant Care or system admin
 
 ## Technical Requirements
 

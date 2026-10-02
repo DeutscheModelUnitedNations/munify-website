@@ -173,23 +173,13 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/delegator/user-manual/participant-care/getting-started" className={styles.roleCard}>
+          <Link to="/delegator/user-manual/management/getting-started" className={styles.roleCard}>
             <Heading as="h3">
-              <Translate id="delegator.roles.pc.title">PC / PM Guide</Translate>
+              <Translate id="delegator.roles.management.title">Management Guide</Translate>
             </Heading>
             <p>
-              <Translate id="delegator.roles.pc.description">
-                Handle participant communications and project logistics.
-              </Translate>
-            </p>
-          </Link>
-          <Link to="/delegator/user-manual/admin/getting-started" className={styles.roleCard}>
-            <Heading as="h3">
-              <Translate id="delegator.roles.admin.title">Admin Guide</Translate>
-            </Heading>
-            <p>
-              <Translate id="delegator.roles.admin.description">
-                Configure the system and manage the conference.
+              <Translate id="delegator.roles.management.description">
+                Configure and run a conference as Project Management or Participant Care.
               </Translate>
             </p>
           </Link>
