@@ -10,8 +10,8 @@ Mit **Umfragen** wählen Teilnehmende eine von mehreren Optionen — zum Beispie
 
 Umfragen werden im Dashboard von Teilnehmenden mit einer Rolle angezeigt, sobald die Konferenz die Anmeldephase hinter sich hat. Alle wählen genau eine Option und können ihre Wahl bis zur Frist ändern.
 
-:::note
-Umfragen können nur von Teammitgliedern mit der Rolle **Projektleitung** oder **Teilnehmendenbetreuung** in der Konferenz erstellt und bearbeitet werden. Systemadmins ohne eine solche Teamrolle erhalten den Fehler *Zugriff verweigert* — füge dich zuerst im [Teammanagement](./team-management) zum Team hinzu.
+:::caution Bekanntes Problem
+Umfragen können von der **Projektleitung**, der **Teilnehmendenbetreuung** und von Systemadmins verwaltet werden. Aktuell erhalten Systemadmins, die nicht zusätzlich Teammitglied der Konferenz sind, beim Erstellen einer Umfrage jedoch den Fehler *Zugriff verweigert*. Bis das behoben ist, füge dich zuerst im [Teammanagement](./team-management) zum Team hinzu.
 :::
 
 ## Die Umfrageliste {#the-survey-list}

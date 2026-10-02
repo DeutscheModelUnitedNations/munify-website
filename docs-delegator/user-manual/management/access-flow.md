@@ -33,10 +33,10 @@ The card button at the top of the panel opens the participant's [user card](./pa
 
 DELEGATOR keeps two separate kinds of attendance information:
 
-- The **attendance log** — individual check-ins with an occasion and a time, recorded here, by the *Attendance Scanner* on the team dashboard, or by hand in the user card. It tells you who was where and when.
+- The **attendance log** — individual check-ins with an occasion and a time, recorded here, by the *Attendance Scanner* on the team dashboard, or by hand in the user card. It tells you who was where and when, and serves as **evidence** of attendance.
 - The **Attendance** switch in the participant's [status tab](./participants#status-tab) — a simple yes/no that decides whether the participant can download a **certificate** after the conference.
 
-Logging a check-in does **not** set the Attendance switch. Make sure the switch is set for everyone who should get a certificate before you move the conference to *After the conference*.
+Logging a check-in deliberately does **not** set the Attendance switch: releasing certificates is a **manual decision** by the team. Use the attendance log as a basis for that decision, then set the switch for everyone who should get a certificate — in the [user card](./participants#status-tab), for everyone at once with [Helper](./helper), or from CHASE data with [Import](./import) — before you move the conference to *After the conference*.
 
 :::tip
 For quick check-ins without access cards (e.g. at the start of each session), team members can use the **Attendance Scanner** on their team dashboard. It only records attendance log entries.

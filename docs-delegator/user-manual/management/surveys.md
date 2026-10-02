@@ -10,8 +10,8 @@ description: Asking participants to choose between options, with capacity limits
 
 Surveys are shown on the dashboard of participants who have a role, once the conference is past the registration phase. Each participant picks exactly one option and can change their choice until the deadline.
 
-:::note
-Surveys can only be created and edited by team members with the role **Project Management** or **Participant Care** in the conference. A system admin without such a team role gets an *Access denied* error — add yourself to the team in [Team Management](./team-management) first.
+:::caution Known issue
+Surveys can be managed by **Project Management**, **Participant Care** and system admins. Currently, however, a system admin who is not also a team member of the conference gets an *Access denied* error when creating a survey. Until this is fixed, add yourself to the team in [Team Management](./team-management) first.
 :::
 
 ## The survey list

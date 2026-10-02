@@ -33,10 +33,10 @@ Der Karten-Button oben im Panel öffnet die [Teilnehmendenkartei](./participants
 
 DELEGATOR führt zwei getrennte Arten von Anwesenheitsinformationen:
 
-- Das **Anwesenheitsprotokoll** — einzelne Check-ins mit Anlass und Uhrzeit, erfasst hier, mit dem *Anwesenheitsscanner* im Team-Dashboard oder von Hand in der Teilnehmendenkartei. Es zeigt dir, wer wann wo war.
+- Das **Anwesenheitsprotokoll** — einzelne Check-ins mit Anlass und Uhrzeit, erfasst hier, mit dem *Anwesenheitsscanner* im Team-Dashboard oder von Hand in der Teilnehmendenkartei. Es zeigt dir, wer wann wo war, und dient als **Indiz** für die Anwesenheit.
 - Der Schalter **Anwesenheit** im [Status-Tab](./participants#status-tab) der Person — ein einfaches Ja/Nein, das entscheidet, ob die Person nach der Konferenz ein **Zertifikat** herunterladen kann.
 
-Ein protokollierter Check-in setzt den Schalter **Anwesenheit** **nicht**. Stelle sicher, dass der Schalter bei allen gesetzt ist, die ein Zertifikat erhalten sollen, bevor du die Konferenz auf *Nach der Konferenz* umstellst.
+Ein protokollierter Check-in setzt den Schalter **Anwesenheit** bewusst **nicht**: Die Freigabe der Zertifikate ist eine **manuelle Entscheidung** des Teams. Nutze das Anwesenheitsprotokoll als Grundlage dafür und setze den Schalter dann für alle, die ein Zertifikat erhalten sollen — in der [Teilnehmendenkartei](./participants#status-tab), mit dem [Helfer](./helper) für alle auf einmal oder über den [Import](./import) aus CHASE-Daten —, bevor du die Konferenz auf *Nach der Konferenz* umstellst.
 
 :::tip
 Für schnelle Check-ins ohne Zugangsausweise (z. B. zu Beginn jeder Sitzung) können Teammitglieder den **Anwesenheitsscanner** in ihrem Team-Dashboard verwenden. Er erfasst nur Einträge im Anwesenheitsprotokoll.
