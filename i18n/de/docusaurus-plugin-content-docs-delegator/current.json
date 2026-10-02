@@ -43,22 +43,6 @@
     "message": "Documentation for application reviewers.",
     "description": "The generated-index page description for category 'Reviewer Guide' in sidebar 'delegatorSidebar'"
   },
-  "sidebar.delegatorSidebar.category.Participant Care / Project Management": {
-    "message": "Participant Care / Project Management",
-    "description": "The label for category 'Participant Care / Project Management' in sidebar 'delegatorSidebar'"
-  },
-  "sidebar.delegatorSidebar.category.Admin Guide": {
-    "message": "Admin Guide",
-    "description": "The label for category 'Admin Guide' in sidebar 'delegatorSidebar'"
-  },
-  "sidebar.delegatorSidebar.category.Admin Guide.link.generated-index.title": {
-    "message": "Administrator Guide",
-    "description": "The generated-index page title for category 'Admin Guide' in sidebar 'delegatorSidebar'"
-  },
-  "sidebar.delegatorSidebar.category.Admin Guide.link.generated-index.description": {
-    "message": "Documentation for DELEGATOR administrators.",
-    "description": "The generated-index page description for category 'Admin Guide' in sidebar 'delegatorSidebar'"
-  },
   "sidebar.delegatorSidebar.category.Self-Hosting": {
     "message": "Self-Hosting",
     "description": "The label for category 'Self-Hosting' in sidebar 'delegatorSidebar'"
@@ -82,5 +66,21 @@
   "sidebar.delegatorSidebar.category.Developer Documentation.link.generated-index.description": {
     "message": "Technical documentation for DELEGATOR developers.",
     "description": "The generated-index page description for category 'Developer Documentation' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Management Guide": {
+    "message": "Management-Guide",
+    "description": "The label for category 'Management Guide' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Workflows": {
+    "message": "Arbeitsabläufe",
+    "description": "The label for category 'Workflows' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Communication": {
+    "message": "Kommunikation",
+    "description": "The label for category 'Communication' in sidebar 'delegatorSidebar'"
+  },
+  "sidebar.delegatorSidebar.category.Maintenance": {
+    "message": "Wartung",
+    "description": "The label for category 'Maintenance' in sidebar 'delegatorSidebar'"
   }
 }
