@@ -56,7 +56,7 @@ The conference status controls what participants see and can do. It follows the 
 | **Registration Phase**        | Participants can register and form delegations until the registration deadline (*Start of assignment* plus grace period). Assignments can already be made, but are not visible to participants yet. |
 | **Preparation Phase**         | Set this when the assignment is complete and you want to announce the results. Participants see their roles and the information on postal registration and payment, and can access materials. |
 | **Active Conference**         | Set this shortly before the conference starts. Attendance is tracked.                                                                                                         |
-| **After the conference**      | Participants can download their certificates. Record attendance (see [Access Flow](./access-flow)) **before** switching to this status, since certificates are only issued to participants who were present. |
+| **After the conference**      | Participants can download their certificates. Before switching to this status, set the **Attendance** switch for everyone who was present — certificates are only issued to them (see [Access Flow](./access-flow#attendance-log-vs-attendance-for-certificates)). |
 
 The status does **not** change automatically. Always move it forward only: going back loses no data, but it confuses participants and can lead to unexpected behavior.
 
