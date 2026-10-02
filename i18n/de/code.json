@@ -629,18 +629,6 @@
   "delegator.roles.reviewer.description": {
     "message": "Bewerbungen evaluieren und die Prüfungswarteschlange verwalten."
   },
-  "delegator.roles.pc.title": {
-    "message": "PC / PL Guide"
-  },
-  "delegator.roles.pc.description": {
-    "message": "Teilnehmerkommunikation und Projektlogistik handhaben."
-  },
-  "delegator.roles.admin.title": {
-    "message": "Admin-Guide"
-  },
-  "delegator.roles.admin.description": {
-    "message": "Das System konfigurieren und die Konferenz verwalten."
-  },
   "delegator.production.title": {
     "message": "Im Einsatz bei echten Konferenzen"
   },
@@ -1201,5 +1189,11 @@
   },
   "chase.features.attendance.description": {
     "message": "Digitale Anwesenheitsfeststellung und Quorum-Verfolgung, plus QR-Badge-Check-in für nicht-staatliche Akteure, die zwischen Gremien wechseln."
+  },
+  "delegator.roles.management.title": {
+    "message": "Management-Guide"
+  },
+  "delegator.roles.management.description": {
+    "message": "Eine Konferenz als Projektleitung oder Teilnehmendenbetreuung konfigurieren und durchführen."
   }
 }
