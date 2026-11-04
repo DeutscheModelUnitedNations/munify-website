@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import { chaseManual } from '@site/src/lib/appManuals';
+import { useDelegatorManual } from '@site/src/lib/useDelegatorManual';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
@@ -91,6 +93,7 @@ function AppCard({ title, description, features, href, docsHref, accentClass }: 
 
 // Apps Showcase Section
 function AppsShowcase() {
+  const delegatorManual = useDelegatorManual();
   const apps: AppCardProps[] = [
     {
       title: 'CHASE',
@@ -106,7 +109,7 @@ function AppsShowcase() {
         <Translate key="4" id="homepage.apps.chase.feature4">Session management</Translate>,
       ],
       href: '/chase',
-      docsHref: '/chase/user-manual/introduction',
+      docsHref: chaseManual(),
       accentClass: styles.chaseAccent,
     },
     {
@@ -123,7 +126,7 @@ function AppsShowcase() {
         <Translate key="4" id="homepage.apps.delegator.feature4">Payment tracking</Translate>,
       ],
       href: '/delegator',
-      docsHref: '/delegator/user-manual/introduction',
+      docsHref: delegatorManual(),
       accentClass: styles.delegatorAccent,
     },
     {

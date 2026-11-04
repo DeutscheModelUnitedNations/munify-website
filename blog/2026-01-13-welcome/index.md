@@ -50,7 +50,7 @@ We believe that quality conference management tools should be accessible to all 
 
 Ready to use MUNify for your conference?
 
-1. Check out the [CHASE documentation](/chase/user-manual/introduction) or [DELEGATOR documentation](/delegator/user-manual/introduction)
+1. Check out the [CHASE documentation](https://chase.munify.cloud/docs/user-manual/introduction) or [DELEGATOR documentation](https://delegator.munify.cloud/en/docs/user-manual/introduction)
 2. Visit our [GitHub repositories](https://github.com/DeutscheModelUnitedNations) for source code and deployment guides
 3. Join the community and contribute!
 

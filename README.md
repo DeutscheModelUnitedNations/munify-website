@@ -17,11 +17,9 @@ This repository contains the documentation and landing pages for:
 ```
 munify-docs/
 ├── docs-chase/          # CHASE documentation (Markdown)
-│   ├── user-manual/     # User guides by role
 │   ├── selfhost/        # Self-hosting guide
 │   └── developer/       # Developer documentation
 ├── docs-delegator/      # DELEGATOR documentation (Markdown)
-│   ├── user-manual/     # User guides by role
 │   ├── selfhost/        # Self-hosting guide
 │   └── developer/       # Developer documentation
 ├── docs-tools/          # Tools documentation (Markdown)
@@ -30,6 +28,11 @@ munify-docs/
 ├── static/              # Static assets (images, favicons)
 └── blog/                # Blog posts
 ```
+
+The user manuals of CHASE and DELEGATOR are not here: they live in the apps, next to the pages
+they explain, at [chase.munify.cloud/docs](https://chase.munify.cloud/docs) and
+[delegator.munify.cloud/docs](https://delegator.munify.cloud/docs) (sources in each app's `docs/`
+directory). The old manual URLs of this site redirect there (`Dockerfile`, nginx config).
 
 ## Getting Started
 
