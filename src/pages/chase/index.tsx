@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import { chaseManual } from '@site/src/lib/appManuals';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import Translate, { translate } from '@docusaurus/Translate';
@@ -28,7 +29,7 @@ function HeroSection() {
         <div className={styles.buttons}>
           <Link
             className="button button--primary button--lg"
-            to="/chase/user-manual/introduction">
+            href={chaseManual()}>
             <Translate id="chase.hero.readDocs">Read the Docs</Translate>
           </Link>
           <Link
@@ -124,7 +125,7 @@ function RolesSection() {
           <Translate id="chase.roles.subtitle">Find the documentation that fits your needs</Translate>
         </p>
         <div className={styles.rolesGrid}>
-          <Link to="/chase/user-manual/chair/getting-started" className={styles.roleCard}>
+          <Link href={chaseManual('user-manual/chair/getting-started')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="chase.roles.chair.title">Chair Guide</Translate>
             </Heading>
@@ -134,7 +135,7 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/chase/user-manual/participant/getting-started" className={styles.roleCard}>
+          <Link href={chaseManual('user-manual/participant/getting-started')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="chase.roles.participant.title">Participant Guide</Translate>
             </Heading>
@@ -144,7 +145,7 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/chase/user-manual/admin/getting-started" className={styles.roleCard}>
+          <Link href={chaseManual('user-manual/admin/getting-started')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="chase.roles.admin.title">Admin Guide</Translate>
             </Heading>
@@ -262,7 +263,7 @@ function CTASection() {
         <div className={styles.ctaButtons}>
           <Link
             className="button button--primary button--lg"
-            to="/chase/user-manual/introduction">
+            href={chaseManual()}>
             <Translate id="chase.cta.readDocs">Read Documentation</Translate>
           </Link>
           <Link

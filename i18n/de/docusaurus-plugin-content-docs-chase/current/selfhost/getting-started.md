@@ -130,4 +130,4 @@ Das CHASE-Team empfiehlt, vor dem Einsatz bei einer echten Konferenz Kontakt auf
 ## Nächste Schritte
 
 - [Contributing Guide](https://github.com/DeutscheModelUnitedNations/munify-chase/blob/main/CONTRIBUTING.md) – um zu CHASE beizutragen
-- [Benutzerhandbuch](/chase/user-manual/introduction) – lerne, wie man CHASE benutzt
+- [Benutzerhandbuch](https://chase.munify.cloud/docs/user-manual/introduction) – lerne, wie man CHASE benutzt

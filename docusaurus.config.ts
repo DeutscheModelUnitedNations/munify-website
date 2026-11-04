@@ -1,6 +1,11 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import { chaseManual, delegatorManual } from './src/lib/appManuals';
+
+// Docusaurus builds each locale on its own and names it here, so links into the apps' manuals
+// can keep the reader's language.
+const locale = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
 
 const config: Config = {
   title: 'MUNify',
@@ -177,11 +182,11 @@ const config: Config = {
           items: [
             {
               label: 'CHASE Documentation',
-              to: '/chase/user-manual/introduction',
+              href: chaseManual(),
             },
             {
               label: 'DELEGATOR Documentation',
-              to: '/delegator/user-manual/introduction',
+              href: delegatorManual(locale),
             },
             {
               label: 'Tools Documentation',
@@ -229,8 +234,8 @@ const config: Config = {
         {
           title: 'Documentation',
           items: [
-            { label: 'CHASE Docs', to: '/chase/user-manual/introduction' },
-            { label: 'DELEGATOR Docs', to: '/delegator/user-manual/introduction' },
+            { label: 'CHASE Docs', href: chaseManual() },
+            { label: 'DELEGATOR Docs', href: delegatorManual(locale) },
             { label: 'Contributing', href: 'https://github.com/DeutscheModelUnitedNations/munify-chase/blob/main/CONTRIBUTING.md' },
           ],
         },

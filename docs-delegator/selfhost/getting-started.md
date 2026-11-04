@@ -154,7 +154,7 @@ After deployment, you'll need to:
 ## Getting Help
 
 - Check the [GitHub Issues](https://github.com/DeutscheModelUnitedNations/munify-delegator/issues) for known issues
-- Review the [Admin Guide](/delegator/user-manual/admin/getting-started) for configuration help
+- Review the [Admin Guide](https://delegator.munify.cloud/en/docs/user-manual/team/configuration) for configuration help
 - Contact the maintainers for production deployment questions
 
 :::tip Tested in Production
@@ -164,5 +164,5 @@ DELEGATOR is actively used for MUN-SH and MUNBW conferences, handling hundreds o
 ## Next Steps
 
 - [Developer Setup](/delegator/developer/setup) - For contributing to DELEGATOR
-- [Admin Guide](/delegator/user-manual/admin/getting-started) - Configure your conference
-- [User Manual](/delegator/user-manual/introduction) - Learn how DELEGATOR works
+- [Admin Guide](https://delegator.munify.cloud/en/docs/user-manual/team/configuration) - Configure your conference
+- [User Manual](https://delegator.munify.cloud/en/docs/user-manual/introduction) - Learn how DELEGATOR works

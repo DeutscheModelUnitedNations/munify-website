@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import { useDelegatorManual } from '@site/src/lib/useDelegatorManual';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import Translate, { translate } from '@docusaurus/Translate';
@@ -8,6 +9,7 @@ import Translate, { translate } from '@docusaurus/Translate';
 import styles from './index.module.css';
 
 function HeroSection() {
+  const manual = useDelegatorManual();
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
@@ -28,7 +30,7 @@ function HeroSection() {
         <div className={styles.buttons}>
           <Link
             className="button button--primary button--lg"
-            to="/delegator/user-manual/introduction">
+            href={manual()}>
             <Translate id="delegator.hero.readDocs">Read the Docs</Translate>
           </Link>
           <Link
@@ -133,6 +135,7 @@ function TechSection() {
 }
 
 function RolesSection() {
+  const manual = useDelegatorManual();
   return (
     <section className={styles.rolesSection}>
       <div className="container">
@@ -143,7 +146,7 @@ function RolesSection() {
           <Translate id="delegator.roles.subtitle">Find the documentation that fits your needs</Translate>
         </p>
         <div className={styles.rolesGrid}>
-          <Link to="/delegator/user-manual/participant/getting-started" className={styles.roleCard}>
+          <Link href={manual('user-manual/participant/registration')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="delegator.roles.participant.title">Participant Guide</Translate>
             </Heading>
@@ -153,7 +156,7 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/delegator/user-manual/supervisor/getting-started" className={styles.roleCard}>
+          <Link href={manual('user-manual/participant/dashboard#supervisors')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="delegator.roles.supervisor.title">Supervisor Guide</Translate>
             </Heading>
@@ -163,7 +166,7 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/delegator/user-manual/reviewer/getting-started" className={styles.roleCard}>
+          <Link href={manual('user-manual/team/assignment#sighting')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="delegator.roles.reviewer.title">Reviewer Guide</Translate>
             </Heading>
@@ -173,7 +176,7 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/delegator/user-manual/participant-care/getting-started" className={styles.roleCard}>
+          <Link href={manual('user-manual/team/assignment')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="delegator.roles.pc.title">PC / PM Guide</Translate>
             </Heading>
@@ -183,7 +186,7 @@ function RolesSection() {
               </Translate>
             </p>
           </Link>
-          <Link to="/delegator/user-manual/admin/getting-started" className={styles.roleCard}>
+          <Link href={manual('user-manual/team/configuration')} className={styles.roleCard}>
             <Heading as="h3">
               <Translate id="delegator.roles.admin.title">Admin Guide</Translate>
             </Heading>
@@ -235,6 +238,7 @@ function InProductionSection() {
 }
 
 function CTASection() {
+  const manual = useDelegatorManual();
   return (
     <section className={styles.ctaSection}>
       <div className="container">
@@ -250,7 +254,7 @@ function CTASection() {
         <div className={styles.ctaButtons}>
           <Link
             className="button button--primary button--lg"
-            to="/delegator/user-manual/introduction">
+            href={manual()}>
             <Translate id="delegator.cta.readDocs">Read Documentation</Translate>
           </Link>
           <Link
