@@ -299,7 +299,7 @@ const config: Config = {
     announcementBar: {
       id: 'oss_announcement',
       content: 'MUNify is open source! <a href="https://github.com/DeutscheModelUnitedNations">Star us on GitHub</a>',
-      backgroundColor: '#3D7DD2',
+      backgroundColor: '#01548F',
       textColor: '#ffffff',
       isCloseable: true,
     },
