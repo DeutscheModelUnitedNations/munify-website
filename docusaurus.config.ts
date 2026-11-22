@@ -7,6 +7,43 @@ const config: Config = {
   tagline: 'Modern tools for Model United Nations conferences',
   favicon: 'favicon/favicon.ico',
 
+  // Docusaurus emits only the .ico from `favicon`, so the sharper SVG, the
+  // iOS home-screen icon and the web app manifest are declared by hand.
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/favicon/favicon.svg',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/png',
+        sizes: '96x96',
+        href: '/favicon/favicon-96x96.png',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        sizes: '180x180',
+        href: '/favicon/apple-touch-icon.png',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'manifest',
+        href: '/favicon/site.webmanifest',
+      },
+    },
+  ],
+
   future: {
     v4: true,
   },
