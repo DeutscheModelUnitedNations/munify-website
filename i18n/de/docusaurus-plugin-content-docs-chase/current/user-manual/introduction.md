@@ -4,7 +4,7 @@ title: Einführung in CHASE
 description: Überblick über MUNify CHASE – Konferenzmanagement-Software für Model United Nations
 ---
 
-<img src="/img/chase.png" alt="CHASE" style={{width: '120px', display: 'block', margin: '0 auto 1rem', borderRadius: '1rem'}} />
+<img src="/chase/web/icon-512.png" alt="CHASE" style={{width: '120px', display: 'block', margin: '0 auto 1rem', borderRadius: '1rem'}} />
 
 # Einführung in CHASE
 

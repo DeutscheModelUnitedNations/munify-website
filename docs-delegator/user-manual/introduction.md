@@ -4,7 +4,7 @@ title: Introduction to DELEGATOR
 description: Overview of MUNify DELEGATOR - Registration System for Model United Nations
 ---
 
-<img src="/img/delegator.png" alt="DELEGATOR" style={{width: '120px', display: 'block', margin: '0 auto 1rem', borderRadius: '1rem'}} />
+<img src="/delegator/web/icon-512.png" alt="DELEGATOR" style={{width: '120px', display: 'block', margin: '0 auto 1rem', borderRadius: '1rem'}} />
 
 # Introduction to DELEGATOR
 
