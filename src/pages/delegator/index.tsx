@@ -11,7 +11,7 @@ function HeroSection() {
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
-        <img src="/img/delegator.png" alt="DELEGATOR" className={styles.heroLogo} />
+        <img src="/delegator/web/icon-512.png" alt="DELEGATOR" className={styles.heroLogo} />
         <Heading as="h1" className="hero__title">
           DELEGATOR
         </Heading>

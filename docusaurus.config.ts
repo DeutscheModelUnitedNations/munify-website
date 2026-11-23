@@ -5,7 +5,51 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'MUNify',
   tagline: 'Modern tools for Model United Nations conferences',
-  favicon: 'favicon/favicon.ico',
+  favicon: 'munify/web/favicon.ico',
+
+  // The logos, favicons, manifest and social card come from the MUNify brand
+  // package: its assets/ is served as a static directory, so they live at
+  // /munify/…, /chase/… and /delegator/… (layout in the package's README).
+  staticDirectories: [
+    'static',
+    'node_modules/@deutschemodelunitednations/munify-brand/assets',
+  ],
+
+  // Docusaurus emits only the .ico from `favicon`, so the dark-aware SVG, the
+  // iOS home-screen icon, the mask icon and the manifest are declared by hand.
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/munify/web/favicon.svg',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        sizes: '180x180',
+        href: '/munify/web/apple-touch-icon.png',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'mask-icon',
+        href: '/munify/web/safari-pinned-tab.svg',
+        color: '#01548F',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'manifest',
+        href: '/munify/web/site.webmanifest',
+      },
+    },
+  ],
 
   future: {
     v4: true,
@@ -104,7 +148,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/social-card.png',
+    image: 'munify/og-card.png',
 
     colorMode: {
       defaultMode: 'light',
@@ -125,8 +169,8 @@ const config: Config = {
       title: 'MUNify',
       logo: {
         alt: 'MUNify Logo',
-        src: 'img/logo.svg',
-        srcDark: 'img/logo-dark.svg',
+        src: 'munify/symbol-blue.svg',
+        srcDark: 'munify/symbol-white.svg',
       },
       items: [
         // Apps Dropdown
@@ -262,7 +306,7 @@ const config: Config = {
     announcementBar: {
       id: 'oss_announcement',
       content: 'MUNify is open source! <a href="https://github.com/DeutscheModelUnitedNations">Star us on GitHub</a>',
-      backgroundColor: '#3D7DD2',
+      backgroundColor: '#01548F',
       textColor: '#ffffff',
       isCloseable: true,
     },
