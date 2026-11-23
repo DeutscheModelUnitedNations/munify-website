@@ -5,7 +5,7 @@
     "": {
       "name": "munify-docs",
       "dependencies": {
-        "@deutschemodelunitednations/munify-brand": "^0.1.0",
+        "@deutschemodelunitednations/munify-brand": "^0.1.1",
         "@docusaurus/core": "3.9.2",
         "@docusaurus/preset-classic": "3.9.2",
         "@fontsource/outfit": "^5.2.8",
@@ -377,7 +377,7 @@
 
     "@csstools/utilities": ["@csstools/utilities@2.0.0", "", { "peerDependencies": { "postcss": "^8.4" } }, "sha512-5VdOr0Z71u+Yp3ozOx8T11N703wIFGVRgOWbOZMKgglPJsWA54MRIoMNVMa7shUToIhx5J8vX4sOZgD2XiihiQ=="],
 
-    "@deutschemodelunitednations/munify-brand": ["@deutschemodelunitednations/munify-brand@0.1.0", "", { "peerDependencies": { "svelte": "^5.50.0", "vite": ">=6.0.0" }, "optionalPeers": ["vite"] }, "sha512-Nsk1/lNTc0lk5NHVDVZ5QknoqDSP87Giv4VBPNA4+6kKqoeUCisxewyjVtAQS2GhSBQwQDCT0YmvZ9g6h59L2g=="],
+    "@deutschemodelunitednations/munify-brand": ["@deutschemodelunitednations/munify-brand@0.1.1", "", { "peerDependencies": { "svelte": "^5.50.0", "vite": ">=6.0.0" }, "optionalPeers": ["vite"] }, "sha512-KzY4Yrr6Gcpco3A+K9u+88FzDJ1t6nwlNednOTVMOHs3xioC2+lk71oqeDJC14De3QYn7GenPjqDn9gAo2Dj5Q=="],
 
     "@discoveryjs/json-ext": ["@discoveryjs/json-ext@0.5.7", "", {}, "sha512-dBVuXR082gk3jsFp7Rd/JI4kytwGHecnCoTtXFb7DB6CNHp4rg5k1bhg0nWdLGLnOV71lmDzGQaLMy8iPLY0pw=="],
 
