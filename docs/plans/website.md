@@ -139,7 +139,8 @@ set for both is decided in step 1 with Paraglide's URL patterns.
    votes held), open-source facts (AGPL-3.0, contributors, built by volunteers at DMUN e.V.).
    Numbers and contributor counts live in one data file (`src/lib/data/facts.ts`) with the date
    they were last updated.
-6. **Neuigkeiten**: the latest three release summaries across both apps, link to `/neuigkeiten`.
+6. **Neuigkeiten**: the newest version of each app (summary or change list) with a link to its
+   changelog on GitHub, and a link to `/neuigkeiten`.
 7. **Selbst hosten und mitmachen**: short pitch, links to the self-hosting guides, `/mitmachen`
    and GitHub.
 8. **Mehr aus MUNify**: a small mention of the Badge Generator and Streamline with one line each
@@ -233,6 +234,11 @@ that exists).
 
 Each step is a commit (or PR) on its own; the site goes live after step 5.
 
+**Status (2026-12-13):** steps 1–5 are built in this repository (design direction A from the design
+canvas). The hero has the two app blocks in place of separate tiles (sections 1 and 2 merged).
+Steps 6 and 7 belong to the app repositories and are open; until then the news show the change
+lists of GitHub's generated notes and the screenshots come from the apps' manual shots.
+
 1. **Scaffold**: remove Docusaurus (keep the old content on a tag `docusaurus-final` for
    reference), set up SvelteKit + adapter-static, Tailwind/DaisyUI, Paraglide (de/en), brand
    package and plugin, Outfit, theme + contrast toggles, lint/format/check/test/fallow/lefthook,
@@ -251,7 +257,8 @@ Each step is a commit (or PR) on its own; the site goes live after step 5.
 ## Open
 
 - Wording of the numbers and their current values (hand-maintained in `facts.ts`).
-- MUN-SH and MUNBW logo files (SVG, white and colour versions).
+- MUN-SH and MUNBW logo files (SVG, white and colour versions); the site shows name tiles until
+  then.
 - Whether GitHub Discussions is enabled on the org/repos.
 - Rename this repository (`munify-docs` → `munify-website`) once live; GitHub redirects the old
   name.

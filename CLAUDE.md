@@ -30,6 +30,8 @@ bun run test / coverage # vitest; coverage feeds fallow's CRAP scores
 bun run test:e2e        # Playwright + axe-core against the built site
 bun run fallow / fallow:audit / fallow:health
 bun run i18n:check / i18n:validate / i18n:translate
+bun run releases:fetch  # refresh src/lib/data/releases.json from GitHub
+bun run lighthouse      # Lighthouse CI against build/
 ```
 
 `PLAYWRIGHT_CHROMIUM_PATH` points the e2e suite at an installed Chromium instead of
@@ -40,7 +42,30 @@ bun run i18n:check / i18n:validate / i18n:translate
 - `src/routes/` pages; `src/lib/components/` (`layout/` for header, footer, toggles),
   `src/lib/helpers/` pure logic with tests, `src/lib/state/` runes state, `src/lib/seo/` titles
   and site constants. `messages/{de,en}.json` translations.
+- `src/lib/site/pages.ts` is **the one list of pages** (German and English path): Paraglide's URL
+  patterns, the prerender entries, the sitemap, `hreflang` and the e2e suite read it. A new page
+  goes there. `redirects.ts` beside it holds the old Docusaurus URLs (301s).
+- `content/{de,en}/*.md`: the text pages (guides, contribute, license, imprint, privacy) with
+  `title`/`description` frontmatter, rendered by `#lib/content/render` in prerendered
+  `+page.server.ts` loads, so neither markdown nor renderer reaches the browser.
+- `src/lib/data/releases.json`: the release snapshot the news are built from.
+  `bun run releases:fetch` refreshes it from GitHub (CI does before every image build; a failed
+  fetch keeps the old one). Only `*.server.ts` modules and server loads read it.
+  `src/lib/data/facts.ts`: hand-kept numbers (null hides one), conferences, tools, URLs.
+- Screenshots: `src/lib/assets/screenshots/<app>/<locale>/<theme>/`, served through
+  `@sveltejs/enhanced-img` (AVIF/WebP srcsets) by `Screenshot.svelte`, light and dark both in
+  the HTML, CSS shows the one of the theme.
 - `e2e/` Playwright specs; `docs/plans/` plans.
+
+## Deploy
+
+`Dockerfile` builds the site and serves it with nginx (`nginx/site.conf`): every page is a file,
+unknown paths answer 404 with the 404 page of their language, trailing slashes 301 away, old
+Docusaurus URLs 301 through the map `scripts/nginxRedirects.ts` writes at image build. CI
+(`ci.yml`) publishes `ghcr.io/deutschemodelunitednations/munify-docs` from `main` once every check
+passed and calls Dokploy's deploy webhook (`DOKPLOY_DEPLOY_WEBHOOK_URL`). It also runs daily and on
+an `app-released` `repository_dispatch`, so the news follow the apps' releases. Lighthouse CI
+(`bun run lighthouse`, `lighthouserc.cjs`) keeps every category at 95.
 
 ## Conventions
 

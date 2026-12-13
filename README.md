@@ -10,7 +10,7 @@ Nations conferences by [Deutsche Model United Nations e.V.](https://dmun.de):
 
 The user manuals are part of the apps (`/docs` on each instance). This repository was the
 Docusaurus documentation site until the relaunch planned in
-[`docs/plans/website.md`](docs/plans/website.md).
+[`docs/plans/website.md`](docs/plans/website.md); its old URLs redirect to the new places.
 
 ## Development
 
@@ -31,5 +31,10 @@ bun run dev
 | `bun run test:e2e`                | Playwright + axe-core on the build      |
 | `bun run fallow:audit`            | dead code, duplication, complexity      |
 | `bun run i18n:check` / `validate` | translations (German and English)       |
+| `bun run releases:fetch`          | refresh the release snapshot for news   |
+| `bun run lighthouse`              | Lighthouse CI against the build         |
+
+`docker build .` gives the production image: nginx serving the build with real 404s and the
+redirects of the old site.
 
 Conventions are in [CLAUDE.md](CLAUDE.md).
