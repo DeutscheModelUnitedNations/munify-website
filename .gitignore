@@ -17,3 +17,9 @@ Thumbs.db
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .eslintcache
+
+# Caches and reports
+.svelte-kit/.svelte-check
+coverage
+test-results
+playwright-report

@@ -2,6 +2,13 @@
 	"compilerOptions": {
 		"allowSyntheticDefaultImports": true,
 		"module": "ESNext",
+		// Imports name a module without its extension (`#lib/seo/seo`). TypeScript applies
+		// `package.json`'s `imports` literally and finds no file there; `paths` it completes like a
+		// relative import. Keep in step with `imports`.
+		"paths": {
+			"#assets/*": ["./src/assets/*"],
+			"#lib/*": ["./src/lib/*"]
+		},
 		"rootDirs": [".", "./.svelte-kit/types"],
 		"sourceMap": true,
 		"strict": true,

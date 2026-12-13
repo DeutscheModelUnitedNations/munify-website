@@ -1,0 +1,38 @@
+pre-commit:
+  # Piped, with explicit priorities: fallow analyses the working tree, so it has to run after
+  # prettier has finished rewriting (and re-staging) the same files.
+  piped: true
+  commands:
+    format:
+      priority: 1
+      run: bunx prettier --ignore-unknown --write "{staged_files}"
+      stage_fixed: true
+    fallow:
+      priority: 2
+      # Dead code, complexity, duplication and cycles this commit introduces (`--base HEAD` diffs
+      # the working tree). Blocking: the audit fails when the commit adds findings; inherited ones
+      # do not count. CRAP is scored with the coverage of the last `bun run coverage`.
+      run: bunx fallow audit --base HEAD --quiet --gate-marker pre-commit $([ -f coverage/coverage-final.json ] && echo --coverage coverage/coverage-final.json)
+      skip:
+        - merge
+        - rebase
+# The CI checks, made cheap for a push. CI checks the whole repo again, so whatever a shortcut
+# misses is caught there. Caches are gitignored and safe to delete.
+pre-push:
+  parallel: true
+  # Nothing to check when the branch has no commits its remote lacks (a tag push).
+  skip:
+    - run: git diff --quiet '@{push}' HEAD
+  commands:
+    test:
+      run: bunx vitest run --sinceLastRun
+    lint:
+      glob: '*.{js,cjs,mjs,ts,svelte}'
+      run: bunx eslint --cache --cache-strategy content --no-warn-ignored {push_files}
+    format:
+      run: bunx prettier --check --ignore-unknown {push_files}
+    typecheck:
+      run: bun run check
+    fallow:
+      # The branch against its merge-base, as the CI job reports it on the PR. Advisory here.
+      run: bunx fallow audit --quiet --brief --gate-marker pre-push $([ -f coverage/coverage-final.json ] && echo --coverage coverage/coverage-final.json)
