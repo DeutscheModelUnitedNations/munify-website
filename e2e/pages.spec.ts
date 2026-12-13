@@ -1,3 +1,4 @@
+import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { NOT_FOUND, PAGES } from '../src/lib/site/pages';
 
@@ -134,5 +135,21 @@ test.describe('on a phone', () => {
 			if (scroll > client) wide.push(`${path}: ${scroll} > ${client}`);
 		}
 		expect(wide).toEqual([]);
+	});
+
+	test('the menu opens with readable links and leads to the page', async ({ page }) => {
+		await page.goto('/');
+		await page.getByRole('banner').getByText('Menü').click();
+		const menu = page.getByRole('banner').getByRole('navigation', { name: 'Hauptnavigation' });
+		const news = menu.getByRole('link', { name: 'Neuigkeiten' });
+		await expect(news).toBeVisible();
+		await expect(menu).toHaveCSS('opacity', '1');
+		const { violations } = await new AxeBuilder({ page })
+			.include('header details')
+			.withRules(['color-contrast'])
+			.analyze();
+		expect(violations).toEqual([]);
+		await news.click();
+		await expect(page).toHaveURL(/\/neuigkeiten$/);
 	});
 });

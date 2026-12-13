@@ -39,10 +39,10 @@
 				</summary>
 				<nav
 					aria-label={m.navMain()}
-					class="dropdown-content z-40 mt-2 flex w-60 flex-col bg-base-100 p-2 text-base-content shadow-none ring-1 ring-base-300"
+					class="dropdown-content z-40 mt-2 flex w-60 flex-col bg-[#2b2750] p-2 shadow-none ring-1 ring-white/25"
 				>
 					{#each links as link (link.href)}
-						<a href={link.href} class="px-3 py-2 text-base-content! hover:bg-base-200">
+						<a href={link.href} class="px-3 py-2 no-underline hover:bg-white/10">
 							{link.label}
 						</a>
 					{/each}
