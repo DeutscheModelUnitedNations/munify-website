@@ -7,15 +7,13 @@ const SOURCES: Record<string, string> = import.meta.glob('/content/*/*.md', {
 	query: '?raw'
 });
 
-const CONTENT_IDS = [
-	'imprint',
-	'privacy',
-	'license',
-	'contribute',
-	'self-hosting-chase',
-	'self-hosting-delegator'
-] as const;
-export type ContentId = (typeof CONTENT_IDS)[number];
+export type ContentId =
+	| 'imprint'
+	| 'privacy'
+	| 'license'
+	| 'contribute'
+	| 'self-hosting-chase'
+	| 'self-hosting-delegator';
 
 export function contentPage({ id, locale }: { id: ContentId; locale: string }): ContentPage {
 	const source = SOURCES[`/content/${locale}/${id}.md`];

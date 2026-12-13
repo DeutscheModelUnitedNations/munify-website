@@ -11,8 +11,7 @@
 
 export const APPS = ['chase', 'delegator'] as const;
 export type App = (typeof APPS)[number];
-const LOCALES = ['de', 'en'] as const;
-export type SummaryLocale = (typeof LOCALES)[number];
+export type SummaryLocale = 'de' | 'en';
 
 export type ReleaseChange = { kind: ChangeKind; text: string };
 export type ChangeKind = 'feature' | 'fix' | 'performance' | 'other';
