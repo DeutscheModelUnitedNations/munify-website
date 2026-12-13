@@ -1,0 +1,24 @@
+{
+	"$schema": "./node_modules/fallow/schema.json",
+	// Paraglide's output is gitignored, so fallow never sees the files behind these imports.
+	"ignoreUnresolvedImports": ["#lib/paraglide/**"],
+	// Scripts run by hand (`bun scripts/…`) or from CI; no SvelteKit convention declares them.
+	"entry": ["scripts/**/*.ts"],
+	// Config files read by a CLI (Lighthouse CI), not imported by anything
+	"ignorePatterns": ["lighthouserc.cjs"],
+	// Used without ever being imported, so fallow cannot see them. Verified before suppressing;
+	// do not "clean these up".
+	//   @typescript/native - TypeScript 7, the `tsc` binary `bun run typecheck` runs
+	//                        (svelte-check needs the TypeScript 6 `typescript` package).
+	//   @inlang/plugin-*   - inlang plugins Paraglide loads by path from project.inlang/settings.json.
+	"ignoreDependencies": [
+		"@typescript/native",
+		"@inlang/plugin-message-format",
+		"@inlang/plugin-m-function-matcher"
+	],
+	"rules": {
+		// The site has no runtime: SvelteKit bundles every package at build time, so all of them are
+		// devDependencies (as in the apps).
+		"dev-dependencies-in-production": "off"
+	}
+}

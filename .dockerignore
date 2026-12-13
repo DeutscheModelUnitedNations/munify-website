@@ -1,9 +1,12 @@
 node_modules
 build
-.docusaurus
+.svelte-kit
 .git
-.gitignore
-*.md
-!docs-*/**/*.md
+.fallow
+coverage
+test-results
+playwright-report
+src/lib/paraglide
 .env*
 .DS_Store
+.eslintcache

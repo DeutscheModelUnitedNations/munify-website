@@ -1,0 +1,266 @@
+@import '@deutschemodelunitednations/corporate-identity/css/fonts';
+@import '@deutschemodelunitednations/corporate-identity/css/shades/dmun';
+
+@import 'tailwindcss';
+
+@plugin '@tailwindcss/typography';
+/* No built-in themes: the DMUN themes below are called `light`/`dark` too, and the build's
+   minifier wraps daisyUI's own `light` rule in `:is(:root:has(…), [data-theme=light])`, whose
+   specificity beats the DMUN rule once `data-theme` is set. */
+@plugin 'daisyui' {
+	themes: false;
+}
+
+@import '@deutschemodelunitednations/corporate-identity/css/theme/dmun-light';
+@import '@deutschemodelunitednations/corporate-identity/css/theme/dmun-dark';
+
+/* `dark:` follows the theme on screen, chosen or the system's */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* The MUNify logos (`Logo` from the brand package) are white on the dark ground: DMUN-Blau never
+   goes on navy. Same condition as the DMUN dark theme: chosen, or the system's without a choice. */
+:root[data-theme='dark'] {
+	--munify-logo: #fff;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme='light']) {
+		--munify-logo: #fff;
+	}
+}
+
+/* Tailwind 4 gives buttons the default cursor; anything clickable shows the pointer again. */
+@layer base {
+	button:not(:disabled),
+	[role='button'] {
+		cursor: pointer;
+	}
+}
+
+/*
+ * `[data-contrast='more']` (`#lib/helpers/contrast`, the footer's toggle, or the system's
+ * "increase contrast"): the DMUN look with every text at 4.5:1 or more on the base colours, and
+ * borders and focus at 3:1 or more. The light theme's semantic colours are the pale 300 shades,
+ * which as text fall below 2:1. Taken from DELEGATOR's `app.css`.
+ */
+:root[data-contrast='more'] {
+	--color-secondary: var(--color-secondary-700);
+	--color-secondary-content: #ffffff;
+	--color-accent: var(--color-accent-700);
+	--color-accent-content: #ffffff;
+	--color-info: var(--color-info-700);
+	--color-info-content: #ffffff;
+	--color-success: var(--color-success-700);
+	--color-success-content: #ffffff;
+	--color-warning: var(--color-warning-700);
+	--color-warning-content: #ffffff;
+	--color-error: var(--color-error-700);
+	--color-error-content: #ffffff;
+	--color-base-300: #858585;
+	--border: 2px;
+}
+
+:root[data-theme='dark'][data-contrast='more'] {
+	--color-primary: var(--color-primary-200);
+	--color-primary-content: #1b1837;
+	--color-secondary: var(--color-secondary-300);
+	--color-secondary-content: #1b1837;
+	--color-accent: var(--color-accent-300);
+	--color-accent-content: #1b1837;
+	--color-info: var(--color-info-300);
+	--color-info-content: var(--color-info-900);
+	--color-success: var(--color-success-300);
+	--color-success-content: var(--color-success-900);
+	--color-warning: var(--color-warning-300);
+	--color-warning-content: var(--color-warning-900);
+	--color-error: var(--color-error-300);
+	--color-error-content: var(--color-error-900);
+	--color-base-300: #8a889e;
+}
+
+/* Muted text is a share of the text colour; at half it is 3.9:1 on white */
+:root[data-contrast='more'] [class*='text-base-content/'] {
+	color: var(--color-base-content);
+}
+
+:root[data-contrast='more'] :focus-visible {
+	outline: 3px solid var(--color-base-content);
+	outline-offset: 2px;
+}
+
+/*
+ * Editorial grounds. Navy sections stay navy in both themes (brand: the logo is white there, and
+ * DMUN-Blau never goes on navy); the light sections follow the theme through the base colours.
+ */
+@layer components {
+	.ground-navy {
+		background-color: #1b1837;
+		color: #ffffff;
+		--munify-logo: #ffffff;
+		--color-base-content: #ffffff;
+	}
+	.ground-paper {
+		background-color: var(--color-base-200);
+	}
+	.ground-plain {
+		background-color: var(--color-base-100);
+	}
+	/* Max width and side padding of every section's content */
+	.container-site {
+		margin-inline: auto;
+		max-width: 80rem;
+		padding-inline: 1.5rem;
+	}
+	@media (min-width: 768px) {
+		.container-site {
+			padding-inline: 3rem;
+		}
+	}
+	/* Small uppercase label above headlines */
+	.eyebrow {
+		font-size: 0.875rem;
+		font-weight: 700;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+	}
+	/* Headline accent: DMUN-Blau on light grounds, a light blue on the dark theme */
+	.text-accent-blue {
+		color: var(--color-primary);
+	}
+	/* The brand's accent stripe: a short band in turquoise (paper on navy) */
+	.accent-stripe {
+		display: block;
+		width: 4.5rem;
+		height: 0.375rem;
+		background-color: var(--color-accent);
+	}
+	.ground-navy .accent-stripe {
+		background-color: #f0eff5;
+	}
+	/* Links on navy: white, underlined, paper on hover */
+	.ground-navy a:not(.btn) {
+		color: #ffffff;
+	}
+	.ground-navy a:not(.btn):hover {
+		color: #f0eff5;
+	}
+}
+
+/* Buttons on navy: white with navy text, or a white outline (outside the layers: they win over
+   daisyUI's `.btn` colours and the navy ground's link colour) */
+.btn.btn-inverse {
+	background-color: #ffffff;
+	border-color: #ffffff;
+	color: #1b1837;
+	box-shadow: none;
+}
+.btn.btn-inverse:hover {
+	background-color: #f0eff5;
+	border-color: #f0eff5;
+}
+.btn.btn-outline-inverse {
+	background-color: transparent;
+	border-color: #ffffff;
+	color: #ffffff;
+	box-shadow: none;
+}
+.btn.btn-outline-inverse:hover {
+	background-color: #ffffff;
+	color: #1b1837;
+}
+
+/* Ghost buttons on navy (the footer's theme and contrast toggles): white text, a translucent
+   white wash when hovered or pressed instead of daisyUI's light grey */
+.ground-navy .btn.btn-ghost {
+	color: #ffffff;
+}
+.ground-navy .btn.btn-ghost:hover,
+.ground-navy .btn.btn-ghost[aria-pressed='true'] {
+	background-color: rgb(255 255 255 / 0.15);
+	border-color: transparent;
+}
+
+/* App screenshots: the capture matching the theme; flat, with a hairline instead of a shadow */
+.screenshot :is(img, video) {
+	display: block;
+	width: 100%;
+	height: auto;
+	border: 1px solid var(--color-base-300);
+}
+.ground-navy .screenshot :is(img, video) {
+	border-color: #545269;
+}
+.screenshot-dark {
+	display: none !important;
+}
+:root[data-theme='dark'] .screenshot-dark {
+	display: block !important;
+}
+:root[data-theme='dark'] .screenshot-light {
+	display: none !important;
+}
+
+/*
+ * Motion: sections and screenshots rise in when scrolled to (`reveal` attachment, which marks
+ * them `hidden` only once it runs, so without JavaScript everything is just there), the MUNify
+ * chamber in the hero builds itself piece by piece. Nothing moves for `prefers-reduced-motion`.
+ */
+@media (prefers-reduced-motion: no-preference) {
+	[data-reveal='hidden'] {
+		opacity: 0;
+		transform: translateY(2rem);
+	}
+	[data-reveal='shown'] {
+		opacity: 1;
+		transform: none;
+		transition:
+			opacity 0.7s ease-out,
+			transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+	}
+	.chamber-build :where(path, rect, circle, polygon) {
+		animation: chamber-piece 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+		transform-box: fill-box;
+		transform-origin: center bottom;
+	}
+	.chamber-build :where(path, rect, circle, polygon):nth-child(2) {
+		animation-delay: 0.12s;
+	}
+	.chamber-build :where(path, rect, circle, polygon):nth-child(3) {
+		animation-delay: 0.24s;
+	}
+	.chamber-build :where(path, rect, circle, polygon):nth-child(4) {
+		animation-delay: 0.36s;
+	}
+	.chamber-build :where(path, rect, circle, polygon):nth-child(5) {
+		animation-delay: 0.48s;
+	}
+	.chamber-build :where(path, rect, circle, polygon):nth-child(n + 6) {
+		animation-delay: 0.6s;
+	}
+}
+
+@keyframes chamber-piece {
+	from {
+		opacity: 0;
+		transform: translateY(18%) scale(0.92);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+/* The subpages' Markdown: tables scroll on their own, code is flat */
+.content-prose .table-scroll {
+	overflow-x: auto;
+}
+.content-prose pre {
+	border-radius: 0;
+}
+.content-prose :where(h2, h3) {
+	scroll-margin-top: 6rem;
+}
+
+/* Long identifiers (URLs, variable names) in running text wrap instead of widening the page */
+.content-prose :is(a, :not(pre) > code) {
+	overflow-wrap: anywhere;
+}

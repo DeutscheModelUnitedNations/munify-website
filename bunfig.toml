@@ -1,0 +1,4 @@
+[test]
+# `bun test` is Bun's own runner, which cannot resolve SvelteKit's virtual modules. Unit tests run
+# with vitest (`bun run test`); this keeps a stray `bun test` from scanning e2e/.
+root = "src"
