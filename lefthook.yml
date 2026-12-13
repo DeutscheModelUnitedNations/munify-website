@@ -33,6 +33,8 @@ pre-push:
       run: bunx prettier --check --ignore-unknown {push_files}
     typecheck:
       run: bun run check
+    i18n:
+      run: bun run i18n:check && bun run i18n:validate
     fallow:
       # The branch against its merge-base, as the CI job reports it on the PR. Advisory here.
       run: bunx fallow audit --quiet --brief --gate-marker pre-push $([ -f coverage/coverage-final.json ] && echo --coverage coverage/coverage-final.json)
