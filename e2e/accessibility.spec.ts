@@ -1,11 +1,12 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { NOT_FOUND, PAGES } from '../src/lib/site/pages';
 
 // axe-core over every page in both languages, and the keyboard paths it cannot judge. The default
 // DMUN look keeps its pale semantic colours (a design decision), so contrast is checked in the
 // high contrast variant (`#lib/helpers/contrast`), which is the one that has to pass.
 
-const ROUTES = ['/', '/en'];
+const ROUTES = [...PAGES.flatMap((page) => [page.de, page.en]), NOT_FOUND.de, NOT_FOUND.en];
 
 /** The serious and critical WCAG 2.2 A/AA violations on the page, one line each. */
 async function violations(page: Page, { contrast }: { contrast: boolean }) {
