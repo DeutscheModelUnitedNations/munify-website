@@ -19,6 +19,10 @@ Text.
 | Variable | Pflicht |
 | -------- | ------- |
 | \`DATABASE_URL\` | ja |
+
+\`\`\`yaml
+image: <tag>
+\`\`\`
 `;
 
 describe('parseFrontmatter', () => {
@@ -57,7 +61,13 @@ describe('renderContent', () => {
 	});
 
 	it('wraps tables so they scroll on their own', () => {
-		expect(page.html).toContain('<div class="table-scroll"><table>');
+		expect(page.html).toContain('<div class="table-scroll" tabindex="0"><table>');
+	});
+
+	it('makes code blocks reachable by keyboard and escapes them', () => {
+		expect(page.html).toContain(
+			'<pre tabindex="0"><code class="language-yaml">image: &lt;tag&gt;</code></pre>'
+		);
 		expect(page.html).toContain('<code>DATABASE_URL</code>');
 	});
 

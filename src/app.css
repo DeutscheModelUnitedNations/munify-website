@@ -168,6 +168,17 @@
 	color: #1b1837;
 }
 
+/* Ghost buttons on navy (the footer's theme and contrast toggles): white text, a translucent
+   white wash when hovered or pressed instead of daisyUI's light grey */
+.ground-navy .btn.btn-ghost {
+	color: #ffffff;
+}
+.ground-navy .btn.btn-ghost:hover,
+.ground-navy .btn.btn-ghost[aria-pressed='true'] {
+	background-color: rgb(255 255 255 / 0.15);
+	border-color: transparent;
+}
+
 /* App screenshots: the capture matching the theme; flat, with a hairline instead of a shadow */
 .screenshot img {
 	display: block;

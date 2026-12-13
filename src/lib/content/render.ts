@@ -71,13 +71,18 @@ export function renderContent(source: string): ContentPage {
 				const external = /^https?:/i.test(href) ? ' rel="noopener"' : '';
 				return `<a href="${escapeHtml(href)}"${titleAttribute}${external}>${text}</a>`;
 			},
+			code({ text, lang }) {
+				// Long lines scroll inside the block, which keyboard users reach with Tab
+				const language = lang ? ` class="language-${escapeHtml(lang.split(/\s/)[0])}"` : '';
+				return `<pre tabindex="0"><code${language}>${escapeHtml(text)}</code></pre>\n`;
+			},
 			table(token) {
 				// Wide tables scroll on their own instead of widening the page
 				const header = token.header.map((cell) => this.tablecell(cell)).join('');
 				const rows = token.rows
 					.map((row) => `<tr>${row.map((cell) => this.tablecell(cell)).join('')}</tr>`)
 					.join('\n');
-				return `<div class="table-scroll"><table><thead><tr>${header}</tr></thead><tbody>${rows}</tbody></table></div>\n`;
+				return `<div class="table-scroll" tabindex="0"><table><thead><tr>${header}</tr></thead><tbody>${rows}</tbody></table></div>\n`;
 			}
 		}
 	});
