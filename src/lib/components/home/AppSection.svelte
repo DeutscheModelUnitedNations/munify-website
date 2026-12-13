@@ -1,16 +1,18 @@
 <!--
 	@component
 	One app on the homepage (sections 3 and 4): number, symbol and name, headline, lead, features,
-	availability note, links and screenshots. `mirrored` puts the screenshots first on wide screens.
+	availability note, links, screenshots and clips. `mirrored` puts the screenshots first on wide screens.
 -->
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { m } from '#lib/paraglide/messages';
 	import { reveal } from '#lib/helpers/reveal';
 	import AppMark from '#lib/components/brand/AppMark.svelte';
+	import Clip from '#lib/components/media/Clip.svelte';
 	import Screenshot from '#lib/components/media/Screenshot.svelte';
 
 	type Shot = { name: string; alt: string };
+	type Recording = { name: string; label: string; class?: string };
 
 	let {
 		product,
@@ -24,6 +26,7 @@
 		selfHostHref,
 		selfHostLabel,
 		shots,
+		clips = [],
 		mirrored = false,
 		ground,
 		availability
@@ -40,6 +43,8 @@
 		selfHostLabel: string;
 		/** The first is the large one, the others sit below it */
 		shots: [Shot, ...Shot[]];
+		/** Recordings below the screenshots */
+		clips?: Recording[];
 		mirrored?: boolean;
 		ground: 'paper' | 'plain';
 		availability: Snippet;
@@ -96,6 +101,13 @@
 							alt={shot.alt}
 							sizes="(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw"
 						/>
+					{/each}
+				</div>
+			{/if}
+			{#if clips.length > 0}
+				<div class="flex flex-wrap items-start justify-center gap-6">
+					{#each clips as clip (clip.name)}
+						<Clip app={product} name={clip.name} label={clip.label} class={clip.class} />
 					{/each}
 				</div>
 			{/if}

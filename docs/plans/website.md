@@ -191,14 +191,15 @@ Recommendation: 2 as the claim, 4's wording in the `<title>` and meta descriptio
 
 ## Screenshots and clips
 
-1. **In each app** (separate PRs): marketing shots added to the existing `captureShots` pipeline
-   (a `marketing/` id prefix), both themes, both locales (CHASE also has pt; we use de/en), at
-   1600 px wide. Clips: short Playwright recordings (`recordVideo`) of 3–4 flows (speakers list
-   moving, a vote, the assignment board, paper review), converted to WebM/MP4 + poster with ffmpeg.
+1. **In each app**: marketing shots in the existing screenshot pipeline (a `marketing/` id
+   prefix), both themes, German and English (CHASE also has pt), at 1600 px wide. Clips: short
+   Playwright recordings (`recordVideo`) of three flows (the speakers list moving, a vote on a
+   phone, turning through the applications in DELEGATOR's sighting), cut after the page load and
+   converted to MP4 (H.264), WebM (VP9) and a poster with ffmpeg. A fourth, the paper review, is
+   left for later.
 2. A workflow in each app (`Website screenshots`) opens a PR on this repo with the new files under
-   `src/lib/assets/screenshots/<app>/<locale>/<theme>/<name>.jpg`, like CHASE's
-   `Docs screenshots` workflow does for its manual.
-3. Until then, the site ships with screenshots taken by hand from the apps' existing manual shots.
+   `src/lib/assets/{screenshots,clips}/<app>/<locale>/<theme>/`, like CHASE's `Docs screenshots`
+   workflow does for its manual.
 
 ## Old URLs
 
@@ -243,7 +244,10 @@ refusal fallbacks, structured output `{de, en}`, effort low) that writes the mar
 `bun run docs:screenshots marketing/` on every release and opens a PR here with
 `src/lib/assets/screenshots/<app>/<locale>/<theme>/<name>.jpg`. They need the secrets
 `ANTHROPIC_API_KEY`, `WEBSITE_DISPATCH_TOKEN` and `WEBSITE_SCREENSHOTS_TOKEN` in the app repos;
-each step warns and is skipped without its secret. The clips are not built yet (see Open).
+each step warns and is skipped without its secret.
+The clips are built too: the same run records them (Playwright `recordVideo`, ffmpeg to H.264
+MP4, VP9 WebM and a poster) into `src/lib/assets/clips/<app>/…`, and `Clip.svelte` shows them in
+the app sections: CHASE's speakers list and a vote on a phone, DELEGATOR's sighting.
 
 1. **Scaffold**: remove Docusaurus (keep the old content on a tag `docusaurus-final` for
    reference), set up SvelteKit + adapter-static, Tailwind/DaisyUI, Paraglide (de/en), brand
@@ -262,8 +266,6 @@ each step warns and is skipped without its secret. The clips are not built yet (
 
 ## Open
 
-- Clips (step 7): recording flows with `recordVideo` + ffmpeg in the apps, and a video component
-  on the homepage to show them. The shots alone cover the homepage today.
 - Wording of the numbers and their current values (hand-maintained in `facts.ts`).
 - MUN-SH and MUNBW logo files (SVG, white and colour versions); the site shows name tiles until
   then.

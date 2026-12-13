@@ -180,13 +180,13 @@
 }
 
 /* App screenshots: the capture matching the theme; flat, with a hairline instead of a shadow */
-.screenshot img {
+.screenshot :is(img, video) {
 	display: block;
 	width: 100%;
 	height: auto;
 	border: 1px solid var(--color-base-300);
 }
-.ground-navy .screenshot img {
+.ground-navy .screenshot :is(img, video) {
 	border-color: #545269;
 }
 .screenshot-dark {

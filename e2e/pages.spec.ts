@@ -153,3 +153,32 @@ test.describe('on a phone', () => {
 		await expect(page).toHaveURL(/\/neuigkeiten$/);
 	});
 });
+
+test.describe('clips', () => {
+	test('play on screen, and the button pauses them', async ({ page }) => {
+		await page.goto('/');
+		const clip = page.locator('#chase figure.clip').first();
+		await clip.scrollIntoViewIfNeeded();
+		const button = clip.getByRole('button', { name: 'Aufnahme abspielen' });
+		await expect(button).toHaveAttribute('aria-pressed', 'true');
+		await expect
+			.poll(() => clip.locator('video:visible').evaluate((video: HTMLVideoElement) => video.paused))
+			.toBe(false);
+		await button.click();
+		await expect(button).toHaveAttribute('aria-pressed', 'false');
+		await expect(
+			clip.locator('video:visible').evaluate((video: HTMLVideoElement) => video.paused)
+		).resolves.toBe(true);
+	});
+
+	test('wait for the reader when they asked for less motion', async ({ page }) => {
+		await page.emulateMedia({ reducedMotion: 'reduce' });
+		await page.goto('/en');
+		const clip = page.locator('#delegator figure.clip');
+		await clip.scrollIntoViewIfNeeded();
+		const button = clip.getByRole('button', { name: 'Play recording' });
+		await expect(button).toHaveAttribute('aria-pressed', 'false');
+		await button.click();
+		await expect(button).toHaveAttribute('aria-pressed', 'true');
+	});
+});
