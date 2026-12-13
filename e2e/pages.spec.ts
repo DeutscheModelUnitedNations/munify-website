@@ -119,3 +119,20 @@ test('the sitemap lists every page in both languages, robots.txt points to it', 
 	const robots = await (await request.get('/robots.txt')).text();
 	expect(robots).toContain(`Sitemap: ${ORIGIN}/sitemap.xml`);
 });
+
+test.describe('on a phone', () => {
+	test.use({ viewport: { width: 390, height: 844 } });
+
+	test('no page is wider than the screen', async ({ page }) => {
+		const wide: string[] = [];
+		for (const path of [...PAGES.flatMap((entry) => [entry.de, entry.en]), NOT_FOUND.de]) {
+			await page.goto(path);
+			const { scroll, client } = await page.evaluate(() => ({
+				scroll: document.documentElement.scrollWidth,
+				client: document.documentElement.clientWidth
+			}));
+			if (scroll > client) wide.push(`${path}: ${scroll} > ${client}`);
+		}
+		expect(wide).toEqual([]);
+	});
+});

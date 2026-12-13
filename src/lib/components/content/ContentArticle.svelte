@@ -53,7 +53,9 @@
 			{/if}
 		</div>
 	</div>
-	<div class="container-site grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_16rem]">
+	<div
+		class="container-site grid grid-cols-[minmax(0,1fr)] gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_16rem]"
+	>
 		<article class="content-prose prose max-w-3xl prose-headings:font-normal">
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -- our own Markdown, rendered at build time -->
 			{@html content.html}

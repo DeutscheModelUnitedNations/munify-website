@@ -259,3 +259,8 @@
 .content-prose :where(h2, h3) {
 	scroll-margin-top: 6rem;
 }
+
+/* Long identifiers (URLs, variable names) in running text wrap instead of widening the page */
+.content-prose :is(a, :not(pre) > code) {
+	overflow-wrap: anywhere;
+}

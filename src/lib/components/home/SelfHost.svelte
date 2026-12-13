@@ -17,14 +17,19 @@
 </script>
 
 <section id="selbst-hosten" class="ground-paper scroll-mt-4" aria-labelledby="self-host-title">
-	<div class="container-site grid gap-14 py-24 md:py-28 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+	<div
+		class="container-site grid grid-cols-[minmax(0,1fr)] gap-14 py-24 md:py-28 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]"
+	>
 		<div class="flex flex-col gap-6" {@attach reveal}>
 			<span class="accent-stripe"></span>
 			<h2 id="self-host-title" class="text-accent-blue text-5xl leading-tight font-light">
 				{m.selfHostTitle()}
 			</h2>
 			<p class="text-lg leading-relaxed">{m.selfHostLead()}</p>
-			<pre class="bg-[#1b1837] p-5 text-sm leading-relaxed text-white" aria-label="Docker"><code
+			<pre
+				class="overflow-x-auto bg-[#1b1837] p-5 text-sm leading-relaxed text-white"
+				aria-label="Docker"
+				tabindex="0"><code
 					>docker pull ghcr.io/deutschemodelunitednations/munify-chase
 docker pull ghcr.io/deutschemodelunitednations/munify-delegator</code
 				></pre>
