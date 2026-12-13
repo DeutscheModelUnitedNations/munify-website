@@ -23,9 +23,12 @@
 		"prepare": "svelte-kit sync || echo \"\"",
 		"i18n:check": "i18n-check --source \"de\" --locales ./messages --format \"i18next\"",
 		"i18n:validate": "inlang validate --project project.inlang",
-		"i18n:translate": "inlang machine translate --project project.inlang"
+		"i18n:translate": "inlang machine translate --project project.inlang",
+		"test:e2e": "playwright test",
+		"test:e2e:ui": "playwright test --ui"
 	},
 	"devDependencies": {
+		"@axe-core/playwright": "^4.14.0",
 		"@deutschemodelunitednations/corporate-identity": "^2.1.0",
 		"@deutschemodelunitednations/munify-brand": "^0.1.1",
 		"@eslint/compat": "^2.1.1",
@@ -36,6 +39,7 @@
 		"@inlang/plugin-message-format": "4.6.3",
 		"@lingual/i18n-check": "^0.9.5",
 		"@phosphor-icons/web": "^2.1.2",
+		"@playwright/test": "^1.65.1",
 		"@sveltejs/adapter-static": "^4.0.0",
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/load-config": "^0.2.3",
