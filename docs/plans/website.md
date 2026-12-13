@@ -195,8 +195,8 @@ Recommendation: 2 as the claim, 4's wording in the `<title>` and meta descriptio
    (a `marketing/` id prefix), both themes, both locales (CHASE also has pt; we use de/en), at
    1600 px wide. Clips: short Playwright recordings (`recordVideo`) of 3–4 flows (speakers list
    moving, a vote, the assignment board, paper review), converted to WebM/MP4 + poster with ffmpeg.
-2. A workflow in each app opens a PR on this repo with the new files under
-   `static/media/<app>/` (or `src/lib/assets/` for the image pipeline), like CHASE's
+2. A workflow in each app (`Website screenshots`) opens a PR on this repo with the new files under
+   `src/lib/assets/screenshots/<app>/<locale>/<theme>/<name>.jpg`, like CHASE's
    `Docs screenshots` workflow does for its manual.
 3. Until then, the site ships with screenshots taken by hand from the apps' existing manual shots.
 
@@ -236,8 +236,14 @@ Each step is a commit (or PR) on its own; the site goes live after step 5.
 
 **Status (2026-12-13):** steps 1–5 are built in this repository (design direction A from the design
 canvas). The hero has the two app blocks in place of separate tiles (sections 1 and 2 merged).
-Steps 6 and 7 belong to the app repositories and are open; until then the news show the change
-lists of GitHub's generated notes and the screenshots come from the apps' manual shots.
+Steps 6 and 7 are built on the app repositories' `claude/gracious-brahmagupta-hpuqt4` branches:
+each app has a `release-summary` job after its release (Claude, `claude-opus-5-5` with server-side
+refusal fallbacks, structured output `{de, en}`, effort low) that writes the markers and sends the
+`app-released` dispatch, and a `Website screenshots` workflow that runs
+`bun run docs:screenshots marketing/` on every release and opens a PR here with
+`src/lib/assets/screenshots/<app>/<locale>/<theme>/<name>.jpg`. They need the secrets
+`ANTHROPIC_API_KEY`, `WEBSITE_DISPATCH_TOKEN` and `WEBSITE_SCREENSHOTS_TOKEN` in the app repos;
+each step warns and is skipped without its secret. The clips are not built yet (see Open).
 
 1. **Scaffold**: remove Docusaurus (keep the old content on a tag `docusaurus-final` for
    reference), set up SvelteKit + adapter-static, Tailwind/DaisyUI, Paraglide (de/en), brand
@@ -256,6 +262,8 @@ lists of GitHub's generated notes and the screenshots come from the apps' manual
 
 ## Open
 
+- Clips (step 7): recording flows with `recordVideo` + ffmpeg in the apps, and a video component
+  on the homepage to show them. The shots alone cover the homepage today.
 - Wording of the numbers and their current values (hand-maintained in `facts.ts`).
 - MUN-SH and MUNBW logo files (SVG, white and colour versions); the site shows name tiles until
   then.
