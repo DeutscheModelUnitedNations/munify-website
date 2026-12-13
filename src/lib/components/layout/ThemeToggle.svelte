@@ -18,7 +18,7 @@
 </script>
 
 <!-- Cycles system → light → dark; the name says the scheme in use, not the next one -->
-<button type="button" class="btn btn-ghost btn-sm" onclick={cycleTheme}>
+<button type="button" class="btn btn-ghost btn-sm text-inherit" onclick={cycleTheme}>
 	<i aria-hidden="true" class="ph-duotone {ICONS[choice]}"></i>
 	<span class="sr-only">{m.a11yTheme()}:</span>
 	{LABELS[choice]()}
