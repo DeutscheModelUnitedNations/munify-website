@@ -1,0 +1,6 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"languageSwitch": "Language",
+	"skipToContent": "Skip to content",
+	"tagline": "Open software for Model United Nations"
+}

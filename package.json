@@ -20,13 +20,21 @@
 		"fallow:audit": "fallow audit --coverage coverage/coverage-final.json",
 		"fallow:health": "fallow health --score --coverage coverage/coverage-final.json",
 		"install-git-hooks": "lefthook install",
-		"prepare": "svelte-kit sync || echo \"\""
+		"prepare": "svelte-kit sync || echo \"\"",
+		"i18n:check": "i18n-check --source \"de\" --locales ./messages --format \"i18next\"",
+		"i18n:validate": "inlang validate --project project.inlang",
+		"i18n:translate": "inlang machine translate --project project.inlang"
 	},
 	"devDependencies": {
 		"@deutschemodelunitednations/corporate-identity": "^2.1.0",
 		"@deutschemodelunitednations/munify-brand": "^0.1.1",
 		"@eslint/compat": "^2.1.1",
 		"@eslint/js": "^10.0.1",
+		"@inlang/cli": "^3.6.0",
+		"@inlang/paraglide-js": "^2.29.3",
+		"@inlang/plugin-m-function-matcher": "2.4.5",
+		"@inlang/plugin-message-format": "4.6.3",
+		"@lingual/i18n-check": "^0.9.5",
 		"@phosphor-icons/web": "^2.1.2",
 		"@sveltejs/adapter-static": "^4.0.0",
 		"@sveltejs/kit": "^3.2.0",
@@ -62,6 +70,7 @@
 			"bun": "./src/lib/*.ts",
 			"default": "./src/lib/*"
 		},
-		"#assets/*": "./src/assets/*"
+		"#assets/*": "./src/assets/*",
+		"#lib/paraglide/*": "./src/lib/paraglide/*.js"
 	}
 }

@@ -5,3 +5,4 @@ coverage
 # written by inlang on every run, and ignored by project.inlang/.gitignore
 project.inlang/.meta.json
 project.inlang/README.md
+src/lib/paraglide

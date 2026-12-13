@@ -3,6 +3,7 @@ import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vitest/config';
 import tailwindcss from '@tailwindcss/vite';
+import { paraglideVitePlugin } from '@inlang/paraglide-js';
 import { munifyBrand } from '@deutschemodelunitednations/munify-brand/vite';
 
 export default defineConfig({
@@ -25,7 +26,15 @@ export default defineConfig({
 			preprocess: vitePreprocess(),
 			// Every page is prerendered (`+layout.ts`): the site is plain files behind nginx. Unknown
 			// paths get `404.html`, which nginx answers with status 404 (no SPA fallback, no soft 404s).
-			adapter: adapter({ fallback: '404.html', precompress: true, strict: true })
+			adapter: adapter({ fallback: '404.html', precompress: true, strict: true }),
+			// The crawl starts at both home pages, so every English page is reached too
+			prerender: { entries: ['*', '/en'] }
+		}),
+		// German has no prefix (`baseLocale`), English lives under `/en/`
+		paraglideVitePlugin({
+			project: './project.inlang',
+			outdir: './src/lib/paraglide',
+			strategy: ['url', 'baseLocale']
 		})
 	],
 	test: {
