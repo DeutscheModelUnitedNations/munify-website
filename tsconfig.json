@@ -1,8 +1,12 @@
 {
-  // This file is not used in compilation. It is here just for a nice editor experience.
-  "extends": "@docusaurus/tsconfig",
-  "compilerOptions": {
-    "baseUrl": "."
-  },
-  "exclude": [".docusaurus", "build"]
+	"compilerOptions": {
+		"allowSyntheticDefaultImports": true,
+		"module": "ESNext",
+		"rootDirs": [".", "./.svelte-kit/types"],
+		"sourceMap": true,
+		"strict": true,
+		"target": "ESNext"
+	},
+	"extends": "$app/tsconfig",
+	"include": ["src", "vite.config.ts"]
 }
