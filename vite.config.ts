@@ -2,9 +2,25 @@ import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vitest/config';
+import tailwindcss from '@tailwindcss/vite';
+import { munifyBrand } from '@deutschemodelunitednations/munify-brand/vite';
 
 export default defineConfig({
 	plugins: [
+		tailwindcss(),
+		// Favicons, app icons, the web app manifest and the social card come from the MUNify brand
+		// package: `/favicon.ico`, `/apple-touch-icon.png` and `/brand/*`, linked by `BrandHead` in
+		// the root layout. `static/` holds none of them.
+		munifyBrand({
+			product: 'munify',
+			manifest: {
+				description: 'Offene Software für Model-United-Nations-Konferenzen',
+				id: '/',
+				lang: 'de',
+				scope: '/',
+				start_url: '/'
+			}
+		}),
 		sveltekit({
 			preprocess: vitePreprocess(),
 			// Every page is prerendered (`+layout.ts`): the site is plain files behind nginx. Unknown

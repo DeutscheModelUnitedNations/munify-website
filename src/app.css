@@ -1,0 +1,37 @@
+@import '@deutschemodelunitednations/corporate-identity/css/fonts';
+@import '@deutschemodelunitednations/corporate-identity/css/shades/dmun';
+
+@import 'tailwindcss';
+
+@plugin '@tailwindcss/typography';
+/* No built-in themes: the DMUN themes below are called `light`/`dark` too, and the build's
+   minifier wraps daisyUI's own `light` rule in `:is(:root:has(…), [data-theme=light])`, whose
+   specificity beats the DMUN rule once `data-theme` is set. */
+@plugin 'daisyui' {
+	themes: false;
+}
+
+@import '@deutschemodelunitednations/corporate-identity/css/theme/dmun-light';
+@import '@deutschemodelunitednations/corporate-identity/css/theme/dmun-dark';
+
+/* `dark:` follows the theme on screen, chosen or the system's */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* The MUNify logos (`Logo` from the brand package) are white on the dark ground: DMUN-Blau never
+   goes on navy. Same condition as the DMUN dark theme: chosen, or the system's without a choice. */
+:root[data-theme='dark'] {
+	--munify-logo: #fff;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme='light']) {
+		--munify-logo: #fff;
+	}
+}
+
+/* Tailwind 4 gives buttons the default cursor; anything clickable shows the pointer again. */
+@layer base {
+	button:not(:disabled),
+	[role='button'] {
+		cursor: pointer;
+	}
+}
