@@ -1,0 +1,133 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      - run: bun run format:check
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      # Paraglide's messages are generated, not committed; the build's plugin writes them
+      - run: bunx paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide
+      - run: bunx svelte-kit sync
+      - run: bun run lint
+
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      - run: bunx paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide
+      - run: bun run check
+      - run: bun run typecheck
+
+  i18n:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      - run: bun run i18n:check
+      - run: bun run i18n:validate
+
+  # Unit tests with coverage: coverage/coverage-final.json is what fallow scores CRAP by
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      - run: bunx paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide
+      - run: bunx svelte-kit sync
+      - run: bun run coverage
+      - uses: actions/upload-artifact@v7
+        with:
+          name: unit-coverage
+          path: coverage/coverage-final.json
+          retention-days: 1
+
+  fallow:
+    # After `test`, whose coverage it reads
+    needs: [test]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      checks: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Full history: fallow scopes PR runs to the diff against the base SHA.
+          fetch-depth: 0
+          # The fallow action takes its token through `github-token`; keep it out of .git/config
+          persist-credentials: false
+      - uses: ./.github/actions/setup-bun
+      - run: bunx paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide
+      - run: bunx svelte-kit sync
+      - uses: actions/download-artifact@v8
+        with:
+          name: unit-coverage
+          path: coverage/
+      # Pinned to a commit SHA (it runs with write permissions on every PR), in step with the
+      # `fallow` devDependency, as in DELEGATOR.
+      - uses: fallow-rs/fallow@8cc305d74aeb77b7ab316388f8ab41cce20a394f # v3.43.1
+        env:
+          FALLOW_COVERAGE: coverage/coverage-final.json
+        with:
+          # Only newly introduced findings fail the build
+          command: audit
+          fail-on-issues: true
+          score: true
+          comment: ${{ github.event_name == 'pull_request' }}
+          branded-token: false
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      - run: bun run build
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: build/
+          retention-days: 1
+
+  # Playwright + axe-core against the built site
+  e2e:
+    needs: [build]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-bun
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: build/
+      - run: bunx playwright install --with-deps chromium
+      - run: bun run test:e2e
+        env:
+          E2E_SERVER: preview
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7

@@ -22,7 +22,7 @@
 		"install-git-hooks": "lefthook install",
 		"prepare": "svelte-kit sync || echo \"\"",
 		"i18n:check": "i18n-check --source \"de\" --locales ./messages --format \"i18next\"",
-		"i18n:validate": "inlang validate --project project.inlang",
+		"i18n:validate": "inlang check --project project.inlang",
 		"i18n:translate": "inlang machine translate --project project.inlang",
 		"test:e2e": "playwright test",
 		"test:e2e:ui": "playwright test --ui"
