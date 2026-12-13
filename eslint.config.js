@@ -53,7 +53,10 @@ export default ts.config(
 			],
 			'@typescript-eslint/no-explicit-any': 'error',
 			// The site renders only our own markdown and JSON-LD, each through one escaping helper
-			'svelte/no-at-html-tags': 'warn'
+			'svelte/no-at-html-tags': 'warn',
+			// Internal links go through Paraglide's `localizeHref` (German at the root, English under
+			// `/en/`), which `resolve()` knows nothing of; the site has no base path to add.
+			'svelte/no-navigation-without-resolve': ['error', { ignoreLinks: true }]
 		}
 	}
 );

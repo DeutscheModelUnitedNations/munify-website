@@ -10,7 +10,8 @@
 
 <main
 	id="main-content"
-	class="flex min-h-screen flex-col items-center justify-center gap-6 bg-base-100"
+	tabindex="-1"
+	class="flex flex-1 flex-col items-center justify-center gap-6 px-6 py-24"
 >
 	<h1>
 		<Logo product="munify" class="h-16 w-auto" />

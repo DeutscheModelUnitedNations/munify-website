@@ -46,7 +46,7 @@ export default defineConfig({
 		coverage: {
 			provider: 'v8',
 			reportsDirectory: 'coverage',
-			include: ['src/**', 'scripts/**'],
+			include: ['src/**/*.{ts,svelte}', 'scripts/**/*.ts'],
 			exclude: ['src/lib/paraglide/**', '**/*.test.ts'],
 			reporter: ['text-summary', 'json']
 		}

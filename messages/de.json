@@ -1,5 +1,12 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"a11yHighContrast": "Hoher Kontrast",
+	"a11yTheme": "Farbschema",
+	"a11yThemeDark": "Dunkel",
+	"a11yThemeLight": "Hell",
+	"a11yThemeSystem": "System",
+	"footerByDmun": "Ein Projekt von Deutsche Model United Nations e.V.",
+	"homeLink": "MUNify Startseite",
 	"languageSwitch": "Sprache",
 	"skipToContent": "Zum Inhalt springen",
 	"tagline": "Offene Software für Model United Nations"
