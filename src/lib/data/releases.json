@@ -953,10 +953,6 @@
 				{
 					"kind": "other",
 					"text": "Regenerate manual screenshots"
-				},
-				{
-					"kind": "other",
-					"text": "@github-actions[bot] made their first contribution"
 				}
 			],
 			"date": "2026-11-18",
@@ -1577,11 +1573,7 @@
 			"changes": [
 				{
 					"kind": "fix",
-					"text": "Suppress newly flagged PCRE2 CVEs in scheduled image Trivy scan by @m1212e with @Copilot"
-				},
-				{
-					"kind": "other",
-					"text": "@m1212e with @Copilot made their first contribution"
+					"text": "Suppress newly flagged PCRE2 CVEs in scheduled image Trivy scan"
 				}
 			],
 			"date": "2026-09-19",
@@ -2115,10 +2107,6 @@
 				{
 					"kind": "feature",
 					"text": "Implement websockets & rumble switch"
-				},
-				{
-					"kind": "other",
-					"text": "@RadExponent5431 made their first contribution"
 				}
 			],
 			"date": "2026-05-14",
@@ -2252,10 +2240,6 @@
 				{
 					"kind": "fix",
 					"text": "Typo in TeamInvitationEmail template"
-				},
-				{
-					"kind": "other",
-					"text": "@KnorpelSenf made their first contribution"
 				}
 			],
 			"date": "2026-03-06",
@@ -2406,10 +2390,6 @@
 				{
 					"kind": "feature",
 					"text": "Promote surveys to first-class dashboard section"
-				},
-				{
-					"kind": "feature",
-					"text": "Promote surveys to first-class dashboard section"
 				}
 			],
 			"date": "2026-02-20",
@@ -2419,20 +2399,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "fix",
-					"text": "Replace @prisma/client imports with $houdini in browser code"
-				},
-				{
-					"kind": "fix",
-					"text": "Reduce mail sync peak memory from ~4.8 GiB to ~300 MB"
-				},
-				{
-					"kind": "performance",
-					"text": "Use Prisma select to cut mail sync memory from ~1.4 GiB to ~138 MB"
-				}
-			],
+			"changes": [],
 			"date": "2026-02-16",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.2",
@@ -2456,44 +2423,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add Control+Click functionality to paper overview and button to jump to next paper after review"
-				},
-				{
-					"kind": "other",
-					"text": "Fix the logic of pieces unlock for NSAs"
-				},
-				{
-					"kind": "feature",
-					"text": "Add conference logo field for dashboard header"
-				},
-				{
-					"kind": "feature",
-					"text": "Add review progress percentage to Paper Hub headers"
-				},
-				{
-					"kind": "other",
-					"text": "Bridge DELEGATOR to standalone resolution-editor library"
-				},
-				{
-					"kind": "other",
-					"text": "Add undo/redo functionality to paper editors"
-				},
-				{
-					"kind": "fix",
-					"text": "Add error handling for Bugsink-reported issues"
-				},
-				{
-					"kind": "feature",
-					"text": "Team member invitation system with magic link authentication"
-				},
-				{
-					"kind": "fix",
-					"text": "Comprehensive auth error handling and email conflict resolution"
-				}
-			],
+			"changes": [],
 			"date": "2026-02-05",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.17.0",
@@ -2501,20 +2431,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add global conference papers view and public paper endpoints"
-				},
-				{
-					"kind": "other",
-					"text": "Refactor the whole Dashboard; Add a Registration Mode"
-				},
-				{
-					"kind": "other",
-					"text": "Add team links, public docs env, and configuration UI redesign"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-21",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.16.0",
@@ -2522,16 +2439,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Make legal name editable on My Account"
-				},
-				{
-					"kind": "other",
-					"text": "✨ chore: await mutation promises before proceeding"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-20",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.3",
@@ -2539,16 +2447,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Document and reorganize .env.example with detailed guidance"
-				},
-				{
-					"kind": "other",
-					"text": "Open badge generator via JS fetch instead of form submit"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-19",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.2",
@@ -2556,12 +2455,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add badge generator button to UserDrawer"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-19",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.1",
@@ -2569,36 +2463,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Sourcemap Upload CI/CD Workflow"
-				},
-				{
-					"kind": "other",
-					"text": "Guard against undefined paperData fields in paper page"
-				},
-				{
-					"kind": "other",
-					"text": "Validate TipTap content before passing to editor"
-				},
-				{
-					"kind": "other",
-					"text": "Destroy tiptap editor on component unmount"
-				},
-				{
-					"kind": "other",
-					"text": "Allow REVIEWER and PARTICIPANT_CARE to update papers"
-				},
-				{
-					"kind": "other",
-					"text": "General Paper improvements"
-				},
-				{
-					"kind": "other",
-					"text": "Refactor, Ease of use improvements, Svelte Sonner migration"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-19",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.0",
@@ -2606,32 +2471,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add REVISED status to paper workflow missions"
-				},
-				{
-					"kind": "other",
-					"text": "Avoid returning redundant review ID in mutation response"
-				},
-				{
-					"kind": "other",
-					"text": "Fix create supervisor logic"
-				},
-				{
-					"kind": "fix",
-					"text": "Allow impersonation of conference supervisors"
-				},
-				{
-					"kind": "other",
-					"text": "Fix undefined getter error on dashboard back navigation"
-				},
-				{
-					"kind": "other",
-					"text": "Add Sentry (Bugsink) Error logging for production"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-18",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.14.0",
@@ -2639,12 +2479,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "fix",
-					"text": "Resolve 1GB+ memory spike on survey detail page"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-16",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.13.1",
@@ -2652,32 +2487,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add Datamatrix and participant id footer to postal registration"
-				},
-				{
-					"kind": "other",
-					"text": "Dev Prefix for title"
-				},
-				{
-					"kind": "other",
-					"text": "Participant-status-export-download"
-				},
-				{
-					"kind": "other",
-					"text": "Surveys-admin-ui-backend"
-				},
-				{
-					"kind": "other",
-					"text": "Supervisor-paper-hub-view"
-				},
-				{
-					"kind": "other",
-					"text": "Resolution Editor and Working Paper Support"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-15",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.13.0",
@@ -2693,20 +2503,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "feature",
-					"text": "Add reviewer snippets with placeholder support"
-				},
-				{
-					"kind": "feature",
-					"text": "Overhaul statistics page with improved filtering and visualizations"
-				},
-				{
-					"kind": "other",
-					"text": "Fix committee assignment completion check to require all delegates"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-13",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.12.0",
@@ -2714,12 +2511,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "feature",
-					"text": "Add Flag Collection gamification and Paper Hub enhancements"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-11",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.11.0",
@@ -2727,12 +2519,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "fix",
-					"text": "Handle undefined delegation ID in NSA assignment upsert"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-10",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.10.1",
@@ -2748,16 +2535,7 @@
 		},
 		{
 			"app": "chase",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Configuration page setup"
-				},
-				{
-					"kind": "feature",
-					"text": "Enhance country code input with modal for bulk adding"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-09",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.9",
@@ -2765,12 +2543,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add Review Process"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-09",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.10.0",
@@ -2778,12 +2551,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "fix",
-					"text": "Minor postal registration page bugs"
-				}
-			],
+			"changes": [],
 			"date": "2026-01-05",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.9.2",
@@ -2791,20 +2559,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Use custom Font in PDF Generation to support special non ASCII letters."
-				},
-				{
-					"kind": "other",
-					"text": "Add a toggle for Admins to change the attendance of supervisors"
-				},
-				{
-					"kind": "other",
-					"text": "Fix multiple issues in number assignment and improve postal registration page"
-				}
-			],
+			"changes": [],
 			"date": "2025-12-29",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.9.1",
@@ -2812,12 +2567,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Paper support"
-				}
-			],
+			"changes": [],
 			"date": "2025-12-27",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.9.0",
@@ -2825,20 +2575,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Add Document number to keep track of postal registrations"
-				},
-				{
-					"kind": "other",
-					"text": "Add a Map to the Conference statistics that shows the distribution of participants in Germany"
-				},
-				{
-					"kind": "other",
-					"text": "@maximilianilzhoefer made their first contribution"
-				}
-			],
+			"changes": [],
 			"date": "2025-12-10",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.8.2",
@@ -2846,12 +2583,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "[WIP] Fix acceptance of Croatian phone numbers in zod schema"
-				}
-			],
+			"changes": [],
 			"date": "2025-12-07",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.8.1",
@@ -2859,12 +2591,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "other",
-					"text": "Supervisor/Group payment option and minor fixes, refactoring"
-				}
-			],
+			"changes": [],
 			"date": "2025-12-06",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.8.0",
@@ -2872,24 +2599,7 @@
 		},
 		{
 			"app": "delegator",
-			"changes": [
-				{
-					"kind": "fix",
-					"text": "Survey displays"
-				},
-				{
-					"kind": "feature",
-					"text": "New Rejected Participants Mailing List"
-				},
-				{
-					"kind": "other",
-					"text": "Fix waiting list timestamp sorting to use numeric comparison"
-				},
-				{
-					"kind": "other",
-					"text": "@Copilot made their first contribution"
-				}
-			],
+			"changes": [],
 			"date": "2025-11-24",
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.5",

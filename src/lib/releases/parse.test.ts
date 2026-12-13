@@ -27,6 +27,8 @@ Review drafts now go with their paper.
 * chore (deps): bump vite in https://github.com/x/y/pull/3
 * perf (grid): faster tables
 
+## New Contributors
+* @newbie made their first contribution in https://github.com/x/y/pull/4
 
 **Full Changelog**: https://github.com/x/y/compare/v2.15.12...v2.15.13`;
 
@@ -57,6 +59,10 @@ describe('changeOf', () => {
 		).toEqual({ kind: 'fix', text: 'Announce removed drafts' });
 		expect(changeOf('- feat: timer')).toEqual({ kind: 'feature', text: 'Timer' });
 		expect(changeOf('* perf (grid): faster')).toEqual({ kind: 'performance', text: 'Faster' });
+		expect(
+			changeOf('* fix: suppress CVEs by @m1212e with @Copilot in https://github.com/x/y/pull/5')
+		).toEqual({ kind: 'fix', text: 'Suppress CVEs' });
+		expect(changeOf('* feat: grid by @a, @b and @c')).toEqual({ kind: 'feature', text: 'Grid' });
 		expect(changeOf('* Plain title in https://github.com/x/y/pull/4')).toEqual({
 			kind: 'other',
 			text: 'Plain title'

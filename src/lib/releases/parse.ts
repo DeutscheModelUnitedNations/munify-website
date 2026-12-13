@@ -66,7 +66,7 @@ export function changeOf(line: string): ReleaseChange | null {
 	const item = /^\s*[*-]\s+(.*)$/.exec(line)?.[1];
 	if (!item) return null;
 	const withoutCredits = item
-		.replace(/\s+by\s+@[\w[\]-]+(\s+in\s+\S+)?\s*$/, '')
+		.replace(/\s+by\s+@[\w[\]-]+(?:(?:,\s*|\s+and\s+|\s+with\s+)@[\w[\]-]+)*(\s+in\s+\S+)?\s*$/, '')
 		.replace(/\s+in\s+https?:\/\/\S+\s*$/, '')
 		.trim();
 	if (/^(deps|chore\s*\(deps|build\s*\(deps)/i.test(withoutCredits)) return null;
@@ -83,11 +83,10 @@ export function changeOf(line: string): ReleaseChange | null {
 export function changesOf(body: string): ReleaseChange[] {
 	const start = body.search(/^##\s+What'?s Changed/m);
 	if (start < 0) return [];
-	return body
-		.slice(start)
-		.split('\n')
-		.map(changeOf)
-		.filter((change) => change !== null);
+	// The section (with category headings `###` inside) ends at the next `##`: "New Contributors"
+	const [, ...lines] = body.slice(start).split('\n');
+	const end = lines.findIndex((line) => /^##?\s/.test(line));
+	return (end < 0 ? lines : lines.slice(0, end)).map(changeOf).filter((change) => change !== null);
 }
 
 export function versionOf(tag: string): string {
