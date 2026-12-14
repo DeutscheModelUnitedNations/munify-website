@@ -25,6 +25,7 @@ Die Lizenz betrifft nur das Urheberrecht. Sie gibt keine Markenrechte und erlaub
 ## Was diese Website nutzt
 
 - Schrift [Outfit](https://github.com/Outfitio/Outfit-Fonts) unter der SIL Open Font License 1.1, vom eigenen Server ausgeliefert
+- Musik in den Videos von CHASE und DELEGATOR: „Happy Beats / Business Moves“ von Sascha Ende ([ende.app](https://ende.app/de)) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 - Icons von [Phosphor](https://phosphoricons.com) unter MIT
 - Gebaut mit [SvelteKit](https://svelte.dev), [Tailwind CSS](https://tailwindcss.com) und [daisyUI](https://daisyui.com), alle unter MIT
 

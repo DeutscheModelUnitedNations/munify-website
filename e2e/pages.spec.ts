@@ -154,31 +154,61 @@ test.describe('on a phone', () => {
 	});
 });
 
-test.describe('clips', () => {
-	test('play on screen, and the button pauses them', async ({ page }) => {
+test.describe('feature videos', () => {
+	test('play muted once on screen, and leave the reader in charge', async ({ page }) => {
 		await page.goto('/');
-		const clip = page.locator('#chase figure.clip').first();
-		await clip.scrollIntoViewIfNeeded();
-		const button = clip.getByRole('button', { name: 'Aufnahme abspielen' });
-		await expect(button).toHaveAttribute('aria-pressed', 'true');
+		const video = page.locator('#chase video');
+		await expect(video).toHaveAttribute('controls', '');
+		await video.scrollIntoViewIfNeeded();
 		await expect
-			.poll(() => clip.locator('video:visible').evaluate((video: HTMLVideoElement) => video.paused))
+			.poll(() => video.evaluate((element: HTMLVideoElement) => element.paused))
 			.toBe(false);
-		await button.click();
-		await expect(button).toHaveAttribute('aria-pressed', 'false');
-		await expect(
-			clip.locator('video:visible').evaluate((video: HTMLVideoElement) => video.paused)
-		).resolves.toBe(true);
+		expect(await video.evaluate((element: HTMLVideoElement) => element.muted)).toBe(true);
+		// The reader pauses: scrolling away and back does not start it again
+		await video.evaluate((element: HTMLVideoElement) => element.pause());
+		await page.locator('#delegator').scrollIntoViewIfNeeded();
+		await video.scrollIntoViewIfNeeded();
+		await page.waitForTimeout(500);
+		expect(await video.evaluate((element: HTMLVideoElement) => element.paused)).toBe(true);
+	});
+
+	test("show the video of the reader's language", async ({ page }) => {
+		const sourceOf = async (path: string) => {
+			await page.goto(path);
+			return page.locator('#delegator video source[type="video/mp4"]').getAttribute('src');
+		};
+		const german = await sourceOf('/');
+		const english = await sourceOf('/en');
+		expect(german).toBeTruthy();
+		expect(english).not.toBe(german);
 	});
 
 	test('wait for the reader when they asked for less motion', async ({ page }) => {
 		await page.emulateMedia({ reducedMotion: 'reduce' });
 		await page.goto('/en');
-		const clip = page.locator('#delegator figure.clip');
-		await clip.scrollIntoViewIfNeeded();
-		const button = clip.getByRole('button', { name: 'Play recording' });
-		await expect(button).toHaveAttribute('aria-pressed', 'false');
-		await button.click();
-		await expect(button).toHaveAttribute('aria-pressed', 'true');
+		const video = page.locator('#delegator video');
+		await video.scrollIntoViewIfNeeded();
+		await page.waitForTimeout(500);
+		expect(await video.evaluate((element: HTMLVideoElement) => element.paused)).toBe(true);
+	});
+});
+
+test.describe('screenshots', () => {
+	test('enlarge on click and step through in a dialog', async ({ page }) => {
+		await page.goto('/en');
+		const thumbnail = page
+			.locator('#chase')
+			.getByRole('button', { name: /^Enlarge screenshot: The speakers list/ });
+		await thumbnail.click();
+		const dialog = page.getByRole('dialog');
+		await expect(dialog).toBeVisible();
+		await expect(dialog).toHaveAccessibleName(/The speakers list/);
+		await page.keyboard.press('ArrowRight');
+		await expect(dialog).toHaveAccessibleName(/presentation view/);
+		await dialog.getByRole('button', { name: 'Next screenshot' }).click();
+		await expect(dialog).toHaveAccessibleName(/amendments/);
+		await page.keyboard.press('Escape');
+		await expect(dialog).toBeHidden();
+		await expect(thumbnail).toBeFocused();
 	});
 });

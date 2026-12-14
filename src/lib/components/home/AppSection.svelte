@@ -1,18 +1,18 @@
 <!--
 	@component
 	One app on the homepage (sections 3 and 4): number, symbol and name, headline, lead, features,
-	availability note, links, screenshots and clips. `mirrored` puts the screenshots first on wide screens.
+	availability note, links, the feature video and screenshots below it. `mirrored` puts the media
+	first on wide screens.
 -->
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { m } from '#lib/paraglide/messages';
 	import { reveal } from '#lib/helpers/reveal';
 	import AppMark from '#lib/components/brand/AppMark.svelte';
-	import Clip from '#lib/components/media/Clip.svelte';
-	import Screenshot from '#lib/components/media/Screenshot.svelte';
+	import FeatureVideo from '#lib/components/media/FeatureVideo.svelte';
+	import ShotGallery from '#lib/components/media/ShotGallery.svelte';
 
 	type Shot = { name: string; alt: string };
-	type Recording = { name: string; label: string; class?: string };
 
 	let {
 		product,
@@ -25,8 +25,8 @@
 		manual,
 		selfHostHref,
 		selfHostLabel,
+		video,
 		shots,
-		clips = [],
 		mirrored = false,
 		ground,
 		availability
@@ -41,16 +41,14 @@
 		manual: string;
 		selfHostHref: string;
 		selfHostLabel: string;
-		/** The first is the large one, the others sit below it */
-		shots: [Shot, ...Shot[]];
-		/** Recordings below the screenshots */
-		clips?: Recording[];
+		/** The feature video's name and its description for screen readers */
+		video: { label: string; description: string };
+		/** Small below the video; a click enlarges them */
+		shots: Shot[];
 		mirrored?: boolean;
 		ground: 'paper' | 'plain';
 		availability: Snippet;
 	} = $props();
-
-	const [main, ...more] = $derived(shots);
 </script>
 
 <section id={product} class="ground-{ground} scroll-mt-4">
@@ -86,31 +84,8 @@
 			</div>
 		</div>
 		<div class="flex flex-col gap-6 {mirrored ? 'lg:order-1' : ''}" {@attach reveal}>
-			<Screenshot
-				app={product}
-				name={main.name}
-				alt={main.alt}
-				sizes="(min-width: 1024px) 58vw, 100vw"
-			/>
-			{#if more.length > 0}
-				<div class="grid gap-6 sm:grid-cols-2">
-					{#each more as shot (shot.name)}
-						<Screenshot
-							app={product}
-							name={shot.name}
-							alt={shot.alt}
-							sizes="(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw"
-						/>
-					{/each}
-				</div>
-			{/if}
-			{#if clips.length > 0}
-				<div class="flex flex-wrap items-start justify-center gap-6">
-					{#each clips as clip (clip.name)}
-						<Clip app={product} name={clip.name} label={clip.label} class={clip.class} />
-					{/each}
-				</div>
-			{/if}
+			<FeatureVideo app={product} label={video.label} description={video.description} />
+			<ShotGallery app={product} {shots} />
 		</div>
 	</div>
 </section>

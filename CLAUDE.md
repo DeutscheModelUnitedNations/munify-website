@@ -55,10 +55,12 @@ bun run lighthouse      # Lighthouse CI against build/
 - Screenshots: `src/lib/assets/screenshots/<app>/<locale>/<theme>/`, served through
   `@sveltejs/enhanced-img` (AVIF/WebP srcsets) by `Screenshot.svelte`, light and dark both in
   the HTML, CSS shows the one of the theme.
-- Clips: `src/lib/assets/clips/<app>/<locale>/<theme>/<name>.{mp4,webm,jpg}` (recording, poster),
-  shown by `Clip.svelte` the same way: muted and looping, only while on screen, never on their own
-  for reduced motion (`#lib/helpers/clipPlayback`), with a play button (`aria-pressed`).
-- Screenshots and clips come from the apps: their `Website screenshots` workflows run
+- Videos: one feature video per app, `src/lib/assets/videos/<app>/<locale>/video.{mp4,webm,jpg}`
+  (light only, poster), shown large by `FeatureVideo.svelte` with native controls: muted, starts
+  once on screen, pauses off screen, stops on its outro card, never on its own for reduced motion
+  or once the reader used its controls (`#lib/helpers/videoPlayback`). The screenshots sit below
+  it as thumbnails (`ShotGallery.svelte`) that open large in a `<dialog>`.
+- Screenshots and videos come from the apps: their `Website screenshots` workflows run
   `bun run docs:screenshots marketing/` on every release and open a PR here. Don't edit them by
   hand.
 - `e2e/` Playwright specs; `docs/plans/` plans.

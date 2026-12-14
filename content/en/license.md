@@ -25,6 +25,7 @@ The license covers copyright only. It grants no trademark rights and no right to
 ## What this website uses
 
 - The [Outfit](https://github.com/Outfitio/Outfit-Fonts) typeface under the SIL Open Font License 1.1, served from our own server
+- Music in the videos of CHASE and DELEGATOR: "Happy Beats / Business Moves" by Sascha Ende ([ende.app](https://ende.app/en)) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Icons by [Phosphor](https://phosphoricons.com) under MIT
 - Built with [SvelteKit](https://svelte.dev), [Tailwind CSS](https://tailwindcss.com) and [daisyUI](https://daisyui.com), all under MIT
 

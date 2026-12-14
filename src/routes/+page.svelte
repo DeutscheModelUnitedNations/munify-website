@@ -65,14 +65,11 @@
 		manual={MANUALS.chase}
 		selfHostHref={localizeHref(pathOf('selfHostChase'))}
 		selfHostLabel={m.selfHostChase()}
+		video={{ label: m.videoChase(), description: m.videoChaseDescription() }}
 		shots={[
 			{ name: 'speakers-list', alt: m.shotChaseSpeakers() },
 			{ name: 'presentation-default', alt: m.shotChasePresentation() },
 			{ name: 'amendment-review', alt: m.shotChaseAmendments() }
-		]}
-		clips={[
-			{ name: 'speakers-list', label: m.clipChaseSpeakers(), class: 'min-w-0 flex-[3_1_20rem]' },
-			{ name: 'device-vote', label: m.clipChaseVote(), class: 'w-48 flex-none' }
 		]}
 	>
 		{#snippet availability()}
@@ -100,12 +97,12 @@
 		manual={MANUALS.delegator}
 		selfHostHref={localizeHref(pathOf('selfHostDelegator'))}
 		selfHostLabel={m.selfHostDelegator()}
+		video={{ label: m.videoDelegator(), description: m.videoDelegatorDescription() }}
 		shots={[
 			{ name: 'assignment-sighting', alt: m.shotDelegatorSighting() },
 			{ name: 'dashboard-preparation', alt: m.shotDelegatorDashboard() },
 			{ name: 'seat-planning', alt: m.shotDelegatorSeats() }
 		]}
-		clips={[{ name: 'assignment-sighting', label: m.clipDelegatorSighting(), class: 'w-full' }]}
 	>
 		{#snippet availability()}
 			{m.delegatorAvailability()}

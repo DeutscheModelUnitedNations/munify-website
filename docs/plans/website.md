@@ -189,16 +189,16 @@ Recommendation: 2 as the claim, 4's wording in the `<title>` and meta descriptio
 3. **Rebuilds**: a scheduled workflow (daily) and a `repository_dispatch` sent by the apps' release
    workflows.
 
-## Screenshots and clips
+## Screenshots and videos
 
 1. **In each app**: marketing shots in the existing screenshot pipeline (a `marketing/` id
-   prefix), both themes, German and English (CHASE also has pt), at 1600 px wide. Clips: short
-   Playwright recordings (`recordVideo`) of three flows (the speakers list moving, a vote on a
-   phone, turning through the applications in DELEGATOR's sighting), cut after the page load and
-   converted to MP4 (H.264), WebM (VP9) and a poster with ffmpeg. A fourth, the paper review, is
-   left for later.
+   prefix), both themes, German and English (CHASE also has pt), at 1600 px wide. Videos: one
+   feature video per app (`marketing/video`, at most two minutes, English and German, light),
+   scripted scenes filmed through the CDP screencast and composed at 1920×1080 with brand cards,
+   captions and music (`scripts/docs-screenshots/video/`), encoded to MP4 (H.264), WebM (VP9) and
+   a poster with ffmpeg. They replaced the short clips the first version had.
 2. A workflow in each app (`Website screenshots`) opens a PR on this repo with the new files under
-   `src/lib/assets/{screenshots,clips}/<app>/<locale>/<theme>/`, like CHASE's `Docs screenshots`
+   `src/lib/assets/screenshots/<app>/<locale>/<theme>/` and `src/lib/assets/videos/<app>/<locale>/`, like CHASE's `Docs screenshots`
    workflow does for its manual.
 
 ## Old URLs

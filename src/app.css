@@ -199,6 +199,40 @@
 	display: none !important;
 }
 
+/* Screenshot thumbnails below the video: a click enlarges them (`ShotGallery`) */
+.shot-thumbnail img {
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+	object-position: top;
+	transition: border-color 0.15s;
+}
+.shot-thumbnail:hover img,
+.shot-thumbnail:focus-visible img {
+	border-color: var(--color-primary);
+}
+.shot-thumbnail:focus-visible {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 3px;
+}
+.shot-lightbox {
+	width: min(96vw, 110rem);
+	max-width: none;
+	max-height: 96vh;
+	margin: auto;
+	padding: 1.25rem;
+	overflow: auto;
+	color: var(--color-base-content);
+	background-color: var(--color-base-100);
+	border: 1px solid var(--color-base-300);
+}
+.shot-lightbox::backdrop {
+	background-color: rgb(27 24 55 / 0.85);
+}
+.shot-lightbox img {
+	max-height: calc(96vh - 7rem);
+	object-fit: contain;
+}
+
 /*
  * Motion: sections and screenshots rise in when scrolled to (`reveal` attachment, which marks
  * them `hidden` only once it runs, so without JavaScript everything is just there), the MUNify
