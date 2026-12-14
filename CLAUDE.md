@@ -115,8 +115,6 @@ legitimate one gets `// fallow-ignore-next-line <issue-type> -- <reason>`.
 - Lefthook: pre-commit formats staged files and gates on new fallow findings; pre-push runs
   tests, lint and format on the pushed files, the type check, the i18n checks and an advisory
   fallow audit.
-- PRs need a conventional title **and** a label (`pr-lint`): `PR: Feature`, `PR: Enhancement`,
-  `PR: Bug`, `PR: Performance`, `PR: Refactor`, `documentation`, `PR: Infrastructure`,
-  `dependencies`, `PR: Tests`.
+- PR titles follow the same convention; no labels needed.
 - **Cloud sessions** (`CLAUDE_CODE_REMOTE=true`): work survives only as commits; commit and push
   each step.
