@@ -59,7 +59,7 @@
 			? 'lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]'
 			: ''}"
 	>
-		<div class="flex flex-col gap-6 {mirrored ? 'lg:order-2' : ''}" {@attach reveal}>
+		<div class="reveal-stagger flex flex-col gap-6 {mirrored ? 'lg:order-2' : ''}" {@attach reveal}>
 			<span class="text-accent-blue text-xl font-light tracking-[0.06em]">{number}</span>
 			<AppMark {product} size="xl" heading="h2" />
 			<p class="text-accent-blue text-4xl leading-tight font-light">{title}</p>

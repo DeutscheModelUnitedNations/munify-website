@@ -20,7 +20,7 @@
 	<div
 		class="container-site grid grid-cols-[minmax(0,1fr)] gap-14 py-24 md:py-28 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]"
 	>
-		<div class="flex flex-col gap-6" {@attach reveal}>
+		<div class="reveal-stagger flex flex-col gap-6" {@attach reveal}>
 			<span class="accent-stripe"></span>
 			<h2 id="self-host-title" class="text-accent-blue text-5xl leading-tight font-light">
 				{m.selfHostTitle()}
@@ -46,7 +46,7 @@ docker pull ghcr.io/deutschemodelunitednations/munify-delegator</code
 				</a>
 			</div>
 		</div>
-		<div id="mehr" class="flex scroll-mt-4 flex-col gap-5" {@attach reveal}>
+		<div id="mehr" class="reveal-stagger flex scroll-mt-4 flex-col gap-5" {@attach reveal}>
 			<h3 class="eyebrow text-base-content/80 text-xs">{m.moreTitle()}</h3>
 			<ul class="flex flex-col gap-4">
 				{#each TOOLS as tool (tool.id)}

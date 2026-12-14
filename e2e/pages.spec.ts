@@ -182,3 +182,29 @@ test.describe('clips', () => {
 		await expect(button).toHaveAttribute('aria-pressed', 'true');
 	});
 });
+
+test.describe('home page motion', () => {
+	test('the hero shows the whole MUNify symbol, inside the screen, once assembled', async ({
+		page
+	}) => {
+		await page.setViewportSize({ width: 1440, height: 900 });
+		await page.goto('/');
+		const symbol = page.locator('.hero-chamber svg');
+		await expect(symbol.locator('path')).toHaveCount(6);
+		await expect(symbol.locator('.chamber-table')).toHaveCSS('opacity', '1', { timeout: 5000 });
+		const box = await symbol.boundingBox();
+		expect(box).not.toBeNull();
+		if (!box) return;
+		expect(box.x).toBeGreaterThan(0);
+		expect(box.x + box.width).toBeLessThan(1440);
+		expect(box.y + box.height).toBeLessThan(900);
+	});
+
+	test('the numbers in use count up to the kept facts', async ({ page }) => {
+		await page.goto('/');
+		const numbers = page.locator('#im-einsatz dd');
+		await page.locator('#im-einsatz').scrollIntoViewIfNeeded();
+		await expect(numbers.first()).toHaveText('3+', { timeout: 5000 });
+		await expect(numbers.nth(1)).toHaveText('800+', { timeout: 5000 });
+	});
+});
