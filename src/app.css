@@ -234,52 +234,139 @@
 }
 
 /*
- * Motion: sections and screenshots rise in when scrolled to (`reveal` attachment, which marks
- * them `hidden` only once it runs, so without JavaScript everything is just there), the MUNify
- * chamber in the hero builds itself piece by piece. Nothing moves for `prefers-reduced-motion`.
+ * Motion. Sections and screenshots rise in when scrolled to (`reveal` attachment, which marks
+ * them `hidden` only once it runs, so without JavaScript everything is just there); in a
+ * `reveal-stagger` block the children follow one another. The hero's text rises in line by line,
+ * the MUNify chamber assembles itself bench by bench and then drifts slower than the page.
+ * Nothing moves for `prefers-reduced-motion`.
  */
 @media (prefers-reduced-motion: no-preference) {
-	[data-reveal='hidden'] {
+	[data-reveal='hidden']:not(.reveal-stagger),
+	[data-reveal='hidden'].reveal-stagger > * {
 		opacity: 0;
 		transform: translateY(2rem);
 	}
-	[data-reveal='shown'] {
+	[data-reveal='shown']:not(.reveal-stagger),
+	[data-reveal='shown'].reveal-stagger > * {
 		opacity: 1;
 		transform: none;
 		transition:
 			opacity 0.7s ease-out,
-			transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+			transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
 	}
-	.chamber-build :where(path, rect, circle, polygon) {
-		animation: chamber-piece 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+	[data-reveal='shown'].reveal-stagger > * {
+		transition-delay: calc(min(var(--stagger-index, 0), 8) * 90ms);
+	}
+	.reveal-stagger > :nth-child(2) {
+		--stagger-index: 1;
+	}
+	.reveal-stagger > :nth-child(3) {
+		--stagger-index: 2;
+	}
+	.reveal-stagger > :nth-child(4) {
+		--stagger-index: 3;
+	}
+	.reveal-stagger > :nth-child(5) {
+		--stagger-index: 4;
+	}
+	.reveal-stagger > :nth-child(6) {
+		--stagger-index: 5;
+	}
+	.reveal-stagger > :nth-child(7) {
+		--stagger-index: 6;
+	}
+	.reveal-stagger > :nth-child(n + 8) {
+		--stagger-index: 7;
+	}
+
+	/* Screenshots settle from a slight zoom */
+	[data-reveal='hidden'] .screenshot {
+		transform: scale(0.96);
+	}
+	[data-reveal='shown'] .screenshot {
+		transform: none;
+		transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1);
+	}
+
+	.hero-enter > * {
+		animation: rise-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+	}
+	.hero-enter > :nth-child(2) {
+		animation-delay: 0.08s;
+	}
+	.hero-enter > :nth-child(3) {
+		animation-delay: 0.16s;
+	}
+	.hero-enter > :nth-child(4) {
+		animation-delay: 0.3s;
+	}
+	.hero-enter > :nth-child(5) {
+		animation-delay: 0.42s;
+	}
+	.hero-enter > :nth-child(n + 6) {
+		animation-delay: 0.54s;
+	}
+
+	/* Each bench comes in from outside along its own direction, around the ring; the table lands
+	   last. `--dx`/`--dy` and `--i` come from `ChamberSymbol`. */
+	.chamber .chamber-bench {
+		animation: chamber-bench 1.1s cubic-bezier(0.16, 0.8, 0.2, 1) both;
+		animation-delay: calc(0.25s + var(--i) * 0.11s);
+	}
+	.chamber .chamber-table {
+		animation: chamber-table 0.7s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+		animation-delay: 0.95s;
 		transform-box: fill-box;
-		transform-origin: center bottom;
+		transform-origin: center;
 	}
-	.chamber-build :where(path, rect, circle, polygon):nth-child(2) {
-		animation-delay: 0.12s;
-	}
-	.chamber-build :where(path, rect, circle, polygon):nth-child(3) {
-		animation-delay: 0.24s;
-	}
-	.chamber-build :where(path, rect, circle, polygon):nth-child(4) {
-		animation-delay: 0.36s;
-	}
-	.chamber-build :where(path, rect, circle, polygon):nth-child(5) {
-		animation-delay: 0.48s;
-	}
-	.chamber-build :where(path, rect, circle, polygon):nth-child(n + 6) {
-		animation-delay: 0.6s;
+
+	/* The chamber drifts up slower than the page scrolls, where the browser ties animations to
+	   scrolling */
+	@supports (animation-timeline: scroll()) {
+		.hero-chamber {
+			animation: chamber-drift linear both;
+			animation-timeline: scroll(root);
+			animation-range: 0 100vh;
+		}
 	}
 }
 
-@keyframes chamber-piece {
+@keyframes rise-in {
 	from {
 		opacity: 0;
-		transform: translateY(18%) scale(0.92);
+		transform: translateY(1.5rem);
 	}
 	to {
 		opacity: 1;
 		transform: none;
+	}
+}
+
+@keyframes chamber-bench {
+	from {
+		opacity: 0;
+		transform: translate(calc(var(--dx) * 70px), calc(var(--dy) * 70px));
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@keyframes chamber-table {
+	from {
+		opacity: 0;
+		transform: scale(0.2);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@keyframes chamber-drift {
+	to {
+		transform: translateY(35%);
 	}
 }
 

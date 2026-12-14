@@ -1,13 +1,16 @@
+/** A counted number; `atLeast` shows it as a lower bound ("800+") */
+export type Fact = { value: number; atLeast?: boolean } | null;
+
 /**
  * Numbers about MUNify kept by hand (plan: "In use"). A fact without a value is not shown, so
  * fill one in when it is known and set `updated` to the day it was counted.
  */
 export const FACTS = {
-	updated: '2026-12-13',
-	conferences: null,
-	participants: null,
+	updated: '2026-12-14',
+	conferences: { value: 3, atLeast: true },
+	users: { value: 800, atLeast: true },
 	papers: null
-} satisfies { updated: string } & Record<'conferences' | 'participants' | 'papers', number | null>;
+} satisfies { updated: string } & Record<'conferences' | 'users' | 'papers', Fact>;
 
 /** The conferences shown in "In use", with their websites */
 export const CONFERENCES = [
