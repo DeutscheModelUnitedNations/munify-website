@@ -7,15 +7,21 @@ const release = (app: Release['app'], version: string, news: boolean): Release =
 	version,
 	date: '2026-01-01',
 	url: '',
+	notes: null,
 	summary: null,
-	changes: news ? [{ kind: 'fix', text: 'x' }] : []
+	changes: news ? [{ kind: 'fix', text: 'x' }] : [],
+	changelog: []
 });
 
 describe('hasNews', () => {
-	it('needs a summary or a change', () => {
+	it('needs release notes, a summary or a change', () => {
 		expect(hasNews(release('chase', '1', false))).toBe(false);
 		expect(hasNews(release('chase', '1', true))).toBe(true);
 		expect(hasNews({ ...release('chase', '1', false), summary: { de: 'a', en: 'b' } })).toBe(true);
+		const notes = { focus: 'x', groups: [], fixes: [] };
+		expect(hasNews({ ...release('chase', '1', false), notes: { de: notes, en: notes } })).toBe(
+			true
+		);
 	});
 });
 

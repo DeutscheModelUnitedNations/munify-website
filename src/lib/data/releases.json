@@ -1,9 +1,220 @@
 {
 	"contributors": 12,
-	"fetchedAt": "2026-12-13",
+	"fetchedAt": "2026-12-15",
 	"releases": [
 		{
 			"app": "delegator",
+			"changelog": [],
+			"changes": [],
+			"date": "2026-12-14",
+			"notes": null,
+			"summary": null,
+			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.16.2",
+			"version": "2.16.2"
+		},
+		{
+			"app": "delegator",
+			"changelog": [],
+			"changes": [],
+			"date": "2026-12-14",
+			"notes": null,
+			"summary": null,
+			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.16.1",
+			"version": "2.16.1"
+		},
+		{
+			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (chat): read team chats on purpose, mark chats unread",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/845"
+						},
+						{
+							"title": "feat (papers): show reviewers the revised papers they reviewed",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/849"
+						},
+						{
+							"title": "feat (papers): \"no review\" outcome for paper reviews",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/812"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (sentry): drop stackless browser-extension API failures",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/851"
+						},
+						{
+							"title": "fix (seats): fetch the join code only where the members menu shows it",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/850"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/843"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "chore (ci): name the website repository munify-website",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/844"
+						}
+					]
+				}
+			],
+			"changes": [
+				{
+					"kind": "feature",
+					"text": "Read team chats on purpose, mark chats unread"
+				},
+				{
+					"kind": "feature",
+					"text": "Show reviewers the revised papers they reviewed"
+				},
+				{
+					"kind": "feature",
+					"text": "\"no review\" outcome for paper reviews"
+				},
+				{
+					"kind": "fix",
+					"text": "Drop stackless browser-extension API failures"
+				},
+				{
+					"kind": "fix",
+					"text": "Fetch the join code only where the members menu shows it"
+				},
+				{
+					"kind": "other",
+					"text": "Regenerate manual screenshots"
+				}
+			],
+			"date": "2026-12-14",
+			"notes": null,
+			"summary": {
+				"de": "Team-Chats werden jetzt erst als gelesen markiert, wenn ihr sie bewusst öffnet, und ihr könnt Chats wieder als ungelesen markieren. Bei Positionspapieren sehen Reviewende nun die überarbeiteten Fassungen der Papiere, die sie begutachtet haben, und es gibt das neue Ergebnis „keine Begutachtung“. Dazu kommen kleinere Fehlerbehebungen.",
+				"en": "Team chats are now only marked as read when you deliberately open them, and you can mark chats as unread again. For position papers, reviewers can now see the revised versions of papers they reviewed, and there is a new \"no review\" outcome. The release also includes smaller fixes."
+			},
+			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.16.0",
+			"version": "2.16.0"
+		},
+		{
+			"app": "chase",
+			"changelog": [],
+			"changes": [],
+			"date": "2026-12-13",
+			"notes": null,
+			"summary": null,
+			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.2.7",
+			"version": "3.2.7"
+		},
+		{
+			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (release): summaries and screenshots for munify.cloud",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/842"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (db): keep a lost checked-out connection from ending the process",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/839"
+						},
+						{
+							"title": "fix (navigation): keep the participant menu from crashing on a conference switch",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/831"
+						},
+						{
+							"title": "fix (errors): treat a masked answer wrapped as urql's network error as masked",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/840"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/826"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (release): send a failed sourcemap batch again as two halves",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/828"
+						}
+					]
+				}
+			],
+			"changes": [
+				{
+					"kind": "feature",
+					"text": "Summaries and screenshots for munify.cloud"
+				},
+				{
+					"kind": "fix",
+					"text": "Keep a lost checked-out connection from ending the process"
+				},
+				{
+					"kind": "fix",
+					"text": "Keep the participant menu from crashing on a conference switch"
+				},
+				{
+					"kind": "fix",
+					"text": "Treat a masked answer wrapped as urql's network error as masked"
+				},
+				{
+					"kind": "other",
+					"text": "Regenerate manual screenshots"
+				}
+			],
+			"date": "2026-12-13",
+			"notes": null,
+			"summary": {
+				"de": "Das Teilnehmendenmenü stürzt beim Wechsel zwischen Konferenzen nicht mehr ab, und die Anwendung läuft bei Verbindungsproblemen mit der Datenbank stabiler weiter. Außerdem zeigt munify.cloud jetzt Zusammenfassungen und Screenshots zu neuen Versionen an.",
+				"en": "The participant menu no longer crashes when switching between conferences, and the app stays up more reliably when a database connection is lost. munify.cloud now also shows summaries and screenshots for new releases."
+			},
+			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.14",
+			"version": "2.15.14"
+		},
+		{
+			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (papers): announce review drafts removed with a deleted paper",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/827"
+						},
+						{
+							"title": "fix (auth): land stale and failed login callbacks on the dashboard or the auth error page",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/829"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -15,12 +226,55 @@
 				}
 			],
 			"date": "2026-12-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.13",
 			"version": "2.15.13"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (notifications): tell reviewers of changes on papers they reviewed",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/813"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (papers): let everyone who reviews papers delete them",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/814"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (papers): make the reviewer snippet list live",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/811"
+						},
+						{
+							"title": "fix (dashboard): conference overview crashes while leaving or after a membership ends",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/825"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/767"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -44,12 +298,33 @@
 				}
 			],
 			"date": "2026-12-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.12",
 			"version": "2.15.12"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (papers): let AI assistants read selected review snippets",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/810"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (paperhub): ask before creating a second paper on the same topic",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/809"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -61,12 +336,45 @@
 				}
 			],
 			"date": "2026-12-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.11",
 			"version": "2.15.11"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (stats): group the statistics into an overview and topic pages with chapters",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/804"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (mcp): read only participant rows whose person the caller may read",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/805"
+						},
+						{
+							"title": "fix (search): search only people whose email the caller may read",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/806"
+						},
+						{
+							"title": "fix (sentry): keep refusals the API worded for the person out of Bugsink",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/807"
+						},
+						{
+							"title": "fix (sentry): report errors thrown in a handle once, through handleError",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/808"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -90,12 +398,42 @@
 				}
 			],
 			"date": "2026-12-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.10",
 			"version": "2.15.10"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (seo): index only public pages, add sitemap, page heads and structured data",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/802"
+						}
+					]
+				},
+				{
+					"category": "Dependencies",
+					"entries": [
+						{
+							"title": "build (deps): update svelte to 5.60.2 for its async hydration fix",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/739"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "test (schools): seed applied registrations for the merge suggestion spec",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/803"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -103,12 +441,24 @@
 				}
 			],
 			"date": "2026-12-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.9",
 			"version": "2.15.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (dashboard): side navigation for participants and supervisors",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/791"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -116,12 +466,66 @@
 				}
 			],
 			"date": "2026-12-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.7",
 			"version": "2.15.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (papers): show reviewers who else is working on a review",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/789"
+						},
+						{
+							"title": "feat (stats): messages section on the statistics page",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/790"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (userCard): send an application from the person card",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/792"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (paperhub): create the draft autosave once the form it restores into exists",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/783"
+						},
+						{
+							"title": "fix (userCard): name stored locales with Unicode extensions without crashing",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/784"
+						},
+						{
+							"title": "fix (sentry): drop minified one-word errors and empty-object rejections in the browser",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/785"
+						},
+						{
+							"title": "fix (dataGrid): show an empty page instead of crashing while a page reader has no value",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/786"
+						},
+						{
+							"title": "fix (postal): show no in-transit hints while the statistics block is missing",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/787"
+						},
+						{
+							"title": "fix (registration): clean pasted registration links and 404 unknown conferences",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/788"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -161,12 +565,74 @@
 				}
 			],
 			"date": "2026-12-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.6",
 			"version": "2.15.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "style (paperhub): fit paper pages to a centred reading column",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/764"
+						},
+						{
+							"title": "feat (impersonation): return to the page an impersonation was started from",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/763"
+						},
+						{
+							"title": "feat (paperhub): offer the next paper in a popup after sending a review",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/766"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (my-account): link Logto's Account Center when the authority is the discovery document",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/747"
+						},
+						{
+							"title": "fix (mcp): answer graphql-armor's limit rejections as validation problems",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/758"
+						},
+						{
+							"title": "fix (frontend): values read before top-level awaits finish",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/759"
+						},
+						{
+							"title": "fix (scanner): turn the camera off when the scanner closed while it opened",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/760"
+						},
+						{
+							"title": "fix (country-stats): answer a failed globe outline with a retry instead of reporting it",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/762"
+						},
+						{
+							"title": "fix (papers): mute the editor's selection measuring error",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/761"
+						},
+						{
+							"title": "fix (papers): highlight \"Find in paper\" quotes in the author's editable paper",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/765"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/746"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -210,20 +676,73 @@
 				}
 			],
 			"date": "2026-12-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.5",
 			"version": "2.15.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-12-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.4",
 			"version": "2.15.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (ci): resolve Bugsink issues by the next release",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/728"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (navigation): AI log times, tab title and reports entry on conference pages",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/740"
+						},
+						{
+							"title": "fix (Supervisors): render nothing for a delegation or single participant that vanished",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/741"
+						},
+						{
+							"title": "fix (sentry): ask again before reporting a missing chunk, drop cut-off replies and link scanners",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/742"
+						},
+						{
+							"title": "fix (participants): one row per person while a part is being swapped",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/745"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/534"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "test (papers): click a visible paper row in the review spec",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/744"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -251,12 +770,71 @@
 				}
 			],
 			"date": "2026-12-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.3",
 			"version": "2.15.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (notifications): kickoff message for team functions and settings link in the summary",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/727"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (paperhub): draft banner and scroll to the next paper after a review",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/726"
+						},
+						{
+							"title": "feat (paperhub): skeletons while papers load, reviewers' default order",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/725"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (sentry): stop reporting connection noise from rolling updates, preloads and maplibre",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/694"
+						},
+						{
+							"title": "fix (papers): let supervisors read the authors of their delegations' papers",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/721"
+						},
+						{
+							"title": "fix (maps): keep a second style switch while a style loads from throwing",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/722"
+						},
+						{
+							"title": "fix (sentry): drop errors of injected scripts, tell a browser that cannot print",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/723"
+						},
+						{
+							"title": "fix (sentry): stop reporting browsers too old to run the app",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/724"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "ci: deploy to Dokploy only on release tags",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/720"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -292,12 +870,37 @@
 				}
 			],
 			"date": "2026-12-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.2",
 			"version": "2.15.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (papers): point authors at their own existing paper of the same type and topic",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/682"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (editor): open toolbar tooltips below so the sticky top bar cannot cover them",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/681"
+						},
+						{
+							"title": "fix (docker): run the healthcheck without starting node",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/683"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -313,12 +916,66 @@
 				}
 			],
 			"date": "2026-12-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.1",
 			"version": "2.15.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (accounts): manage participants' logins from the user card",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/669"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (db): report a restart cutting idle connections once, not once per connection",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/666"
+						},
+						{
+							"title": "fix (errors): report the cause of masked resolver errors once, not the masked answer",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/667"
+						},
+						{
+							"title": "fix (dashboard): keep one facts load per page render, let a card fail alone",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/668"
+						},
+						{
+							"title": "fix (client): keep SvelteKit's scroll capture from throwing on unknown history entries",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/680"
+						},
+						{
+							"title": "fix (errors): filter stale imports outside handleError, tell failed fetches from broken chunks",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/665"
+						},
+						{
+							"title": "fix (dashboard): a conference that left the caller's view no longer fails the dashboard",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/654"
+						},
+						{
+							"title": "fix (paperhub): review drafts on open, unsaved warning",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/652"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (docker): rebuild the OS-update layer when Debian ships security fixes",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/653"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -354,20 +1011,43 @@
 				}
 			],
 			"date": "2026-12-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.15.0",
 			"version": "2.15.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-12-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.14.2",
 			"version": "2.14.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Performance",
+					"entries": [
+						{
+							"title": "perf (ci): shard unit coverage and reuse it in fallow",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/650"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (release): upload sourcemaps to Bugsink in small batches with retries",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/651"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "performance",
@@ -375,12 +1055,51 @@
 				}
 			],
 			"date": "2026-12-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.14.1",
 			"version": "2.14.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (notifications): follow agenda items and call webhooks about their papers",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/649"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (papers): keep the editor toolbar in view while a long review scrolls",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/646"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (hydration): stop the conference dashboard's hydration mismatches",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/647"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (bugsink): resolve and reopen Bugsink issues with the GitHub issues naming them",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/648"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -396,20 +1115,34 @@
 				}
 			],
 			"date": "2026-12-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.14.0",
 			"version": "2.14.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-12-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.13.0",
 			"version": "2.13.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (team): hand out team functions in the members table",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/640"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -417,12 +1150,37 @@
 				}
 			],
 			"date": "2026-12-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.8",
 			"version": "2.12.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (papers): no state written while Svelte tears down a focused editor",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/638"
+						},
+						{
+							"title": "fix (papers): keep saving what is typed after discarding a draft the live result lags behind",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/637"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "test (unit): read codes with the installed zxing wasm, not the CDN's",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/639"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -434,12 +1192,54 @@
 				}
 			],
 			"date": "2026-12-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.7",
 			"version": "2.12.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (mcp): agenda_item_papers lists an agenda item's readable papers by region",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/633"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (chat): spot phone numbers without a lookbehind, Safari < 16.4 can load the chat",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/619"
+						},
+						{
+							"title": "fix (mcp): mask names in review link targets and nested blocks, accept reviews without a verdict",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/632"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "build (i18n): load inlang plugins from node_modules instead of jsDelivr",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/634"
+						},
+						{
+							"title": "ci: run PR checks only when their files changed",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/635"
+						},
+						{
+							"title": "ci (pr-lint): run on pull_request instead of pull_request_target",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/636"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -455,12 +1255,67 @@
 				}
 			],
 			"date": "2026-12-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.6",
 			"version": "2.12.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (mcp): let assistants read earlier paper reviews with reviewer names masked",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/615"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (paperhub): copy a paper's text to the clipboard",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/614"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (papers): answer a missing paper with 404 and keep the diff view on legacy versions",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/613"
+						},
+						{
+							"title": "fix (stats): map layer teardown during style loads and a bounded statistics history",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/616"
+						},
+						{
+							"title": "fix (guide): keep the reader's guide across live updates, isolate guide and data-export specs",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/621"
+						},
+						{
+							"title": "fix (ui): stop client crashes from stale deriveds after teardown",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/620"
+						},
+						{
+							"title": "fix (errors): report a database outage once instead of every failing request",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/617"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "test (e2e): fix the payment flow, shared persona login and announcements retry flakes",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/618"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -492,12 +1347,41 @@
 				}
 			],
 			"date": "2026-12-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.5",
 			"version": "2.12.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (papers): PDF export no longer fails when bold or italic text is followed by \"(\"",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/601"
+						},
+						{
+							"title": "fix (papers): jump to the next unreviewed paper after every review, not just the first",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/598"
+						},
+						{
+							"title": "fix (errors): reload tabs a release left behind, report each failed page once",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/602"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "test (e2e): dismiss the flag piece modal before jumping to the next paper",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/599"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -513,12 +1397,33 @@
 				}
 			],
 			"date": "2026-12-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.4",
 			"version": "2.12.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (papers): choose per conference which paper types delegates may start",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/589"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "test (e2e): make the postal guide spec deterministic and retry-safe",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/588"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -526,12 +1431,45 @@
 				}
 			],
 			"date": "2026-12-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.3",
 			"version": "2.12.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (notifications): summary, delay and pause for team notifications, team mails on Slack",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/585"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (api): resubscribe live queries after their stream drops",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/583"
+						},
+						{
+							"title": "fix (messages): move the closed-groups hint into the group, drop the messaging-off banner",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/584"
+						},
+						{
+							"title": "fix (ui): DMUN light theme in production builds",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/586"
+						},
+						{
+							"title": "fix (navigation): hydrate the page before the conference shell's data",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/587"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -555,20 +1493,43 @@
 				}
 			],
 			"date": "2026-12-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.2",
 			"version": "2.12.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-12-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.12.1",
 			"version": "2.12.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (conference): postal registration deadline",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/569"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (mcp): setup guides per AI app on the AI access page",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/568"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -580,12 +1541,50 @@
 				}
 			],
 			"date": "2026-12-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.9",
 			"version": "2.11.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (ai-access): personal AI access tab for every team member",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/566"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (mcp): search and read the user manual",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/567"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (flag-collection): count found pieces with one model in overview and review",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/562"
+						},
+						{
+							"title": "fix (flag-collection): sort flags once, by completion, on the server",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/563"
+						},
+						{
+							"title": "fix (flag-collection): give flags only to roles a delegation holds",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/564"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -609,28 +1608,62 @@
 				}
 			],
 			"date": "2026-12-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.8",
 			"version": "2.11.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.7",
 			"version": "2.11.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.5",
 			"version": "2.11.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (stats): taller statistics map with a fullscreen mode",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/553"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (countryStats): show the comparison's topic and view at once while figures load",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/554"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (migrations): upgrade from the last five migration states as a matrix",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/552"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -642,12 +1675,41 @@
 				}
 			],
 			"date": "2026-11-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.4",
 			"version": "2.11.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (stats): 3D role wishes, 3D area map and paper timeline",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/542"
+						},
+						{
+							"title": "feat (statistics): show how popular each nation and NSA is among delegation applications",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/540"
+						},
+						{
+							"title": "feat (country-comparison): compare countries by governance, economy, society and climate",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/550"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (country-info): cache World Bank figures, add globe and country facts",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/541"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -667,20 +1729,52 @@
 				}
 			],
 			"date": "2026-11-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.2",
 			"version": "2.11.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.11.1",
 			"version": "2.11.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (papers): show reviewers which of the author's conferences it is",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/549"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (papers): mark a reviewer's edit of a paper as the team's",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/546"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (papers): jumping to the next paper after a review loads it",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/545"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -696,12 +1790,24 @@
 				}
 			],
 			"date": "2026-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.9.0",
 			"version": "2.9.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (team): widgets on the team overview",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/543"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -709,12 +1815,28 @@
 				}
 			],
 			"date": "2026-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.8.1",
 			"version": "2.8.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Frontend): use @deutschemodelunitednations/world-countries for country data",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/538"
+						},
+						{
+							"title": "fix (dashboard): lay out the card grid once the DOM settled, so no card covers another",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/539"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -726,12 +1848,28 @@
 				}
 			],
 			"date": "2026-11-28",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.8.0",
 			"version": "2.8.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (navigation): keep the open team page when switching conference",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/536"
+						},
+						{
+							"title": "feat (committees): own team page next to the seat planning, content lead creates committees",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/537"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -743,12 +1881,24 @@
 				}
 			],
 			"date": "2026-11-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.7.2",
 			"version": "2.7.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (jobs): summarize a bank payment sync run in counts",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/535"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -756,20 +1906,34 @@
 				}
 			],
 			"date": "2026-11-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.7.1",
 			"version": "2.7.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.7.0",
 			"version": "2.7.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (agenda items): points for discussion",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/533"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -777,12 +1941,33 @@
 				}
 			],
 			"date": "2026-11-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.6.5",
 			"version": "2.6.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (pdf): set papers and committee texts in the DMUN corporate design",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/532"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/500"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -794,20 +1979,60 @@
 				}
 			],
 			"date": "2026-11-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.6.4",
 			"version": "2.6.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-26",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.6.3",
 			"version": "2.6.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (guide): preparation guide inside the DELEGATOR",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/512"
+						},
+						{
+							"title": "feat (postal): keep scans, record agreements and take in scans scanners deliver",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/520"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (guide): fine-grained sidebar tools and a topic overview",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/518"
+						},
+						{
+							"title": "feat (configuration): feature switches as cards with prerequisites",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/521"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (stats): render the participant map with MapLibre, locate ZIP areas from GeoNames",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/517"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -831,20 +2056,43 @@
 				}
 			],
 			"date": "2026-11-26",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.5.0",
 			"version": "2.5.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.4.1",
 			"version": "2.4.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (mcp): offer the papierkorrektur skill over MCP",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/511"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "chore (seed): seed without the bulk via --small",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/513"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -852,12 +2100,58 @@
 				}
 			],
 			"date": "2026-11-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.4.0",
 			"version": "2.4.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Docs): guided tours for every team page",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/506"
+						},
+						{
+							"title": "feat (Messages): participant care hides offensive messages, keeping them as evidence",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/507"
+						},
+						{
+							"title": "feat (Papers): review drafts written by AI assistants over MCP",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/503"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Navigation): new navigation and chat workspace",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/505"
+						},
+						{
+							"title": "feat (Messages): team and delegation chats open from the registration on",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/509"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (deploy): healthcheck for rolling updates, impersonation switch and Redis error logging",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/508"
+						},
+						{
+							"title": "fix (modal): hand focus back only when it is still the dialog's",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/510"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -889,12 +2183,51 @@
 				}
 			],
 			"date": "2026-11-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.3.0",
 			"version": "2.3.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Papers): notify committee chairs and consultants of submitted papers",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/502"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Notifications): test each notification by mail or Slack",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/504"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Docs): capture the screenshots over HTTPS",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/498"
+						}
+					]
+				},
+				{
+					"category": "Refactoring & Code Quality",
+					"entries": [
+						{
+							"title": "style (Landing): load the logos from cdn.dmun.de",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/501"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -910,12 +2243,24 @@
 				}
 			],
 			"date": "2026-11-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.2.2",
 			"version": "2.2.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Papers): let the paper content migration pass NUL characters",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/499"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -923,12 +2268,54 @@
 				}
 			],
 			"date": "2026-11-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.2.1",
 			"version": "2.2.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Messages): guided checklist for the messaging terms, terms as versioned YAML",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/493"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Papers): accept a review without a custom name; pin the fallow action to the CLI's release",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/496"
+						},
+						{
+							"title": "fix (Papers): show papers stored as a JSON string as documents",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/497"
+						},
+						{
+							"title": "fix (Papers): open the new working paper page on a full load, and cover working papers end to end",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/495"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs: clarify cloud session workflow and PR conventions",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/494"
+						},
+						{
+							"title": "docs: regenerate manual screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/481"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -956,20 +2343,64 @@
 				}
 			],
 			"date": "2026-11-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.2.0",
 			"version": "2.2.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.33",
 			"version": "2.1.33"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Messages): in-app chats between participants and the team",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/485"
+						},
+						{
+							"title": "feat (Announcements): several announcements with audiences, drafts, scheduling and mails",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/486"
+						},
+						{
+							"title": "feat (Notifications): each team member chooses mail and Slack per inbox",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/491"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Paper Hub): let everybody with a seat read the conference's submitted papers",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/490"
+						},
+						{
+							"title": "fix (CI): unambiguous sighting search in e2e, more shared memory for the docs screenshots' Postgres",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/492"
+						}
+					]
+				},
+				{
+					"category": "Documentation",
+					"entries": [
+						{
+							"title": "docs (Manual): document every team page, the paper hub and the account",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/488"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -997,268 +2428,363 @@
 				}
 			],
 			"date": "2026-11-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.32",
 			"version": "2.1.32"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.30",
 			"version": "2.1.30"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.29",
 			"version": "2.1.29"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.28",
 			"version": "2.1.28"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.27",
 			"version": "2.1.27"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.26",
 			"version": "2.1.26"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.25",
 			"version": "2.1.25"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.24",
 			"version": "2.1.24"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "build (Hooks): cache the pre-push checks and scope lint and format to the pushed files",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/489"
+						}
+					]
+				}
+			],
 			"changes": [],
 			"date": "2026-11-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.23",
 			"version": "2.1.23"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.22",
 			"version": "2.1.22"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.21",
 			"version": "2.1.21"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.20",
 			"version": "2.1.20"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.18",
 			"version": "2.1.18"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.17",
 			"version": "2.1.17"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.16",
 			"version": "2.1.16"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.15",
 			"version": "2.1.15"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.2.5",
 			"version": "3.2.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.2.4",
 			"version": "3.2.4"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.2.3",
 			"version": "3.2.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.2.2",
 			"version": "3.2.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.14",
 			"version": "2.1.14"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.13",
 			"version": "2.1.13"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/v2.1.12",
 			"version": "2.1.12"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.10",
 			"version": "2.1.10"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.9",
 			"version": "2.1.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.8",
 			"version": "2.1.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.7",
 			"version": "2.1.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.6",
 			"version": "2.1.6"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.1.8",
 			"version": "3.1.8"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.1.7",
 			"version": "3.1.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.5",
 			"version": "2.1.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.4",
 			"version": "2.1.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.3",
 			"version": "2.1.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (MCP): let AI assistants manage shared table views",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/480"
+						}
+					]
+				},
+				{
+					"category": "Performance",
+					"entries": [
+						{
+							"title": "perf (DataGrid): stop offering grouping by per-person columns",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/479"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1270,12 +2796,24 @@
 				}
 			],
 			"date": "2026-11-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.2",
 			"version": "2.1.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (MCP): connect assistants signed in through the provider",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/478"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -1283,12 +2821,41 @@
 				}
 			],
 			"date": "2026-11-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.1",
 			"version": "2.1.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Docs): in-app user manual with per-page help, guided tours and generated screenshots",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/476"
+						},
+						{
+							"title": "feat (MCP): MCP server for AI assistants with redacted personal data",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/475"
+						},
+						{
+							"title": "feat (Team): data grid with filter builder, grouping and saved views",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/477"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Registration): let supervisors sign up until the conference is over",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/474"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1308,44 +2875,64 @@
 				}
 			],
 			"date": "2026-11-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.1.0",
 			"version": "2.1.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.1.4",
 			"version": "3.1.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.8",
 			"version": "2.0.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.7",
 			"version": "2.0.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.6",
 			"version": "2.0.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Frontend): instant navigation with skeletons, view transitions and overlay animations",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/468"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1353,44 +2940,77 @@
 				}
 			],
 			"date": "2026-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.5",
 			"version": "2.0.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.4",
 			"version": "2.0.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.3",
 			"version": "2.0.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.2",
 			"version": "2.0.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.1",
 			"version": "2.0.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Tasks): limit the mail sync to recent conferences and its own lists",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/465"
+						},
+						{
+							"title": "fix (API): get the team pages loading on the rumble branch",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/466"
+						}
+					]
+				},
+				{
+					"category": "Refactoring & Code Quality",
+					"entries": [
+						{
+							"title": "refactor (API): migrate to drizzle and rumble, least-privilege abilities",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/458"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -1402,12 +3022,33 @@
 				}
 			],
 			"date": "2026-11-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/2.0.0",
 			"version": "2.0.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Seats): switch seats, delegation member menu and user card load states",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/463"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Docker): clear newly published Trivy findings in the app image",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/464"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1419,12 +3060,33 @@
 				}
 			],
 			"date": "2026-10-23",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.22.3",
 			"version": "1.22.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Dashboard): show selection-in-progress screen after registration deadline",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/461"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "fix (Deps): bump lefthook to 2.x and ignore x/text CVE in native tsc",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/462"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1436,12 +3098,24 @@
 				}
 			],
 			"date": "2026-10-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.22.2",
 			"version": "1.22.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Dashboard): hide assigned roles during participant registration",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/460"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -1449,12 +3123,54 @@
 				}
 			],
 			"date": "2026-10-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.22.1",
 			"version": "1.22.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Seat planning): interactive seat planning replacing the delegation spreadsheet",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/450"
+						},
+						{
+							"title": "feat (Frontend): add conference request form that generates seed JSON",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/457"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "chore: Make FontAwesome CDN URL configurable via environment variable",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/424"
+						},
+						{
+							"title": "fix (Deps): dedupe prosemirror-model so the editors accept typed input",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/453"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "build (Dev): replace navikt mock OIDC with oidc-mock and serve dev over HTTPS",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/451"
+						},
+						{
+							"title": "ci: host Playwright report and unit coverage on GitHub Pages",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/455"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1470,36 +3186,76 @@
 				}
 			],
 			"date": "2026-10-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.22.0",
 			"version": "1.22.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-10-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.1.3",
 			"version": "3.1.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-10-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.1.1",
 			"version": "3.1.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-10-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.1.0",
 			"version": "3.1.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: Add resolution document management for conferences",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/430"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (API): keep role application ranks gapless so nation preferences can be added",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/446"
+						},
+						{
+							"title": "fix (API): allow participant care and project management to write global notes",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/448"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "chore (Hooks): make the pre-commit fallow audit block commits",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/447"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1515,20 +3271,47 @@
 				}
 			],
 			"date": "2026-10-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.12",
 			"version": "1.21.12"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-10-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.11",
 			"version": "1.21.11"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Frontend): align table head labels in delegation preferences",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/437"
+						},
+						{
+							"title": "fix (Tasks): make the Listmonk mail sync additive",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/439"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (Tooling): run fallow audit in the lefthook hooks",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/438"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -1540,36 +3323,54 @@
 				}
 			],
 			"date": "2026-09-23",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.10",
 			"version": "1.21.10"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-09-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.55",
 			"version": "3.0.55"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-09-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.54",
 			"version": "3.0.54"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-09-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.53",
 			"version": "3.0.53"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "fix: suppress newly flagged PCRE2 CVEs in scheduled image Trivy scan",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/406"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -1577,12 +3378,50 @@
 				}
 			],
 			"date": "2026-09-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.52",
 			"version": "3.0.52"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Management): show a change preview before saving conference settings",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/436"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (management): Fix timezone handling in date/datetime form inputs",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/433"
+						},
+						{
+							"title": "fix (Registration): show spinner instead of empty state while loading",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/434"
+						},
+						{
+							"title": "fix: Increase request body size limit for file uploads",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/428"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (Pipeline): add non-blocking fallow codebase reporting",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/435"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1602,12 +3441,42 @@
 				}
 			],
 			"date": "2026-09-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.9",
 			"version": "1.21.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "fix: Clarify registration terminology: \"applied\" vs \"registered\"",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/429"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Seeding): reject non-UN-member nations before seeding a conference",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/431"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci: make Bugsink sourcemap upload non-blocking",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/432"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -1619,12 +3488,24 @@
 				}
 			],
 			"date": "2026-09-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.8",
 			"version": "1.21.8"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: add requests feature",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/405"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1632,188 +3513,313 @@
 				}
 			],
 			"date": "2026-09-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.51",
 			"version": "3.0.51"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-08-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.48",
 			"version": "3.0.48"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-08-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.47",
 			"version": "3.0.47"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-08-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.46",
 			"version": "3.0.46"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-08-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.44",
 			"version": "3.0.44"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-08-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.43",
 			"version": "3.0.43"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.37",
 			"version": "3.0.37"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.7",
 			"version": "1.21.7"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.31",
 			"version": "3.0.31"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.25",
 			"version": "3.0.25"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.23",
 			"version": "3.0.23"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.21",
 			"version": "3.0.21"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.16",
 			"version": "3.0.16"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.15",
 			"version": "3.0.15"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.14",
 			"version": "3.0.14"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.13",
 			"version": "3.0.13"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.12",
 			"version": "3.0.12"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.11",
 			"version": "3.0.11"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.10",
 			"version": "3.0.10"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.9",
 			"version": "3.0.9"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.6",
 			"version": "3.0.6"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-07-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.2",
 			"version": "3.0.2"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci: sync native-client with main and attach native builds to releases",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/386"
+						}
+					]
+				}
+			],
 			"changes": [],
 			"date": "2026-07-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v3.0.1",
 			"version": "3.0.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Frontend): show loading spinner for unsynced roll-call delegations",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/373"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: Polish amendment preview cards and presentation view",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/367"
+						},
+						{
+							"title": "feat: add combobox with motion/voting-type presets to vote setup",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/371"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix: stop speaking-time desync from clock drift and client-authored time",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/369"
+						},
+						{
+							"title": "fix: stop combobox highlight/selection desync on paste",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/370"
+						},
+						{
+							"title": "fix: language switcher broken on localhost (rejected cookie domain)",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/372"
+						},
+						{
+							"title": "fix: include typst binary in production build",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/374"
+						},
+						{
+							"title": "fix (Frontend): render conference emblem in presentation resolution preview",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/376"
+						},
+						{
+							"title": "fix (Frontend): resolve arrow key scope conflict in show-of-hands voting",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/377"
+						},
+						{
+							"title": "fix (Frontend): apply resolution font size slider to operative paragraph preview",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/378"
+						},
+						{
+							"title": "fix (Frontend): roll-call vote tally reset and dead voting hotkeys",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/383"
+						}
+					]
+				},
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "feat: Remotify some stuff",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/384"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1865,12 +3871,24 @@
 				}
 			],
 			"date": "2026-07-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/3.0.0",
 			"version": "3.0.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: Reduce NSA card dimensions for better print layout",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/368"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1878,20 +3896,43 @@
 				}
 			],
 			"date": "2026-05-21",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.9",
 			"version": "2.1.9"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.8",
 			"version": "2.1.8"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: Store amendment content as RES-Markup text instead of JSON",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/364"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: Validate duplicate committee names and abbreviations",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/366"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1903,36 +3944,76 @@
 				}
 			],
 			"date": "2026-05-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.7",
 			"version": "2.1.7"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v0.0.1-beta.8",
 			"version": "0.0.1-beta.8"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v0.0.1-beta.6",
 			"version": "0.0.1-beta.6"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v0.0.1-beta.5",
 			"version": "0.0.1-beta.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: more flexible and streamlined NSA user resolvement",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/358"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: Add committee quick-access links to navbar burger menu",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/359"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix: Replace email-based user identification with user IDs",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/361"
+						},
+						{
+							"title": "fix: Make resolutionVoteResult relation optional for in-progress papers",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/362"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -1952,44 +4033,68 @@
 				}
 			],
 			"date": "2026-05-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.6",
 			"version": "2.1.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.6",
 			"version": "1.21.6"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v0.0.1-beta.4",
 			"version": "0.0.1-beta.4"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v0.0.1-beta.3",
 			"version": "0.0.1-beta.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-05-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/v0.0.1-beta.1",
 			"version": "0.0.1-beta.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix: Implement conference deletion with pubsub notification",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/355"
+						},
+						{
+							"title": "fix: Fix theme flash by setting data-theme before first paint",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/356"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -2001,12 +4106,24 @@
 				}
 			],
 			"date": "2026-05-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.5",
 			"version": "2.1.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix: Replace SvelteSet with array in AddCountriesModal",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/354"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -2014,12 +4131,42 @@
 				}
 			],
 			"date": "2026-05-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.4",
 			"version": "2.1.4"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: PDF/Typst export + configurable conference logo",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/353"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: rework navigation flow",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/350"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix: add global admin state to ui conditions",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/351"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2035,12 +4182,24 @@
 				}
 			],
 			"date": "2026-05-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.3",
 			"version": "2.1.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "fix: resilient resolution editor loading + live connection indicator",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/349"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -2048,12 +4207,33 @@
 				}
 			],
 			"date": "2026-05-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.2",
 			"version": "2.1.2"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: Fullscreen Mode with Partly Visible Button",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/347"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix(graphql): raise query depth limit beyond armor's default of 6",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/348"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2065,12 +4245,74 @@
 				}
 			],
 			"date": "2026-05-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.1",
 			"version": "2.1.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: resolution editor integration",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/321"
+						},
+						{
+							"title": "feat: resolution editor with Y.js real-time collaboration",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/340"
+						},
+						{
+							"title": "feat: NSA digital attendance (Laufzettel) + conferenceUser names",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/344"
+						},
+						{
+							"title": "feat:QR-Code for participants basic setup",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/332"
+						}
+					]
+				},
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: add OS-aware Kbd component for hotkey display",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/318"
+						},
+						{
+							"title": "feat: add tooltips to status changer tabs and time icons",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/319"
+						},
+						{
+							"title": "feat: redesign conference import as guided wizard",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/338"
+						},
+						{
+							"title": "feat(launcher): role-aware redesign with hero cards and admin list",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/339"
+						},
+						{
+							"title": "feat: implement websockets & rumble switch",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/342"
+						},
+						{
+							"title": "chore: Add German resolution preamble and operative phrases",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/345"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (CI): add PR lint workflow",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/317"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2110,12 +4352,24 @@
 				}
 			],
 			"date": "2026-05-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.1.0",
 			"version": "2.1.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat: Add user names to Chase data export",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/422"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2123,12 +4377,28 @@
 				}
 			],
 			"date": "2026-05-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.5",
 			"version": "1.21.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix: Allow team members to delete conference participant status",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/420"
+						},
+						{
+							"title": "fix: Simplify OIDC user upsert logic and remove unused variables",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/421"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -2140,28 +4410,48 @@
 				}
 			],
 			"date": "2026-04-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.4",
 			"version": "1.21.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-04-21",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.3",
 			"version": "1.21.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-04-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.1",
 			"version": "1.21.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat: Add Payment details to universal search and user card; Show latest confirmed Payment",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/414"
+						},
+						{
+							"title": "feat: Replace Zitadel with Logto as OIDC identity provider",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/415"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2173,12 +4463,33 @@
 				}
 			],
 			"date": "2026-04-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.21.0",
 			"version": "1.21.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Frontend): apply default \"accepted\" filter on participant table for later conference states",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/413"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Frontend): remove truncation on special wishes column in waiting list",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/412"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2190,36 +4501,70 @@
 				}
 			],
 			"date": "2026-04-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.20.5",
 			"version": "1.20.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-03-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.20.4",
 			"version": "1.20.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-03-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.20.3",
 			"version": "1.20.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-03-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.20.2",
 			"version": "1.20.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Management/UserCard): Integrate external badge generator service",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/404"
+						},
+						{
+							"title": "fix (Frontend): Fix chase data export missing data and broken references",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/401"
+						},
+						{
+							"title": "fix (management): search/query validation to compare IDs instead of checking existence",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/403"
+						},
+						{
+							"title": "fix (management / userCard): Refactor PDF generation to use service functions",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/405"
+						},
+						{
+							"title": "fix: typo in TeamInvitationEmail template",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/406"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -2243,12 +4588,37 @@
 				}
 			],
 			"date": "2026-03-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.20.1",
 			"version": "1.20.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Frontend): Unified UserCard drawer and global command palette",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/399"
+						},
+						{
+							"title": "feat (Frontend): TanStack Table for participants and waiting list",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/400"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Frontend): Improve attendance scanner input focus and duplicate detection",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/398"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2264,12 +4634,33 @@
 				}
 			],
 			"date": "2026-03-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.20.0",
 			"version": "1.20.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Features",
+					"entries": [
+						{
+							"title": "feat (Full Stack): Add access card ID and attendance tracking",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/395"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci: add PR lint workflow",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/397"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2277,12 +4668,24 @@
 				}
 			],
 			"date": "2026-02-25",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.19.0",
 			"version": "1.19.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "Add SEO improvements and contact section to landing page",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/316"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "other",
@@ -2290,12 +4693,24 @@
 				}
 			],
 			"date": "2026-02-24",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.13",
 			"version": "2.0.13"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "Enhance release notes and CI workflow branding",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/315"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "other",
@@ -2303,12 +4718,28 @@
 				}
 			],
 			"date": "2026-02-24",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.12",
 			"version": "2.0.12"
 		},
 		{
 			"app": "chase",
+			"changelog": [
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "Adapt CI workflow from reference repository",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/314"
+						},
+						{
+							"title": "Fix bug where regional groups where not shown",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/pull/309"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "other",
@@ -2320,12 +4751,24 @@
 				}
 			],
 			"date": "2026-02-24",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.11",
 			"version": "2.0.11"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Frontend): Lazy-load heavy dashboard components to prevent Safari crashes",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/396"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "fix",
@@ -2333,12 +4776,28 @@
 				}
 			],
 			"date": "2026-02-24",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.7",
 			"version": "1.18.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "Remove minimum seat requirement filter for nation selection",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/393"
+						},
+						{
+							"title": "Add conference seats dashboard link",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/394"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "other",
@@ -2350,12 +4809,24 @@
 				}
 			],
 			"date": "2026-02-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.6",
 			"version": "1.18.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Frontend): Sort badge CSV by country name, then family name",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/392"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2363,12 +4834,42 @@
 				}
 			],
 			"date": "2026-02-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.5",
 			"version": "1.18.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Enhancements",
+					"entries": [
+						{
+							"title": "feat (Frontend): Add id column to badge CSV export",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/391"
+						}
+					]
+				},
+				{
+					"category": "Bug Fixes",
+					"entries": [
+						{
+							"title": "fix (Backend): Reduce noisy OIDC token validation logs",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/390"
+						}
+					]
+				},
+				{
+					"category": "Infrastructure & CI",
+					"entries": [
+						{
+							"title": "ci (Release): Improve release template, labels, and PR conventions",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/389"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2380,12 +4881,24 @@
 				}
 			],
 			"date": "2026-02-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.4",
 			"version": "1.18.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [
+				{
+					"category": "Other Changes",
+					"entries": [
+						{
+							"title": "feat (Frontend): Promote surveys to first-class dashboard section",
+							"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/pull/388"
+						}
+					]
+				}
+			],
 			"changes": [
 				{
 					"kind": "feature",
@@ -2393,1318 +4906,1647 @@
 				}
 			],
 			"date": "2026-02-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.3",
 			"version": "1.18.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-02-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.2",
 			"version": "1.18.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-02-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.1",
 			"version": "1.18.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-02-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.18.0",
 			"version": "1.18.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-02-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.17.0",
 			"version": "1.17.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-21",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.16.0",
 			"version": "1.16.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.3",
 			"version": "1.15.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.2",
 			"version": "1.15.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.1",
 			"version": "1.15.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.15.0",
 			"version": "1.15.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.14.0",
 			"version": "1.14.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.13.1",
 			"version": "1.13.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.13.0",
 			"version": "1.13.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.12.1",
 			"version": "1.12.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.12.0",
 			"version": "1.12.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.11.0",
 			"version": "1.11.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.10.1",
 			"version": "1.10.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.10",
 			"version": "2.0.10"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.9",
 			"version": "2.0.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.10.0",
 			"version": "1.10.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2026-01-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.9.2",
 			"version": "1.9.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-12-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.9.1",
 			"version": "1.9.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-12-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.9.0",
 			"version": "1.9.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-12-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.8.2",
 			"version": "1.8.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-12-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.8.1",
 			"version": "1.8.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-12-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.8.0",
 			"version": "1.8.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-11-24",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.5",
 			"version": "1.7.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-11-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.8",
 			"version": "2.0.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-11-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.4",
 			"version": "1.7.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-11-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.3",
 			"version": "1.7.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.2",
 			"version": "1.7.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.1",
 			"version": "1.7.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.7.0",
 			"version": "1.7.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.7",
 			"version": "1.6.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-14",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.6",
 			"version": "1.6.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.5",
 			"version": "1.6.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.4",
 			"version": "1.6.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.3",
 			"version": "1.6.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.2",
 			"version": "1.6.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-10-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.1",
 			"version": "1.6.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-09-25",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.6.0",
 			"version": "1.6.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-09-23",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.5.4",
 			"version": "1.5.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-09-23",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.5.3",
 			"version": "1.5.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-09-19",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.5.2",
 			"version": "1.5.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-09-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.5.1",
 			"version": "1.5.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-09-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.5.0",
 			"version": "1.5.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-08-28",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.14",
 			"version": "1.4.14"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-08-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.13",
 			"version": "1.4.13"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-07-21",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.7",
 			"version": "2.0.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-07-21",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.12",
 			"version": "1.4.12"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-06-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.6",
 			"version": "2.0.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-31",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.11",
 			"version": "1.4.11"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-31",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.10",
 			"version": "1.4.10"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.5",
 			"version": "2.0.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.4",
 			"version": "2.0.4"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.3",
 			"version": "2.0.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.2",
 			"version": "2.0.2"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.1",
 			"version": "2.0.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/2.0.0",
 			"version": "2.0.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-05-25",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.9",
 			"version": "1.4.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.8",
 			"version": "1.4.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.7",
 			"version": "1.4.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.6",
 			"version": "1.4.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.5",
 			"version": "1.4.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.3",
 			"version": "1.4.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.2",
 			"version": "1.4.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.1",
 			"version": "1.4.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-04-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.4.0",
 			"version": "1.4.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-03-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.2.1-shrevamp.36",
 			"version": "1.2.1-shrevamp.36"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.16",
 			"version": "1.3.16"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.15",
 			"version": "1.3.15"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.14",
 			"version": "1.3.14"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.13",
 			"version": "1.3.13"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-03-03",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.2.1-shrevamp.25",
 			"version": "1.2.1-shrevamp.25"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.12",
 			"version": "1.3.12"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.11",
 			"version": "1.3.11"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.10",
 			"version": "1.3.10"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.9",
 			"version": "1.3.9"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.8",
 			"version": "1.3.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.7",
 			"version": "1.3.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-02-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.6",
 			"version": "1.3.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-01-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.5",
 			"version": "1.3.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-01-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.4",
 			"version": "1.3.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-01-13",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.3",
 			"version": "1.3.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-01-11",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.2",
 			"version": "1.3.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-01-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.1",
 			"version": "1.3.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2025-01-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.3.0",
 			"version": "1.3.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-23",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.8",
 			"version": "1.2.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-21",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.7",
 			"version": "1.2.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.6",
 			"version": "1.2.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.5",
 			"version": "1.2.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.4",
 			"version": "1.2.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-18",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.3",
 			"version": "1.2.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.2",
 			"version": "1.2.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-12-15",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.2.1",
 			"version": "1.2.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.21",
 			"version": "1.1.21"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.20",
 			"version": "1.1.20"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.19",
 			"version": "1.1.19"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.18",
 			"version": "1.1.18"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.17",
 			"version": "1.1.17"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.8",
 			"version": "1.1.8"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.7",
 			"version": "1.1.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-02",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.6",
 			"version": "1.1.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-11-01",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.5",
 			"version": "1.1.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-10-26",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.4",
 			"version": "1.1.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-10-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.3",
 			"version": "1.1.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-10-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.2",
 			"version": "1.1.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-10-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.1",
 			"version": "1.1.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-10-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.1.0",
 			"version": "1.1.0"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-30",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.7",
 			"version": "1.0.7"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.6",
 			"version": "1.0.6"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.5",
 			"version": "1.0.5"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-27",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.4",
 			"version": "1.0.4"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-26",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.3",
 			"version": "1.0.3"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-23",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.2",
 			"version": "1.0.2"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.1",
 			"version": "1.0.1"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-09-22",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/1.0.0",
 			"version": "1.0.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-07-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.16",
 			"version": "1.1.16"
 		},
 		{
 			"app": "delegator",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-07-06",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-delegator/releases/tag/0.0.1",
 			"version": "0.0.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-29",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.15",
 			"version": "1.1.15"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.14",
 			"version": "1.1.14"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-17",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.13",
 			"version": "1.1.13"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-16",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.12",
 			"version": "1.1.12"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.11",
 			"version": "1.1.11"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-12",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.10",
 			"version": "1.1.10"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.9",
 			"version": "1.1.9"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.8",
 			"version": "1.1.8"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.7",
 			"version": "1.1.7"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.6",
 			"version": "1.1.6"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.5",
 			"version": "1.1.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-07",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.4",
 			"version": "1.1.4"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.3",
 			"version": "1.1.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.2",
 			"version": "1.1.2"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.1",
 			"version": "1.1.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-05-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.1.0",
 			"version": "1.1.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-20",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.19",
 			"version": "1.0.19"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-10",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.18",
 			"version": "1.0.18"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.17",
 			"version": "1.0.17"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.16",
 			"version": "1.0.16"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.15",
 			"version": "1.0.15"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.14",
 			"version": "1.0.14"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-09",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.13",
 			"version": "1.0.13"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.12",
 			"version": "1.0.12"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.11",
 			"version": "1.0.11"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.10",
 			"version": "1.0.10"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.9",
 			"version": "1.0.9"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.8",
 			"version": "1.0.8"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.7",
 			"version": "1.0.7"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.6",
 			"version": "1.0.6"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.5",
 			"version": "1.0.5"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-08",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.4",
 			"version": "1.0.4"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.3",
 			"version": "1.0.3"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.2-buildfix",
 			"version": "1.0.2-buildfix"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.2",
 			"version": "1.0.2"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.1",
 			"version": "1.0.1"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-05",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/1.0.0",
 			"version": "1.0.0"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.24",
 			"version": "0.0.1-alpha.24"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.23",
 			"version": "0.0.1-alpha.23"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.22",
 			"version": "0.0.1-alpha.22"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.21",
 			"version": "0.0.1-alpha.21"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.20",
 			"version": "0.0.1-alpha.20"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.17",
 			"version": "0.0.1-alpha.17"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.16",
 			"version": "0.0.1-alpha.16"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.14",
 			"version": "0.0.1-alpha.14"
 		},
 		{
 			"app": "chase",
+			"changelog": [],
 			"changes": [],
 			"date": "2024-03-04",
+			"notes": null,
 			"summary": null,
 			"url": "https://github.com/DeutscheModelUnitedNations/munify-chase/releases/tag/0.0.1-alpha.13",
 			"version": "0.0.1-alpha.13"

@@ -1,4 +1,4 @@
-import type { Release } from './parse';
+import { changelogFrom, localizedNotesOf, type Release } from './parse';
 import snapshot from '#lib/data/releases.json';
 
 /**
@@ -23,6 +23,7 @@ export function releaseSnapshot(): ReleaseSnapshot {
 		releases: snapshot.releases.map((release) => ({
 			...release,
 			app: release.app === 'chase' ? 'chase' : 'delegator',
+			notes: localizedNotesOf('notes' in release ? release.notes : null),
 			summary: release.summary,
 			changes: release.changes.map((change) => ({
 				text: change.text,
@@ -30,7 +31,8 @@ export function releaseSnapshot(): ReleaseSnapshot {
 					change.kind === 'feature' || change.kind === 'fix' || change.kind === 'performance'
 						? change.kind
 						: 'other'
-			}))
+			})),
+			changelog: changelogFrom('changelog' in release ? release.changelog : [])
 		}))
 	};
 }
