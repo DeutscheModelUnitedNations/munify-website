@@ -43,7 +43,12 @@
 							{m.newsDetails({ app: NAMES[release.app] })}
 						</a>
 						<a href={changelogUrl(release.app)} class="link text-sm font-bold">
-							{m.newsChangelog({ app: NAMES[release.app] })}
+							<i
+								aria-hidden="true"
+								class="ph-duotone ph-github-logo mr-1 inline-block align-[-0.15em] text-base"
+							></i>{m.newsChangelog({
+								app: NAMES[release.app]
+							})}
 						</a>
 					</div>
 				</article>
