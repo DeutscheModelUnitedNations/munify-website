@@ -1,3 +1,4 @@
+import { pathOf } from '#lib/site/pages';
 import { APPS, type App, type Release } from './parse';
 
 /** How many releases per app the news page lists; older ones are on GitHub */
@@ -27,4 +28,9 @@ export function newsList({
 /** The app a `?app=` value names, or null for all */
 export function appFilterOf(value: string | null): App | null {
 	return value === 'chase' || value === 'delegator' ? value : null;
+}
+
+/** The news page path (German, for `localizeHref`) narrowed to one app */
+export function newsPathOf(app: App): string {
+	return `${pathOf('news')}?app=${app}`;
 }

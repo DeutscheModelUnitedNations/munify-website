@@ -74,6 +74,7 @@
 	"newsAll": "Alle Neuigkeiten",
 	"newsChangelog": "Changelog von {app}",
 	"newsChangesInEnglish": "Änderungen aus den Release Notes auf GitHub, auf Englisch.",
+	"newsDetails": "Details zu {app}",
 	"newsFilter": "Nach Anwendung filtern",
 	"newsFilterAll": "Alle",
 	"newsLatest": "Neueste Version",
