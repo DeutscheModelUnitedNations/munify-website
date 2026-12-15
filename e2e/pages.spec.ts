@@ -85,6 +85,19 @@ test.describe('news', () => {
 		await expect(page.locator('main ol > li').filter({ hasText: 'CHASE' })).toHaveCount(0);
 	});
 
+	test('folds the detailed changelog of a release until opened', async ({ page }) => {
+		await page.goto('/neuigkeiten');
+		const changelog = page
+			.locator('main ol > li details')
+			.filter({ hasText: /Ausführliches Änderungsprotokoll \(\d+ Pull Requests\)/ })
+			.first();
+		const pullRequest = changelog.getByRole('link', { name: /^\w+/ }).first();
+		await expect(pullRequest).toBeHidden();
+		await changelog.locator('summary').click();
+		await expect(pullRequest).toBeVisible();
+		await expect(pullRequest).toHaveAttribute('href', /github\.com\/.*\/pull\/\d+$/);
+	});
+
 	test('the home page shows the newest version of each app with its changelog', async ({
 		page
 	}) => {

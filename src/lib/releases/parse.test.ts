@@ -2,7 +2,11 @@ import { describe, expect, it } from 'vitest';
 import {
 	byNewest,
 	changeOf,
+	changelogFrom,
+	changelogOf,
 	changesOf,
+	localizedNotesOf,
+	notesOf,
 	latestPerApp,
 	releaseOf,
 	summaryOf,
@@ -47,6 +51,114 @@ describe('summaryOf', () => {
 				'<!-- munify-summary:de --> <!-- /munify-summary:de --><!-- munify-summary:en -->y<!-- /munify-summary:en -->'
 			)
 		).toBeNull();
+	});
+});
+
+const NOTES = {
+	de: {
+		focus: 'Diese Version konzentriert sich auf Abstimmungen.',
+		groups: [
+			{
+				audience: 'Für Vorsitzende',
+				items: [
+					{
+						kind: 'new',
+						title: 'Namentliche Abstimmungen',
+						before: 'Es gab nur offene Abstimmungen.',
+						text: 'Ihr ruft jede Delegation auf.'
+					}
+				]
+			}
+		],
+		fixes: ['Der Timer läuft wieder genau.']
+	},
+	en: {
+		focus: 'This version focuses on votes.',
+		groups: [
+			{
+				audience: 'For chairs',
+				items: [{ kind: 'improved', title: 'Roll-call votes', before: null, text: 'Call each.' }]
+			}
+		],
+		fixes: []
+	}
+};
+
+/** As the apps' release workflow writes it: JSON never spelling `--` */
+const notesComment = (value: unknown) =>
+	`<!-- munify-notes-data ${JSON.stringify(value).replaceAll('--', '-\\u002d')} -->`;
+
+describe('notesOf', () => {
+	it('reads the notes of both locales from their comment', () => {
+		expect(notesOf(`intro\n${notesComment(NOTES)}\nrest`)).toEqual(NOTES);
+	});
+
+	it('reads text that contained a double hyphen', () => {
+		const tricky = { ...NOTES, en: { ...NOTES.en, focus: 'a --> b' } };
+		expect(notesOf(notesComment(tricky))?.en.focus).toBe('a --> b');
+	});
+
+	it('is null without the comment, for broken JSON and for a malformed locale', () => {
+		expect(notesOf(BODY)).toBeNull();
+		expect(notesOf('<!-- munify-notes-data {"de": -->')).toBeNull();
+		expect(notesOf(notesComment({ de: NOTES.de }))).toBeNull();
+		expect(notesOf(notesComment({ ...NOTES, en: { ...NOTES.en, focus: ' ' } }))).toBeNull();
+		const badItem = { ...NOTES.en, groups: [{ audience: 'x', items: [{ kind: 'other' }] }] };
+		expect(notesOf(notesComment({ ...NOTES, en: badItem }))).toBeNull();
+	});
+
+	it('checks values from the snapshot the same way', () => {
+		expect(localizedNotesOf(NOTES)).toEqual(NOTES);
+		expect(localizedNotesOf(null)).toBeNull();
+		expect(localizedNotesOf({ de: NOTES.de, en: { ...NOTES.en, fixes: [1] } })).toBeNull();
+	});
+});
+
+describe('changelogOf', () => {
+	it('lists every pull request by category, without authors', () => {
+		expect(changelogOf(BODY)).toEqual([
+			{
+				category: 'Bug Fixes',
+				entries: [
+					{
+						title: 'fix (papers): announce review drafts removed with a deleted paper',
+						url: 'https://github.com/x/y/pull/827'
+					},
+					{ title: 'feat: speakers list timer', url: 'https://github.com/x/y/pull/1' },
+					{ title: 'deps: bump svelte', url: 'https://github.com/x/y/pull/2' },
+					{ title: 'chore (deps): bump vite', url: 'https://github.com/x/y/pull/3' },
+					{ title: 'perf (grid): faster tables', url: null }
+				]
+			}
+		]);
+	});
+
+	it('puts entries before any heading in a group without category and drops empty groups', () => {
+		expect(
+			changelogOf("## What's Changed\n* feat: a in https://x/1\n### 🚀 Features\n## Next")
+		).toEqual([{ category: null, entries: [{ title: 'feat: a', url: 'https://x/1' }] }]);
+	});
+
+	it('is empty without the section', () => {
+		expect(changelogOf('# Notes')).toEqual([]);
+	});
+});
+
+describe('changelogFrom', () => {
+	it('keeps well-formed groups and entries and drops the rest', () => {
+		expect(
+			changelogFrom([
+				{ category: 'Features', entries: [{ title: 'feat: a', url: 'https://x/1' }, { url: 'x' }] },
+				{ category: 3, entries: [{ title: 'fix: b', url: 7 }] },
+				{ entries: 'none' },
+				'junk'
+			])
+		).toEqual([
+			{ category: 'Features', entries: [{ title: 'feat: a', url: 'https://x/1' }] },
+			{ category: null, entries: [{ title: 'fix: b', url: null }] },
+			{ category: null, entries: [] }
+		]);
+		expect(changelogFrom(undefined)).toEqual([]);
 	});
 });
 
@@ -117,8 +229,10 @@ describe('releaseOf', () => {
 
 	it('copes with an empty body', () => {
 		expect(releaseOf({ app: 'chase', release: { ...base, body: null } })).toMatchObject({
+			notes: null,
 			summary: null,
-			changes: []
+			changes: [],
+			changelog: []
 		});
 	});
 });
@@ -129,8 +243,10 @@ describe('ordering', () => {
 		version,
 		date,
 		url: '',
+		notes: null,
 		summary: null,
-		changes: []
+		changes: [],
+		changelog: []
 	});
 
 	it('sorts newest first, the higher version first on one day', () => {

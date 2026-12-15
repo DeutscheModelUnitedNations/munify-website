@@ -1,50 +1,44 @@
 <!--
 	@component
-	What a release changed: the organisers' summary in the reader's language when the app's
-	release workflow wrote one, else the change list from GitHub (English, marked as such), else a
-	note that it was maintenance only.
+	What a release changed. With the release notes the app's release workflow writes: what the
+	release is about, the features and improvements by audience, the fixes folded away. Older
+	releases show their prose summary; releases without either the change list from GitHub, or a
+	note that it was maintenance only. Below notes or a summary, folded, GitHub's full list of pull
+	requests.
+
+	With `limit` (the home page's teaser) only the focus and the first item titles show.
 -->
 <script lang="ts">
 	import { m } from '#lib/paraglide/messages';
 	import { getLocale } from '#lib/paraglide/runtime';
-	import type { ChangeKind, Release } from '#lib/releases/parse';
+	import type { Release } from '#lib/releases/parse';
+	import ChangeList from './ChangeList.svelte';
+	import Changelog from './Changelog.svelte';
+	import NotesFull from './NotesFull.svelte';
+	import NotesTeaser from './NotesTeaser.svelte';
 
 	let { release, limit }: { release: Release; limit?: number } = $props();
 
-	const KINDS: Record<ChangeKind, { label: () => string; icon: string }> = {
-		feature: { label: m.changeFeature, icon: 'ph-sparkle' },
-		fix: { label: m.changeFix, icon: 'ph-wrench' },
-		performance: { label: m.changePerformance, icon: 'ph-lightning' },
-		other: { label: m.changeOther, icon: 'ph-arrows-clockwise' }
-	};
-
 	const locale = $derived(getLocale() === 'en' ? 'en' : 'de');
-	const shown = $derived(limit ? release.changes.slice(0, limit) : release.changes);
-	const hidden = $derived(release.changes.length - shown.length);
+	const notes = $derived(release.notes?.[locale] ?? null);
+	const withChangelog = $derived(
+		!limit && (notes !== null || release.summary !== null) && release.changelog.length > 0
+	);
 </script>
 
-{#if release.summary}
-	<p class="leading-relaxed">{release.summary[locale]}</p>
-{:else if release.changes.length > 0}
-	<div class="flex flex-col gap-3">
-		<ul class="flex flex-col gap-2" lang="en">
-			{#each shown as change, index (index)}
-				<li class="flex gap-3">
-					<span class="text-accent-blue shrink-0 pt-0.5" title={KINDS[change.kind].label()}>
-						<i aria-hidden="true" class="ph-duotone {KINDS[change.kind].icon}"></i>
-						<span class="sr-only" lang={locale}>{KINDS[change.kind].label()}:</span>
-					</span>
-					<span>{change.text}</span>
-				</li>
-			{/each}
-			{#if hidden > 0}
-				<li class="text-base-content/70 pl-7">+ {hidden}</li>
-			{/if}
-		</ul>
-		{#if locale === 'de'}
-			<p class="text-base-content/70 text-sm">{m.newsChangesInEnglish()}</p>
-		{/if}
-	</div>
-{:else}
-	<p class="text-base-content/80">{m.newsMaintenance()}</p>
-{/if}
+<div class="flex flex-col gap-5">
+	{#if notes && limit}
+		<NotesTeaser {notes} {limit} />
+	{:else if notes}
+		<NotesFull {notes} />
+	{:else if release.summary}
+		<p class="leading-relaxed">{release.summary[locale]}</p>
+	{:else if release.changes.length > 0}
+		<ChangeList changes={release.changes} {limit} {locale} />
+	{:else}
+		<p class="text-base-content/80">{m.newsMaintenance()}</p>
+	{/if}
+	{#if withChangelog}
+		<Changelog changelog={release.changelog} {locale} />
+	{/if}
+</div>

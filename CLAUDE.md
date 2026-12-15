@@ -50,7 +50,11 @@ bun run lighthouse      # Lighthouse CI against build/
   `+page.server.ts` loads, so neither markdown nor renderer reaches the browser.
 - `src/lib/data/releases.json`: the release snapshot the news are built from.
   `bun run releases:fetch` refreshes it from GitHub (CI does before every image build; a failed
-  fetch keeps the old one). Only `*.server.ts` modules and server loads read it.
+  fetch keeps the old one). Only `*.server.ts` modules and server loads read it. A release shows
+  the notes the apps' `release-summary` job writes (`munify-notes-data` JSON comment: focus,
+  items by audience with what came before, fixes), else an older prose summary, else GitHub's
+  change list; GitHub's full list follows folded as the detailed changelog (`#lib/releases/parse`,
+  `ReleaseNotes.svelte`).
   `src/lib/data/facts.ts`: hand-kept numbers (null hides one), conferences, tools, URLs.
 - Screenshots: `src/lib/assets/screenshots/<app>/<locale>/<theme>/`, served through
   `@sveltejs/enhanced-img` (AVIF/WebP srcsets) by `Screenshot.svelte`, light and dark both in

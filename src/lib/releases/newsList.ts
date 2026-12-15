@@ -3,9 +3,9 @@ import { APPS, type App, type Release } from './parse';
 /** How many releases per app the news page lists; older ones are on GitHub */
 const NEWS_PER_APP = 40;
 
-/** Releases worth a news entry: a summary or at least one change for organisers */
+/** Releases worth a news entry: release notes, a summary or at least one change for organisers */
 export function hasNews(release: Release): boolean {
-	return release.summary !== null || release.changes.length > 0;
+	return release.notes !== null || release.summary !== null || release.changes.length > 0;
 }
 
 /** The news page's list: newest first, at most `perApp` with news per app */
