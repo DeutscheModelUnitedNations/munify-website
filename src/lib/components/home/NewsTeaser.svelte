@@ -45,7 +45,7 @@
 						<a href={changelogUrl(release.app)} class="link text-sm font-bold">
 							<i
 								aria-hidden="true"
-								class="ph-duotone ph-github-logo mr-1 inline-block align-[-0.15em] text-base"
+								class="ph-duotone ph-github-logo mr-1 inline-block align-text-bottom text-base"
 							></i>{m.newsChangelog({
 								app: NAMES[release.app]
 							})}
