@@ -1,11 +1,12 @@
 <!--
 	@component
 	Section 6: the newest version of each app with its summary (or its changes, on GitHub in
-	English) and links to its changelog and to the news page.
+	English), a button to its news (the news page narrowed to it) and a link to its changelog.
 -->
 <script lang="ts">
 	import { m } from '#lib/paraglide/messages';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime';
+	import { newsPathOf } from '#lib/releases/newsList';
 	import type { Release } from '#lib/releases/parse';
 	import { changelogUrl } from '#lib/releases/repositories';
 	import { reveal } from '#lib/helpers/reveal';
@@ -37,9 +38,14 @@
 					</p>
 					<p class="text-accent-blue text-6xl leading-none font-extralight">{release.version}</p>
 					<ReleaseNotes {release} limit={4} />
-					<a href={changelogUrl(release.app)} class="link mt-auto font-bold">
-						{m.newsChangelog({ app: NAMES[release.app] })}
-					</a>
+					<div class="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3 pt-2">
+						<a href={localizeHref(newsPathOf(release.app))} class="btn btn-primary">
+							{m.newsDetails({ app: NAMES[release.app] })}
+						</a>
+						<a href={changelogUrl(release.app)} class="link text-sm font-bold">
+							{m.newsChangelog({ app: NAMES[release.app] })}
+						</a>
+					</div>
 				</article>
 			{/each}
 		</div>

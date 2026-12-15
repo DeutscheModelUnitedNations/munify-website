@@ -85,6 +85,17 @@ test.describe('news', () => {
 		await expect(page.locator('main ol > li').filter({ hasText: 'CHASE' })).toHaveCount(0);
 	});
 
+	test('the home page leads to the news of one app', async ({ page }) => {
+		await page.goto('/');
+		await page.locator('#neuigkeiten').getByRole('link', { name: 'Details zu CHASE' }).click();
+		await expect(page).toHaveURL(/\/neuigkeiten\?app=chase$/);
+		await expect(page.getByRole('button', { name: 'CHASE', exact: true })).toHaveAttribute(
+			'aria-pressed',
+			'true'
+		);
+		await expect(page.locator('main ol > li').filter({ hasText: 'DELEGATOR' })).toHaveCount(0);
+	});
+
 	test('folds the detailed changelog of a release until opened', async ({ page }) => {
 		await page.goto('/neuigkeiten');
 		const changelog = page

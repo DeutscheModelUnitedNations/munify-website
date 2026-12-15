@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { appFilterOf, hasNews, newsList } from './newsList';
+import { appFilterOf, hasNews, newsList, newsPathOf } from './newsList';
 import type { Release } from './parse';
 
 const release = (app: Release['app'], version: string, news: boolean): Release => ({
@@ -47,5 +47,13 @@ describe('appFilterOf', () => {
 		expect(appFilterOf('delegator')).toBe('delegator');
 		expect(appFilterOf('x')).toBeNull();
 		expect(appFilterOf(null)).toBeNull();
+	});
+});
+
+describe('newsPathOf', () => {
+	it('narrows the news page to one app, read back by appFilterOf', () => {
+		expect(newsPathOf('chase')).toBe('/neuigkeiten?app=chase');
+		const query = new URL(newsPathOf('delegator'), 'https://munify.cloud').searchParams;
+		expect(appFilterOf(query.get('app'))).toBe('delegator');
 	});
 });
