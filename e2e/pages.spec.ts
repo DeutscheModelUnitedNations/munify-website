@@ -85,6 +85,15 @@ test.describe('news', () => {
 		await expect(page.locator('main ol > li').filter({ hasText: 'CHASE' })).toHaveCount(0);
 	});
 
+	test('every release has the anchor the Slack announcements link to', async ({ page }) => {
+		await page.goto('/neuigkeiten');
+		const first = page.locator('main ol > li').first();
+		const id = await first.getAttribute('id');
+		expect(id).toMatch(/^(chase|delegator)-\d+\.\d+\.\d+/);
+		await page.goto(`/en/news#${id}`);
+		await expect(page.locator(`[id="${id}"]`)).toBeInViewport();
+	});
+
 	test('the home page leads to the news of one app', async ({ page }) => {
 		await page.goto('/');
 		await page.locator('#neuigkeiten').getByRole('link', { name: 'Details zu CHASE' }).click();

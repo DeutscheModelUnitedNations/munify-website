@@ -73,7 +73,11 @@
 		</div>
 		<ol class="flex flex-col">
 			{#each shown as release (`${release.app}${release.version}`)}
-				<li class="grid gap-4 border-t border-base-300 py-8 md:grid-cols-[16rem_minmax(0,1fr)]">
+				<!-- The anchor the apps' Slack announcements link to (scripts/release-summary/slack.ts) -->
+				<li
+					id="{release.app}-{release.version}"
+					class="grid scroll-mt-20 gap-4 border-t border-base-300 py-8 md:grid-cols-[16rem_minmax(0,1fr)]"
+				>
 					<div class="flex flex-col gap-2">
 						<AppMark product={release.app} size="sm" />
 						<h2 class="text-accent-blue text-4xl font-extralight">
